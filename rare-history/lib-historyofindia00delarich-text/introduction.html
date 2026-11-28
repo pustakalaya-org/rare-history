@@ -1,0 +1,537 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-historyofindia00delarich-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-vedic-age.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=47416c92d7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">History of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+HISTORY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-vedic-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE VEDIC AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-coming-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE COMING AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-age-of-the-brahmanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE AGE OF THE BRAHMANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sutra-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE SUTRA PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddhist-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE BUDDHIST AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="southern-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SOUTHERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-muhammedan-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE MUHAMMEDAN PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-british-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE BRITISH PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>climate and physical features.</p>
+<p>India is no exception to this rule, and perhaps it would not be going too far to assert of no country has been more profoundly that the history its fertility and its wealth in</p>
+<p>Because of affected thereby. precious minerals and spices, it has from time immemorial its very position, lying as tempted invasion</p>
+<p>; while it does</p>
+<p>Central-Asian south barren comparatively of hardy of men, has steppes, the breeding ground races it open to constant attack from the north. laid</p>
+<p>Although from east to west along its entire northern boundary there stretch the Himalayas, the most stupendous mountain range wave after wave has broken invasion world, barrier and flooded the through the plains below.</p>
+<p>Long before the dawn of history streams of immigrants poured down the mountain passes, and from the earliest times of is known which anything has been invasion tale almost continuous. Towards the north-east the Himalayas gradually decline into hills that present no insurmountable obstacle to invaders, and from this side there must have been in early times a constant flow</p>
+<p>Turanians, immigration. early immigrants from called, were a people east are akin to the Chinese.</p>
+<p>In course of time they penetrated far</p>
+<p>; for the peoples now dwelling in Eastern into the country Bengal and Assam, and even for some distance down coast of the Bay of Bengal, betray in their features distinct of Turanian</p>
+<p>Bat beyond traces fact that origin. some time Turanian people settled in India in large numbers nothing whatever is known of their history. Bat while through north-east barrier there was for many centuries in the long distant past a steadily flowing stream of immigration, history has recorded on the north-west particularly through the passes to the west frontier, of the Indus river, frequent and wide-spreading inundations.</p>
+<p>indeed, been so continuously invaded from this India has, three hundred that present day among side that inhabit there are millions peninsula literally</p>
+<p>It may with truth be hundreds of divisions of its people.</p>
+<p>innumerable while races are said that, represented, it has produced no has been so great that intermingling predominant nationality throughout the whole.</p>
+<p>is, as we might The tangle of races in the northern half reasonably expect, far greater than in the southern, since is from the north that invaders have almost always come.</p>
+<p>is another reason why the south But has been less tl;iere</p>
+<p>Within the peninsula frequently overrun than the north. itself there is a second mountain barrier, far lower than the it is true, but still presenting a formidable obstacle to first the Yindhya Range invaders.</p>
+<p>contains</p>
+<p>Though lofty peaks it consists of a wide and pathless waste of rocks and</p>
+<p>So forbidding did its forests once appear that for jungle. long ages they served to check the of invasions, progress turning their waves eastward their force being spent, till, subsided while</p>
+<p>Therefore,</p>
+<p>Gangetic plain.</p>
+<p>of the Yindhyas has Hindustan, the country to the north been from age age battle-ground nations, Deccan, the country to the south, has enjoyed long spells of</p>
+<p>The sea too, which in modern times has rendered isolation. the Deccan so accessible to maritime nations, was a complete its other two sides by bands of protection from attack on</p>
+<p>In consequence the peoples of the south, primitive invaders. known from Dravida old</p>
+<p>Dravidians, collectively name the Tamil this day retain' generally to country, certain well-marked as a characteristics.</p>
+<p>They rule, are, shorter and darker than those of the north, and the langup.ges which they speak are allied to one another and quite distinct is known of from those spoken in Hindustan.</p>
+<p>Yery little their early civilization, but it is certain that many of them had emerged from a of barbarism long before they state made their appearance in history. Philologists distinguish between the Dravidians and still of men in various parts of the Deccan, older races living such as the Santals, the Gadavas and the Juangs.</p>
+<p>These primeval peoples speak tongues belonging to a great family of languages, known as Munda, a form of speech which, it is believed, was once used not only all over India proper, but the Malay Archipelago and Australia over Further- India,</p>
+<p>They are black and stunted and some of them are as well.</p>
+<p>But it would not be among the lowest types of humanity. safe to assume that the most degraded have always been as savage and debased as they are now.</p>
+<p>is probable that of peoples who had some are remnants retreat to the iuno-le to save themselves from extermination at the hands of stronger races, and it should not be forgotten that they have been outcasts and thousands for years despised, maintaining a constant struggle for a bare subsistence.</p>
+<p>existence may their ceaseless therefore hardships largely responsible for bringing them to their present pitch the distinction between Munda and</p>
+<p>But of degradation. Dravidian is, in the case of several of these early peoples, less marked than in others, and some appear to be blended that we both</p>
+<p>All can races.</p>
+<p>anyrate confidently assert is that throughout India there are two distinct types, one tall and fair and the other short and dark, and that the</p>
+<p>We may therelatter is the prevailing type in the Deccan. fore safely infer that the short dark peoples represent the earlier inhabitants and that the fair skinned races, of whom the vast majority are to be found in Hindustan, are descendants of later invaders.</p>
+<p>THE HINDU PERIOD.</p>
+<p>CHAPTER</p>
+<p>THE VEDIC AGE.</p>
+<p>Absence of early historical records.</p>
+<p>There no history of India, in strict sense of the term, prior the Muhammedan</p>
+<p>Its earliest conquest.</p>
+<p>inhabitants, knowii by the common name of non-Aryans to distinguish them from later immigrants called Aryans, were too little in any to be of the able to record civilized country part their history, and the</p>
+<p>Hindus, the peoples sprung from the union of the Aryan with non-Aryan races, seem never</p>
+<p>But have from cared fame.</p>
+<p>for posthumous all sacred literature of the Hindus, portions of which relate to</p>
+<p>2000 time not than before later birth years a more connected Christ, can be pieced together story human than has been from yet compiled progress</p>
+<p>From records of any other ancient it can be connation.</p>
+<p>a wonderfully account of the structed gradual complete progress of their civilization and the development of their time may the same</p>
+<p>; and it something from religion be learnt of the evolution of society early times.</p>
+<p>is more or from historical point interesting, stor}'- view more which important, than can that gathered from their ancient records. Aryan materials migration.</p>
+<p>for earliest the hymns accounts</p>
+<p>Yeda.</p>
+<p>are</p>
+<p>Eig supplied work of the</p>
+<p>Hindus, and some of This is the oldest hymns to the gods which contains date back to a time</p>
+<p>From it we learn not less than four thousand years ago.</p>
+<p>the Hindus came that the Aryan as a conancestor^ north down and race from into quering comparing the language of the hymns with other languages, ancient and has been proved beyond both modern, doubt, that the men who composed those hymns belonged race which conquered, and to a branch then great and combined</p>
+<p>Europe with, peoples primitive Western Asia, forming in the course of time many distinct</p>
+<p>The Aryan race may broadly speaking be nationalities.</p>
+<p>two from which divided into branches,</p>
+<p>European,</p>
+<p>Slavs, Latins, and Greeks, and sprang the</p>
+<p>Celts, Teutons, the Asiatic, represented by the Iranians or Persians, and</p>
+<p>The Asiatic branch seems the Indo-Aryans or Hindus. have remained united longer than the European branch, so that the Indo-Aryan was the last offshoot to seek a new home.</p>
+<p>The immigration of the Aryans Aryan civilization. into India must have commenced fifteen hundred about</p>
+<p>Yet even before that birth</p>
+<p>Christ. years made had some time consideral)le</p>
+<p>Aryans early had advance</p>
+<p>They settled civilization.</p>
+<p>already and some while families cultivated peaceful pursuits, and wandered land others practised agriculture, and about with herds difl'erent pasture their flocks nomad what</p>
+<p>Not only called a lands, leading life. had and domesticated cattle, sheep, dogs, goats,</p>
+<p>But of but horses had also been subjugated to their use.</p>
+<p>cow which was animals all kept, one to which they attached most importance and of which every house-holder desired to possess a herd.</p>
+<p>Though the their Hindu descendants, Aryan immigrants did like not, it with reverence as a sacred animal, the regard peculiar cow played so important a part in their daily lives that may be to have even said characteristic been, then,</p>
+<p>But the Aryans were not a merely animal race.</p>
+<p>for they had made some progress pastoral people, dustry, could weave and spin, build houses, and make boats and chariots.</p>
+<p>Gold and silver were not unknown to them, and in their wars they made use of swords and spears as well as bows and arrows.</p>
+<p>Their system of Government was tribe was the the family and not the patriarchal, that had unit unite learnt for though society and mutual protection under leaders chiefs purposes father for battle.</p>
+<p>prowess distinguished of the family was its ruler and head priest combined.</p>
+<p>its of what was awe- Their religion consisted in the worship them or what struck beautiful inspiring, specially and sun nature. beneficial</p>
+<p>They prayed clouds, fire and thunder, the dawn and the bright sky</p>
+<p>; not looking upon them terror in which lurked objects malignant powers, but as instinct with bright and friendly spirits, worthy to receive their hymns of praise and ready to listen to their prayers for help and protection.</p>
+<p>Rig Veda.</p>
+<p>Such were the Aryans during the their way southward into time when they were working</p>
+<p>At the time of which we speak the Rig Veda, which is our only source of information concerning them, had not yet been compiled, though certain of its earlier hymns were</p>
+<p>The others from time to time were already in existence.</p>
+<p>period which composed roughly being during lasted, from 2000</p>
+<p>1400</p>
+<p>After close speaking, period, known</p>
+<p>Vedic this hymns</p>
+<p>Period, and were</p>
+<p>; but collected compiled together, arranged, the whole had writing was to be comas yet unknown, were handed down to memory.</p>
+<p>first they mitted from their father composers fajnilies orally son, but as time went on a priests arose class special whose duty it was learn and recite the sacred texts.</p>
+<p>now indeed attempt impossible, difficult, the hymns</p>
+<p>; but their chronological order arrange still we are able get from them a good deal historical information regarding the changing manners and customs and with their</p>
+<p>Aryans, struggles aboriginal of Northern inhabitants for possession land.</p>
+<p>Rig Veda divided ten into its compilers Mandalas or books, and, with the exception of the first and the last two, these are each ascribed to different</p>
+<p>BisJiis, or last book must have been comsacred composers.</p>
+<p>difi*ers from posed considerably later than the others, for it them certain important the ideas are less particulars reflects a more advanced stage of society, and primitive, deals with a more</p>
+<p>It is necessary ritual.</p>
+<p>complicated it may give us wrong impresbear this in mind, otherwise of Vedic society and of the thoughts and feelings of sions the early Aryan conquerors of Upper India.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0016.jpg" alt="Page 16 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="1091">
+<figcaption><strong>Scan page 16.</strong> Page 16 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0019.jpg" alt="Page 19 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="1091">
+<figcaption><strong>Scan page 19.</strong> Page 19 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 13–20 of the <a href="https://archive.org/details/historyofindia00delarich">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-vedic-age.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE VEDIC AGE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE VEDIC AGE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
