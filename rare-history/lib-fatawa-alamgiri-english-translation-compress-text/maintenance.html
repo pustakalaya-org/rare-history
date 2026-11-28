@@ -1,0 +1,915 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-fatawa-alamgiri-english-translation-compress-text/maintenance.html">
+<link rel="prev" href="parentage.html">
+<link rel="next" href="pre-emption.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=47416c92d7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. MAINTENANCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-maintenance" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. MAINTENANCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Fatawa Alamgiri (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="digest-of-moohummudan-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+DIGEST OF MOOHUMMUDAN LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fosterage.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOSTERAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="slavery.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SLAVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parentage.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PARENTAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. MAINTENANCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="maintenance.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. MAINTENANCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-maintenance" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 MAINTENANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="pre-emption.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PRE-EMPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gift.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. GIFT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appropriation.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. APPROPRIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wills.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. WILLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="furaiz-or-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. FURAIZ, OR INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="claims-and-judicial-proceedings.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CLAIMS AND JUDICIAL PROCEEDINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sale.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SALE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-technical-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF TECHNICAL WORDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-maintenance" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 MAINTENANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-maintenance">Chapter 7: MAINTENANCE<a class="headerlink" href="#chapter-7-maintenance" title="Permanent link">&para;</a></h1>
+<h2 id="71-maintenance">7.1 MAINTENANCE<a class="headerlink" href="#71-maintenance" title="Permanent link">&para;</a></h2>
+<p>though in common parlance it is limited to the first. There are three causes for which it is incumbent on one person to maintain another—marriage, relationship, and property.?</p>
+<p>CHAPTER</p>
+<p>OF MAINTENANCE BY REASON OF MARRIAGE.</p>
+<p>SEcTION First.</p>
+<p>Of the Maintenance of Wives.® Ir is incumbent on a husband to maintain hig wife, A husband whether she be Mooslim or 2vmmee, poor or rich, enjoyed or ist</p>
+<p>Pama to unenjoyed, young or old, if not too young for matrimonial his wife. intercourse ;‘ and it makes no difference whether she be free ora mookatubah.</p>
+<p>Whena wife is too young for matrimonial intercourse, she has no right to maintenance from her husband, whether she be living in his house or with her father.</p>
+<p>When an adult woman, who has not yet removed to her husband’s house, asks for maintenance, she<sup id="fnref:p499-1"><a class="footnote-ref" href="#fn:p499-1">1</a></sup><sup id="fnref:p499-2"><a class="footnote-ref" href="#fn:p499-2">2</a></sup><sup id="fnref:p499-3"><a class="footnote-ref" href="#fn:p499-3">3</a></sup><sup id="fnref:p499-4"><a class="footnote-ref" href="#fn:p499-4">4</a></sup> 442 is entitled to it unless he has called upon her to remove; and the futwa is in accordance with this view, though the lawyers of Bulkh have said that she is not entitled till actual removal.'</p>
+<p>If, when called upon to remove to his house, she refuses to do so of right, that is, to obtain payment of her dower, she is entitled to maintenance; but if she refuses to do so without right, as when her dower is paid, or deferred, or has been given to her husband, she has no claim to maintenance.</p>
+<p>If a woman be a nashizah or rebellious, she has no right Unless she is a to maintenance until she return to her husband’s house. nashizah or rebel- By this expression is to be understood a woman who goes lious. out from her husband’s house (munzzl) and denies herself to him, in contradistinction to one who merely refuses to abide in her husband’s apartment (bezt), which is not necessary for the purpose of restraint.</p>
+<p>If, however, the house be her own property, and she forbids him from entering it, she is not entitled to maintenance unless she had asked him to remove her to his own house, or to hire a house for her. When she ceases to be a nashizah or rebellious, she is again entitled to maintenance.</p>
+<p>If she had once surrendered herself to him, and subsequently denies herself to him in order to obtain payment of her dower, she is not to be deemed rebellious according to Aboo Huneefa.?</p>
+<p>It does not appear to be a sufficient reason for refusing to live with a husband, that he is a person who does not say his prayers.</p>
+<p>Ifa woman should refuse to move with her husband from city to city at his pleasure, she was not entitled to maintenance<sup id="fnref:p500-1"><a class="footnote-ref" href="#fn:p500-1">5</a></sup><sup id="fnref:p500-2"><a class="footnote-ref" href="#fn:p500-2">6</a></sup></p>
+<p>443 according to the older opinions; but in ‘our’ times a husband has no right to insist on his wife’s going about with him on journeys, even though he have paid her dower in full.</p>
+<p>When a wife is imprisoned for debt, and her husband</p>
+<p>Or is imprizoned, has no access to her, she has no right to maintenance, and he has whether she be able to pay the debt or not; and even though no access to her. she were forcibly abducted or imprisoned unjustly. There is an exception, however, when the husband has imprisoned her on account of a debt due to himself.!|</p>
+<p>When the husband is imprisoned on account of debt, whether he is able to pay it or not, and when he runs away, her right to maintenance is not impaired.</p>
+<p>So also though he were imprisoned unjustly or confined in the Sultan’s gaol. The principle in cases of this kind is to look only to the state of the wife.</p>
+<p>Ifthe obstruction to intercourse is on her part, she has no title to maintenance, and if there is no obstruction on her part she is entitled to it, without any regard to his ability or disability in either case.</p>
+<p>When a wife is an adult, but her husband a child, she is entitled to maintenance.</p>
+<p>So also when he is a masjboob, or is impotent, or sick and disabled for intercourse, or has gone on a pilgrimage.</p>
+<p>But when they are both children, unfit for matrimonial converse, she has no right to maintenance, the husband in such circumstances being like a mujboob or an impotent person who has a child for his wife.</p>
+<p>When a wife, before her removal to her husband’s house,</p>
+<p>Sickness aiter re-falls sick of an illness which is obstructive of intercourse, moval to and is removed, notwithstanding, sick as she is, she is the husband’s entitled to maintenance after her removal.</p>
+<p>She is also house, or entitled to it before removal, if she had sought to be re-natural malformamoved, and her husband had failed to remove her, she tion obbeing still willing.</p>
+<p>But if he had asked her to remove, structive of interand she had refused, she has no right to maintenance until course, her removal, in the same way as if she were in health.</p>
+<p>does not invalidate If attacked by illness subsequent to her removal, though the right of such a nature as to prevent matrimonial intercourse, she to maintenance.<sup id="fnref:p501-1"><a class="footnote-ref" href="#fn:p501-1">7</a></sup> 444 is entitled to maintenance according to all opinions. has been said, however, that if a woman should fall sick in her husband’s house after consummation, and be removed to her father’s house, she has no right to maintenance, if she can bear removal back, and is not removed.</p>
+<p>If not able to bear the removal back, she is entitled to maintenance without any question.</p>
+<p>When a woman is impervious by reason of malformation, or becomes mad, or is overtaken by any other calamity that unfits her for matrimonial intercourse, or gets too old for it, she is still entitled to maintenance whether any of these calamities have happened after her removal to her husband’s house, or before it, provided she had not previously denied herself without just cause.</p>
+<p>When a man has several wives, some of whom are free All wives are equally Mooslims, and some are slaves, they are all alike in respect entitled of maintenance. But a woman enjoyed under a semblance to maintenance. of legality has no right to any maintenance.</p>
+<p>And it is said that there is no maintenance in cases of invalid marriage, or their consequent idduts.</p>
+<p>Insomuch that if a judge should award maintenance in respect of a marriage apparently valid, and the woman should receive it for a month, after which a defect in the marriage is discovered, by reason of witnesses coming forward and attesting that she was the man’s sister by fosterage, and the judge should decree a separation, the man might have recourse against the woman for a refund of what she received; but if he had maintained her of his own good will, without any decree of the judge, he would have no claim to a refund.</p>
+<p>All, however, are agreed that in a marriage without witnesses the wife has a right to maintenance.</p>
+<p>So also when a man has put his wife under eela or zthar ; and if a man should marry the sister or aunt of his wife, being in ignorance of the relationship until he had consummated, and should then be separated, whereupon it would become incumbent on him to refrain from intercourse with his wife during the zddut of her sister, the wife would be entitled to maintenance, but not so her sister, though obliged to observe the iddut.</p>
+<p>A wealthy</p>
+<p>When a man is rich,' and his wife has a servant, it is husband his duty to maintain the servant, provided the wife herself must be free. But if she is a slave she has no right to the mainmaintain his wife’s tenance of a servant; and if she have two servants, or servant. more, she is not entitled to the maintenance of more than one. There is some difference of opinion as to the kind of servant which a husband is bound to maintain.</p>
+<p>It is said that she must be a female slave of the wife, and, according to the Zahir Rewayut, he is not liable for the maintenance of any other than such a servant.</p>
+<p>If the husband be poor,? he is not bound to maintain his wife’s servant, though she should happen to have one; according to what Husn has reported as from Aboo Huneefa, and as is most correct. When a husband says to his wife, ‘I will not maintain your servant, but I will give you one of my own to serve you, and the wife refuses her assent, he is not entitled to insist, but may be compelled to maintain her own servant.</p>
+<p>When a woman sues for maintenance against her hus-</p>
+<p>In what circumband, and he appears to the action, and is a man liberal in stances his living, as having a well-supplied table,? the judge is maintenance is to not to decree against him though called upon by the wife be awarded to do so, unless it appears that he beats his wife and does against a husband not maintain her, in which case maintenance is to be who 18 decreed to her.</p>
+<p>If the husband is not a person who keeps present. a well-supplied table, the judge is to decree the wife’s maintenance every month, and order the husband to pay it. When a monthly maintenance is decreed, it should be paid every month, and if not paid, and the wife has to demand it every day, she may do so in the evening.</p>
+<p>When the</p>
+<p>And how it is to be judge is to pass his decree, and the husband is rich, eating ted. white bread and roast meat, while the woman is poor, or the reverse is the case, the condition of both should be taken into consideration, according to one set of opinions; but in the Zahir Rewayut it is said that regard should be had only to the condition of the man; and there are<sup id="fnref:p503-1"><a class="footnote-ref" href="#fn:p503-1">8</a></sup><sup id="fnref:p503-2"><a class="footnote-ref" href="#fn:p503-2">9</a></sup> also many opinions in favour of this view.'</p>
+<p>The Futwa, however, is said to be in accordance with the other.? When a judge has once decreed maintenance according to the rate of poverty, and the husband afterwards becomes rich, and the matter is again made the subject of contest, the maintenance should be completed up to the standard of the wealthy.</p>
+<p>If the woman be of a family where females are not Wife accustomed to do menial services for themselves, she ought to be supplied with food ready dressed, or the means of baking or cooking, and in any event should be furnished with all necessary and proper utensils.</p>
+<p>In these matters there is a difference between the wife and her servant, who, if she refuses to perform such offices for herself, has no right to maintenance from the husband of her mistress.</p>
+<p>Proper maintenance comprehends food, raiment, and lodging, as already observed ; and food is meal or flour, water, salt, wood, and oil.</p>
+<p>Asa husband should give his wife a sufficient supply of food, so ought he also to furnish her with such condiments as are usually eaten therewith. He ought also to furnish her with whatever is necessary for cleanliness according to the customs of the place, and a sufficiency of water to wash her person and clothes. But he is not bound to give her what administers to delight and enjoyment, such as khuzab and kohl, which he may give or withhold at his pleasure.</p>
+<p>But if he gives them, it is incumbent on her to make use of them.</p>
+<p>Nor is he under any obligation to furnish her with perfumes, except only so far as may be necessary to subdue the odour of perspiration ; nor even to supply her with medicine in sickness, nor the hire and fees of a physician, bleeder, or shaver.®<sup id="fnref:p504-1"><a class="footnote-ref" href="#fn:p504-1">10</a></sup><sup id="fnref:p504-2"><a class="footnote-ref" href="#fn:p504-2">11</a></sup><sup id="fnref:p504-3"><a class="footnote-ref" href="#fn:p504-3">12</a></sup></p>
+<p>When a man goes to the country, leaving hie wife in</p>
+<p>When maintetown, the judge may decree her maintenance against him, nance may notwithstanding his absence, and it is not necessary for be decreed out of the this purpose that he should be absent on a journey.</p>
+<p>property of he has left substance in his house of the same nature an absent husband. as is required for her maintenance, such as dirhems and deenars, or food, or cloth suitable for apparel, the judge may direct her to take out of that a sufficiency for her maintenance.</p>
+<p>And when the absent man has left property in the hands of a third party, maintenance may be decreed to her out of such property, whether it be held in trust, or deposit, or moozarubut, for him.</p>
+<p>In all cases in which</p>
+<p>Or taken by the wife a judge may decree maintenance to a wife out of the proherself. perty of her husband, she may lawfully take it herself out of the property without his order, to such an extent as may be justified by common usage.</p>
+<p>But where the property left by a husband in his own house or in deposit, is of a different nature from that which a woman is entitled to for maintenance, it can neither be sold by herself nor by the judge on account of her maintenance.</p>
+<p>And upon this point all are agreed.</p>
+<p>A man is not to be separated from his wife for in-</p>
+<p>Inability to mainability to maintain her.</p>
+<p>But the judge may direct her to tain a wife raise her maintenance by borrowing on his credit.</p>
+<p>And is nota sufficient if a judge should decree a separation, the decree would ground for not be valid; nor even though allowed by another judge separating her from would it become operative, because it is not within the her huspower of a judge to pass such a decree, for the reason band. already given, that inability to maintain a wife is not a sufficient reason for separating the parties.</p>
+<p>When a woman sues her husband for maintenance for</p>
+<p>Arrears of maintea time antecedent to any order of the judge, or mutual nance are agreement, of the parties, the judge is not to decree mainnot due unless tenance for the past.</p>
+<p>When a woman incurs debt as after against her husband before any decree of the judge or decree or agreement mutual agreement of the parties, she has no right of of parties. recourse against her husband whether he were absent or present.</p>
+<p>But if she should disburse anything for her maintenance out of her own property after the decree of the judge or a mutual agreement of the parties, she has a right of recourse against her husband.</p>
+<p>And so also when she contracts debt on account of it as against her husband, whether with or without the judge’s permission; except that when it is without his permission, she herself is alone responsible, and the creditor cannot have recourse against the husband, while if it is with the judge’s permission, she can transfer the ‘responsibility to her husband so as to give the creditor a right of action against him.</p>
+<p>When maintenance has been decreed against a husband Nor even then if the at so much the month, or the parties have come to a marriage is dismutual agreement for so much each month, and several solved by months are allowed to pass without his giving her anydeath or repudiathing, and she in the meantime raises her maintenance on tion. credit, or disburses it out of her own property, and then either the husband or the wife happens to die, the whole of what has been so raised or disbursed drops, or can no longer be recovered.</p>
+<p>And in like manner, if he should repudiate her, any arrears of maintenance that may have accumulated after the decree of the judge are irrecoverable.</p>
+<p>In the case of maintenance taken up on credit there is, however, a difference when it has been done in pursuance of the judge’s order ; for in that case it may be recovered notwithstanding the death of either of the parties, or the repudiation of the wife by the husband. And neither in the case of death nor of repudiation But advances of is a wife obliged to restore any maintenance which may mainutehave been paid to her in advance, though it should still nance cannot be be in her hands, unexpended.</p>
+<p>The same rule is applicreclaimed. able to raiment.</p>
+<p>And ifa man should give maintenance to a wife whom he had repudiated three times, during the cddut necessary to render a remarriage lawful, with a view to remarrying her, and she should refuse to marry herself to him, he may in all cases, according to the most authentic reports, reclaim it, whatever may have been the conditions under which the money was paid, because in such circumstances it is a bribe.</p>
+<p>When a husband is known to the judge to be poor, he</p>
+<p>449 is not to imprison him on account of his wife’s maintenance.</p>
+<p>Husband may be And when the judge is not cognisant of the fact, but the imprisoned wife calls upon him to imprison her husband, he is not to for wife's maintedo so at once, but to order him to pay, and warn him that nance, if he fail to do so he will be imprisoned.</p>
+<p>If after all this unless disabled by the woman should return to complain twice or thrice, the poverty. judge is then to imprison him ; and when he has kept him in prison two or three months according to some, and four according to others, but more properly for such a time as in the discretion of the judge may be sufficient to test his inability, he is to release him from gaol, but not to forbid the creditor from following him.</p>
+<p>Nay, she is still entitled to demand of him wherever he may go, and never to let him rest till he pay her, though he cannot be interdicted from the exercise of his powers of disposal.</p>
+<p>If the husband be rich, he is not to be released from prison till he pay the maintenance, unless with the consent of the wife.</p>
+<p>When maintenance has been decreed against a husband and he refuses to pay it, though rich, and the wife demands that he be imprisoned, the judge may order him to be imprisoned ; but it is not proper to doso on the first application, and he should postpone the matter two or three sittings, exciting or stimulating the husband on each occasion by having the matter brought before him : and if the husband should still persist in refusing to pay, he is at length to be imprisoned, as in the case of an ordinary debtor.</p>
+<p>Maintenance does not cease on the husband’s imprison-~</p>
+<p>The right to mainment; and the wife may be directed to raise it on credit, tenance to the end that she may still have recourse for it against continues notwithher husband.</p>
+<p>When the husband has been imprisoned, standin the judge may direct maintenance to the wife out of any husband’s imprisonproperty belonging to the husband of the same kind, to be ment. delivered to her; but when the property is of a different kind it cannot be sold, according to Aboo Huneefa, and all that can be done is to direct the husband to sell it; but both the disciples were of opinion that such property may lawfully be sold.</p>
+<p>And that being the case, in their opinion a commencement should be made with the sale of chattels, and if these should not be sufficient for the maintenance, recourse may then be had to the sale of G@kd7, or immovable property. Surety for</p>
+<p>A woman complains that her husband is about to be mainteabsent from her and demands a surety for her mainnance. tenance;</p>
+<p>she has no right to it, according to Aboo Huneefa, but according to Aboo Yoosuf it ought to be allowed for one month on a favourable construction.</p>
+<p>And when a surety is given by the husband for the When given, how maintenance of every month, the surety is bound for only long liable. one month.</p>
+<p>Butif the surety should say, ‘I am surety to you on behalf of your husband for a year’s maintenance,’ the surety would be bound for the whole year; and in like manner if he say,</p>
+<p>‘I am surety for your maintenance for ever, or ‘while you live, he is bound so long as the marriage subsists. Release</p>
+<p>When a woman has released her husband from maintefrom mainnance, by saying, ‘ You are free from my maintenance so tenance. long as I am your wife,’ the release is void if the judge had not at that time decreed her maintenance; and if he had decreed her maintenance at the rate of ten dirhems a month, the release would be valid as to the maintenance of the first month, but not for the maintenance of any more than that month; and if she should say to him, ‘ After thou hast waited a month I have released thee from my maintenance for the past and for the future,’ he would be released for the maintenance of the past, and also for the maintenance of one additional month, but not for any more.</p>
+<p>And if she should say, ‘I have released you from the maintenance of a year,’ he would not be released except for the first month, unless maintenance had been decreed for the year.</p>
+<p>When a man compounds with his wife for her mainte- Composition for nance at three dirhems a month, it is lawful.</p>
+<p>The prinmainteciple in cases of composition is, that if it be made for somenance, thing which a judge could lawfully decree immediately as maintenance against the husband,! the composition is to be<sup id="fnref:p508-1"><a class="footnote-ref" href="#fn:p508-1">13</a></sup> taken as a measure of the maintenance, not as something taken in lieu of it, and that whether the composition have taken plage before or after a decree of the judge awarding her maintenance, or a mutual agreement of the parties for so much the month.</p>
+<p>While if the composition be for something which the judge could not lawfully assign as maintenance—such as a slave, for instance, or a piece of cloth—it is only when it takes place before the decree of the judge, or the mutual agreement of the parties for so much the month, that it is to be regarded as a measure of the maintenance ; for, if the composition should not take place till after the decree or mutual agreement for so much the month, the composition would be regarded as something given and taken in lieu or exchange for it.</p>
+<p>And the difference between a composition regarded as a measure of maintenance, or as something in lieu of it, is this, that in the former case it admits of increase or reduction while it does not admit of either in the latter.</p>
+<p>Thus, in the case already put of a composition for three dirhems every month, if the wife should afterwards say, ‘ This amount is not sufficient for me,’ she is at liberty to litigate the matter for such an increase as may suffice, if the husband be rich; and if the husband should say, ‘I am unable to pay so much,’ though the judge is not to believe him on his mere word, yet if he find on inquiry that it is confirmed by the information of others, he may reduce the amount to what he is able to bear.</p>
+<p>And if the composition were for a piece of cloth, and it subsequently transpires that another person is entitled to it, then if the composition took place after the judge’s decree, or an agreement of the parties between themselves, the woman would have a right of recourse against her husband for the amount decreed or agreed upon; while if the composition took place before the decree or agreement, she could have recourse only for its value.</p>
+<p>What has been said with regard to compositions for maintenance, is also applicable to compositions for clothes.</p>
+<p>When a woman makes a composition for her maintenance The comand dress, and it is not much in excess of what is suitable to Position</p>
+<p>Ga2 one of the like condition, the composition will hold good; but if the excess is beyond all reasonable bounds, it must be returned, and the woman be content with the dress and maintenance of her equals.</p>
+<p>When a slave marries with the permission of his master, he is personally liable for his wife’s maintenance, and may be sold repeatedly on account of it.</p>
+<p>The master may, however, ransom him; and if the slave should die the liability ceases, whether the death be natural or by violence.</p>
+<p>When a man marries his female slave to his male slave the master is liable for her maintenance, whether he give her a separate place to live in or not, and dispense with her service or not; and if he refuse to maintain her he may be compelled.</p>
+<p>When a wife is a slave and her master allows her to live with her husband, and dispenses with her service, the husband is liable for her maintenance.</p>
+<p>While her services are required by her master the husband is not liable for her maintenance ; but if, while she is living with her husband slave is liable for'] she should be coming and going to her master, and doing her mainservice without any positive requisition on his part, it is tenance, said that her husband would still remain liable to maintain her.</p>
+<p>The dress, which it is incumbent on a husband to supply to his wife, is what is customary, and in quantity it must be suited to the season of the year, whether summer or winter.</p>
+<p>It is to be decreed twice a year for six months at a time, and if decreed for six months, she is not entitled to any more before the expiration of the term.</p>
+<p>If, then, the dress be torn within the term, and it should appear that if worn or used in the customary way this would not have happened, he is not liable for another, but otherwise he is liable ; while if, on the other hand, the dress should still be good at the expiration of the term, and it should appear that this has happened in consequence of its not having been worn, or only partially, and alternately with other clothes, she would be entitled to another dress, but otherwise not. It is also incumbent on the husband to give his wife a proper bed or cushions to sit or lean upon, according to his condi-</p>
+<p>MATRIMONIAL RESTRAINT.</p>
+<p>453 tion ; and in all cases where a husband is bound to supply the maintenance of his wife’s servant, he must also supply the servant's dress.</p>
+<p>A husband must lodge his wife in a bet or apartment</p>
+<p>Rules with regard to free from the intrusion of his, or even her own people, wife's lodging. without her permission ; and when a husband has lodged his wife in a munzil, or house by herself, and she complains to the judge of his beating and vexing her, and prays that her husband may be directed to lodge her among good people, who may be able to know whether he treats her well or ill, the judge should, if cognisant that the facts are as stated, rebuke the husband and forbid him to ill-treat her.</p>
+<p>If the judge is not cognisant of the facts, and the neighbours among whom she has been placed are respectable, he should inquire of them, and either rebuke the husband or reject the complaint, according to the answer he may receive from them to his inquiries,</p>
+<p>If, on the other hand, they are persons in whom he has no confidence, or who evidently lean towards the husband, the judge should order him to place her among good people, and then be guided in his future proceedings by the information which he may receive from them.</p>
+<p>A woman refuses to live with a co-wife, or relation of her husband, such as his mother :—if there be several apartmentsin the house, and she has one with a separate lock to herself, she cannot demand another from her husband; but if there be only one apartment, she may make such a demand.</p>
+<p>She has no right to say, ‘I will not live with your female slave or with your 0om-i-wulud.’</p>
+<p>There is some difference of opinion as to how far a hus-</p>
+<p>Matrimonial re-band can prevent his wife’s parents and relations from straint as entering his house to visit her; but, according to ‘our’</p>
+<p>to a wife's visiting. sheikhs he cannot prevent her parents from entering to her in his house on Fridays, though he may forbid their remaining with her; and the futwa agrees with this. like manner, he cannot prevent her from going out to them once every Friday, the futwa being in accordance with this also.</p>
+<p>But may he prevent other persons than her parents -from visiting her?</p>
+<p>Some say that he cannot prevent those 444 within the prohibited degrees from visiting her once a month, but, according to the sheikhs of Bulkhand the/futwa, it is only once in the year, and the rule is the same with the same difference of opinion as to her going out to visit her relatives within the prohibited degrees, such as her aunts, paternal‘or maternal, and sisters.</p>
+<p>But a husband cannot prevent her parents or her child by another husband from seeing and conversing with her at any time. Does not</p>
+<p>If a wife has rights against other parties, or others have prevent a rights against her, she may go out, with or without her wife from going out husband’s permission.</p>
+<p>And so also astopilgrimage.</p>
+<p>But on busias to receiving and returning the visits of strangers, and ness, or for pilgrimgoing out to marriage feasts, a husband should not allow age. them, nor should she go out for such purposes; and if he allow her, and she does go, they both incur the guilt of sin.</p>
+<p>He should also prevent her from going to the hummam or public baths.</p>
+<p>If he allow her to go out to a meeting for ‘ exhortation without novelty,’ there is no objection ; but she should not travel with her slave though an eunuch, nor with her majoogee son, nor, in ‘ our” time, with her foster-brother, nor with another woman. A girl too young for sexual feelings may travel with a husband’s son or mother’s husband.</p>
+<p>A wife is not entitled to give anything out of her A wife is not allowhusband’s house without his permission ; nor to fast, except ed to fust, as of positive duty. except as of positive duty.</p>
+<p>SECTION SECOND.</p>
+<p>Of the Maintenance of a Moottuddah.</p>
+<p>A mootituddah on account of repudiation is entitled to A woman separated maintenance and lodging, whether the repudiation be from her revocable, or irrevocable, or triple, and whether she be husband for any pregnant or not.</p>
+<p>The principle of this is, that when cause than separation is induced by any cause proceeding from the her own fault, is husband, or by any cause proceeding from the wife in entitled exercise of a right, or by any cause proceeding from a third to mainjenance party, the wife is entitled to maintenance during her iddut. idaut But if the separation is induced by any fault of the wife, she is not entitled to it.</p>
+<p>A mooldunah, or imprecated woman, is entitled to maintenance and lodging.</p>
+<p>So also a woman separated by khoola or eela, or by reason of the apostasy of her husband, or of his having connection with her mother.</p>
+<p>So also the wife of an impotent man, when she elects to be separated from her husband, and a young girl who avails herself of the option of puberty on arriving at the proper age, and a woman who after consummation has been separated from her husband for inequality.</p>
+<p>But if a woman should apostatize, or submit to the embraces of her husband’s son or father, or should touch them with desire, she would have no title to maintenance.</p>
+<p>Otherwise, however, if the connection were against her will.! And she does not lose her right to lodging whatever be the cause of separation ; because residence with her husband is in consequence of a right which he has over her, while maintenance is in consequence of a right which she has against him?</p>
+<p>When a wife who has apostatized returns to the faith</p>
+<p>When exwhile her iddut is still subsisting, she has no right to cluded from mainmaintenance; contrary to the case of a nashizah, or rebeltenance by lious wife, who has been repudiated and returns to her the cause of separaallegiance during the iddut; for she regains her title to tion, she maintenance. The principle of this is, that when a woman’s does not become right to maintenance is made void, not by the cause of entitled by separation, but by some other cause supervening during removal of the cause. her iddut, it revives with the removal of the cause; and that when the right to maintenance is made void by the separation itself, it is not revived by the removal of the cause.</p>
+<p>When a woman has been repudiated three times, and has then apostatized, her right to maintenance drops; but it is by reason of the imprisonment to which she is liable, and not of the apostasy (for if she is not imprisoned, but allowed to remain in her husband’s house, she continues to be entitled to maintenance); and, therefore, if she repents and returns to her husband’s house, her right</p>
+<p>Ksfayah, vol. ii., p. 8865. revives by the removal of the supervening cause, that is, the imprisonment.</p>
+<p>It is necessary that the repudiation be triple or absolute ; for a moodtuddah on account of a revocable repudiation, when she apostatizes, has no right to maintenance, whether she be imprisoned or not.</p>
+<p>A widow has no right to maintenance, whether she be A widow is not enpregnant or not; because the restraint to which she is titled to liable is for the sake of the law and not of her husband, maintenance the iddut of widowhood being a religious observance, for during her which reason it is that it is reckoned by months, and not iddut, by courses, as it would be if the object were merely to ascertain whether she is pregnant or not.'</p>
+<p>Anoom-i~wulud when pregnant is entitled to maintenance as against the whole of the estate of her deceased master.</p>
+<p>When iddut has become incumbent on a woman, and When the right to she is imprisoned on account of any right against her, the mainteright to maintenance drops.</p>
+<p>And when a moodtuddah nance may be lost does not confine herself to the house of her tddui, but during abides there at times, and comes out at times, she has no iddut. right to maintenance.</p>
+<p>When a woman who is nashizah, or rebellious, is repudiated, she may return to her husband’s house, and take her maintenance.</p>
+<p>As a mooatuddah is entitled to maintenance during her Amount deteriddut, so also she is entitled to clothing.</p>
+<p>Her maintenance mined in must be sufficient, according to a medium of sufficiency. the same way as It is not a fixed sum, but is like the maintenance of marthat of a _Yiage, and is to be determined in each case by the like wife. considerations.</p>
+<p>A mooatuddah who has neglected to sue for her main- Maintenance tenance, and to whom none has been assigned by the judge, cannot be till the expiration of her zddut, has no longer any right recovered. against &amp; to it.</p>
+<p>And even though maintenance should have been husband assigned to her by the judge, yet if she receive nothing unless claimed or from her husband till the expiration of her zddut, she has decreed no recourse against him unless she had actually incurred during the tddut. debt on account of it by direction of the judge.</p>
+<p>A man absents himself from his wife, and she marries<sup id="fnref:p514-1"><a class="footnote-ref" href="#fn:p514-1">14</a></sup> another husband who consummates with her; the first</p>
+<p>Case of a woman husband then returns, and the judge pronounces a separamarrying tion between her and the second, whereupon an iddut during her husband's becomes incumbent on her; yet she is not entitled to absence, or maintenance during it, either from the first husband or the before the expiration second.</p>
+<p>A man repudiates his wife three times after conher summation, and before the expiration of her tddut she tddut. marries another who consummates with her, and the judge then makes a separation between them ; she is entitled to maintenance and lodging from the first husband, according to Aboo Huneefa.</p>
+<p>When a man’s wife intermarries with another man who consummates with her, and the judge then makes a separation between them, after which the first husband, getting information of the facts, repudiates her three times, though an zddut is incumbent on her for both husbands, she is not entitled to maintenance from either.</p>
+<p>When a man repudiates his wife irrevocably —she being</p>
+<p>A woman cannot a slave whom her master had permitted to reside with her acquire husband, so as to entitle her to maintenance from himduring the iddut a and her master then recalls her to his service (by which right to means her right to maintenance drops), but subsequently maintenance wishes to return her to her husband that she may receive which she her maintenance from him, he may lawfully do so,</p>
+<p>But had not at the time of if he had never permitted her to reside with her husband, separauntil the repudiation took place, he would then have no tion. right to return her on his hands during the iddut so as to oblige him to maintain her.</p>
+<p>The principle in this case is that if a woman who is entitled to maintenance at the time of repudiation should by any means lose her right to it during the iddut, she may return and reclaim it from her husband; but that a woman who is not entitled to maintenance at the time of her repudiation, can have no right to it during the iddut, with the single exception of a nashizah.!</p>
+<p>When a man has emancipated his oom-i-wulud, she has no right to<sup id="fnref:p515-1"><a class="footnote-ref" href="#fn:p515-1">15</a></sup></p>
+<p>maintenance during her zddwt; and in like manner if her master should die, so that she would be emancipated by his death, she would have no right to maintenance out of his estate; but if she has a child, her maintenance will be out of the share of her child.*</p>
+<p>When two witnesses testify against a man that he has A wife is entitled to repudiated his wife thrice, the judge ought to prohibit maintehim from having connection with her whether she be nance during an suing for or denying the repudiation, while he is employed investigain the purgation of the witnesses ; but he is not to remove tion relating to an her at this stage from the house of her husband, and should irrevocable place a female ameen with her to forbid the approach of repudiation if the her husband, even though he be a just man.</p>
+<p>The mainmarriage tenance of the ameen is to be paid out of the bezt-ool~mal, was consummuated, or public treasury; and if the wife should demand maintenance, the judge is to award it for the time of the iddut, if consummation had taken place, but otherwise not, until he can make his investigation regarding the witnesses;</p>
+<p>and if the inquiry should be prolonged till the expiration of the iddut, no further maintenance is to be assigned.</p>
+<p>If the purgation should turn out in favour of the witnesses, the judge is then to make a separation between the parties, and to deliver to her the maintenance ; otherwise she must, if she had received it, restore it to her husband.</p>
+<p>THE MAINTENANCE OF OHILDREN.</p>
+<p>459</p>
+<p>CHAPTER II.</p>
+<p>OF THE MAINTENANCE OF CHILDREN. A FATHER is bound to maintain his young children; and</p>
+<p>A father must no one shares the obligation with him.</p>
+<p>When the child maintain is a suckling, and its mother is married to the father she cannot be compelled to suckle it if the child will take the milk of another woman. But if the child refuses the milk of any other than the mother, she may be compelled to suckle it, though there is some difference of opinion on the subject.</p>
+<p>And if neither the father nor the child has any property, the mother may be compelled to suckle it, according to general agreement.</p>
+<p>The father is obliged to provide a nurse for his infant and hire child at his own expense when the child has no property a nurse for an infant; of its own.</p>
+<p>When it has property, the expense of suckling may be taken out of the property.</p>
+<p>The nurse should be hired to suckle the child at the mother’s residence, when one can be found to do so.</p>
+<p>But a nurse is not obliged to remain by the child in the mother’s apartment, if that were not part of the agreement, and the child can do without her in the intervals of suckling.</p>
+<p>When the nurse refuses to suckle the child at the mother’s residence,: and there was no stipulation in the contract of hiring that she should do so, she may take the infant away to her own house, and suckle it there.</p>
+<p>If it were made a condition that she should suckle it at the residence of the child’s mother, she must act in conformity with her agreement. When a man’s absolute slave, or oom-i-wulud, has borne him a child, he may compel her to suckle it, because her milk and her services are both the property of her master; or he may deliver the child to another woman to be suckled, even though the mother should desire to suckle it herself. When a nurse has been hired to suckle a child for a month, and the month has expired, but the child refuses to take the milk of another woman, the nurse may be compelled to renew the contract of hiring to nurse the child.</p>
+<p>It is not lawful to hire the child’s own mother to suckle but cannot hire his it while she is the wife of the father, or in zddut to him wife to for a revocable repudiation.</p>
+<p>If the 7ddut be for an irresuckle her own child. vocable or triple repudiation, she is entitled to hire for suckling her child.</p>
+<p>After the expiration of her iddut, there is no objection to the hiring of the child’s mother to suckle it, and if the father should bring another woman for that purpose, the mother being willing to suckle it at the same hire as the strange woman or without any hire at all, she is entitled to the preference.</p>
+<p>A man may lawfully hire his wife or moodtuddah to suckle his child by another woman.</p>
+<p>After a child has been weaned, the judge is to assign After a child has maintenance for it agreeably to the condition of the father, been weanand deliver it to the mother to be expended on the child. ed, its mainte- But if confidence cannot be placed in the mother, the mainnance tenance is to be committed to some other person to be laid should be delivered out for the child’s benefit. to its</p>
+<p>If a man who is in straitened circumstances, and has mother. a young child, is able to earn anything for its maintenance, A poor man may it is incumbent on him to do so, and if he refuse he may be combe imprisoned.</p>
+<p>Though he should be unable to earn anypelled to thing, the judge is still to decree maintenance against him, work for his chiland to direct the mother to borrow for it on her husband’s dren’s maintecredit, and when he is in easier circumstances she may nance have recourse against him for it. In like manner, when the father is able, but refuses, and the judge has decreed the maintenance of a child against him, or when, after decree against him, he abandons the child without leaving the means of subsistence, and the mother incurs debt for its maintenance under the direction of the judge, she may have recourse to her husband for it, and the father may be imprisoned for the maintenance of the child, though he should not be liable to imprisonment for other debts.</p>
+<p>An infidel may be compelled to maintain his Mooslim</p>
+<p>An infidel may be child; and, in like manner, a Mooslin. may be compelled compelled to maintain his infirm infidel child.</p>
+<p>to maintain a</p>
+<p>The maintenance of a boy after he has been weaned may</p>
+<p>Mooslim be taken out of his own property when he hasany.' If the child, and vice vered. property is not available, the father may be ordered by the</p>
+<p>When a judge to maintain him, reserving his recourse against the boy has property ; but if the father should maintain him without roperty, is maintesuch order, he has no such right of recourse unless he had nance, called on witnesses at the time to attest that he reserved after weaning, his remedy against the property.</p>
+<p>And if the child has may be lands, cloaks or other clothes, the father may sell the whole taken out of it. of them, if necessary, for his maintenance.</p>
+<p>When the father is poor and the child’s paternal grand-</p>
+<p>Liability of the father is rich, and the child’s own property is unavailable, the grandfather may be directed to maintain him, andthe gra amount will be a debt due to him from the father, for which the grandfather may have recourse against him; after which the father may reimburse himself by having recourse against the child’s property if there be any.</p>
+<p>When the father is infirm and the child has no property of his own the paternal grandfather may be ordered to maintain him without right of recourse against anyone; and, in like manner, if the child’s mother be rich, or its grandmother be rich, while its father is poor, she may be ordered to maintain the child, and the maintenance will be a debt against the father if he be not infirm, but, if he be so, he is not liable.</p>
+<p>A mother is the first of the kindred to take the burden</p>
+<p>The mother is of maintenance; so that if the father is poor, and the liable next mother is rich, and the young child has also a rich grandafter the father for father, the mother should be ordered to maintain the child the mainout of her own property, with a right of recourse against tenance of her chilthe father ; and the grandfather is not to be called upon dren.<sup id="fnref:p519-1"><a class="footnote-ref" href="#fn:p519-1">16</a></sup> to do so. When the father is poor, and has a rich brother, he may be ordered to maintain the child, with right of recourse against the father.</p>
+<p>When male children have strength enough to work for A father may re-their livelihood, though not actually adult, the father may quire his set them to work for their own maintenance, or hire them male children to out, and maintain them out of their wages; but he has no work for their mainpower to hire females out for work or service.</p>
+<p>Whena tenance father has set his male children to work, and they are when strong earning something, he should lay by the surplus of their enough. earnings, if any be left after providing for their maintenance, until they arrive at puberty.</p>
+<p>But if the father be a spendthrift, he is not to be entrusted with the surplus, and the judge should take it out of his hands, and place it with a trustee, to keep for the boy until he arrive at puberty, and then to deliver it over to him.</p>
+<p>Hulwaee has said that the sons of the better orders,! whom it is not the practice of men to set to hire, are to be treated as weak; and so also students of learning, when unable to earn anything; and their right to maintenance from their fathers does not abate while engaged in legal studies.</p>
+<p>A father must maintain his female children absolutely Females must be until they are married, when they have no property of maintheir own.</p>
+<p>But he is not obliged to maintain his adult tained till marriage, male children unless they are disabled by infirmity or disease.</p>
+<p>Though one is actually able to work, yet if work is not suitable or proper for him, he is held to be weak and unable.</p>
+<p>It is also incumbent on a father to maintain his son’s wife, when the son is young, poor, or infirm.</p>
+<p>It is stated, however, in the Mubsoot that a father cannot be compelled to maintain the wife of his son. When an adult male who is weak or lame, or has both his hands withered so as to be unable to use them, or is insane or paralytic, has property of his own, he is to be maintained out of it; but if he has none, and his father and mother are in easy circumstances, the father is bound to maintain him.<sup id="fnref:p520-1"><a class="footnote-ref" href="#fn:p520-1">17</a></sup></p>
+<p>When a woman has compounded with her husband for</p>
+<p>A woman may comthe maintenance of their young children, the composition pound for is lawful, whether the husband be rich or poor; but if the maintenance of it should afterwards appear that the maintenance is much her young in excess of what is requisite, it may be reduced, and if children. insufficient, it must be made up to the proper amount.</p>
+<p>When a man is absent, but has left available property,</p>
+<p>Persons to whom maintenance may be ordered out of it by the judge to the maintefollowing persons if they are poor, but to none other, nance may beassigned viz., his parents; his male children if young, or, though by the adult, if unable to gain their livelihood; his female children, judge out of the prowhether young or adult; and his wife.</p>
+<p>Ifthe property is perty of an in the hands of the parties‘ themselves, the judge may absentee. direct them to take their maintenance out of it.</p>
+<p>So also when the property -is in deposit with another person, or the absentee has credits owing to him, maintenance may be ordered out of the property or credits.</p>
+<p>When the absentee has left property in the hands of</p>
+<p>The same persons his parents, wife, or child, of the same kind as that to which may take they are entitled for maintenance, they may lawfully take their mainit for that purpose, without incurring any responsibility.</p>
+<p>tenance out of an But if another person in whose hands there is property absentee’s of the absentee should give them maintenance out of it without the order of a judge, he would be responsible. When the property which the absentee has left in the hands of his parents, wife, or child, is of a different kind from that to which they are entitled for maintenance, all are agreed that none but the father can dispose of it.</p>
+<p>but a father only father can sell the chattels of an adult son who is absent, can sell the but he cannot sell his G@kdr or immovable property; and property. he can sell both the chattels and the dkdr of his minor or iasane son who is absent, on account of his own maintenance, and that of the wife and child of the absentee.!</p>
+<p>When a person has died leaving property and young</p>
+<p>Maintenance of children, their maintenance is to be taken out of their persons enshares in the estate.</p>
+<p>And the rule is the same with re-titled to share in gard to all others who have any share in it; including his<sup id="fnref:p521-1"><a class="footnote-ref" href="#fn:p521-1">18</a></sup> wife, whether she be pregnant or not.</p>
+<p>If the person has an inheritance to be left an executor, it is his duty to maintain the minor taken out children out of their shares, otherwise the judge should of their shares, order to each of them out of his share as much as may be required for that purpose, and buy, if necessary, a servant for them, together with whatever else may be required. When no executor has been appointed by the deceased, who has left both adult and minor children, the judge should appoint an executor; and if there be no judge, and the elder children maintain the younger out of their shares of the property, though they are legally responsible, they are justifiable, as between themselves and their consciences, for so meddling with the shares of the younger children.</p>
+<p>CHAPTER III.</p>
+<p>OF THE MAINTENANCE OF RELATIVES. A CHILD in easy circumstances may be compelled</p>
+<p>Children in easy maintain his poor parents, whether they be Mooslim or cireumzimmee, and whether they are able to earn anything for stances are bound to themselves or not.</p>
+<p>But heis not obliged to maintain them maintain if they are Hurhees, or aliens, though moostamms.</p>
+<p>Noone their poor parents, shares with a child the obligation of maintaining his poor though parents.</p>
+<p>By easiness of circumstances is to be understood able to earn someéthe possession of property equal to a nisab, according to thing for Aboo Yoosuf, whose opinion has been adopted for the themselves. futwa.</p>
+<p>And the nisab in question is that the possession of which forbids the acceptance of alms, or, in other words, a surplus of 200 dirheme over one’s own necessities.!</p>
+<p>When there is a mixture of male and female children,</p>
+<p>Male and female the maintenance of both parents is on them alike. So, also, children if a man has two sons, one having only a nisab and the are equally other his superior in wealth, or one a Mooslim and the liable. other a zimmee, they are both equally liable; and if the judge has decreed maintenance against both, and one refuses to give his share, the other should be ordered to pay the whole, with a right of recourse against the defaulter for his proportion.</p>
+<p>A son is not obliged to maintain the wife or oom-~i-wulud of his father, not being his own mother, unless the father is weak and helpless, and requires the assistance of a servant.</p>
+<p>In that case, the son may be compelled to supply the maintenance of some one<sup id="fnref:p523-1"><a class="footnote-ref" href="#fn:p523-1">19</a></sup></p>
+<p>to aid him; and it matters not whether the person is a wife ora slave.</p>
+<p>When the father has two or more wives, the maintenance of one should be delivered to him to dispense among them all.</p>
+<p>If a father who is poor has young children who are in want, and an adult son who is in easy circumstances, the latter may be compelled to maintain both the father and the young children.</p>
+<p>When a mother is poor, her son is bound to maintain her, A son in straitened though he be in straitened circumstances himself, and she circumnot infirm.</p>
+<p>When a son is able to maintain only one of stances is bound to his parents, the mother has the better right; and if he have maintain both parents and a minor son, and is able to maintain only his mother when poor.</p>
+<p>one of them, the son has the preferable right.</p>
+<p>When he has both parents and cannot afford maintenance to eituer of them, he should take them to live with him, that they may participate in what food he has for himself.</p>
+<p>When a son, though poor, is earning something, and Anda son who, his father is infirm, the son should allow the father to share though his food with him.</p>
+<p>And when a father who is poor and poor, is earning earning nothing applies to the judge against a son, who, something, though also poor, is earning something, saying, ‘ My son is oblig to support earns enough to maintain me,’ the judge should inquire his poor into the earnings of the son, and if there is any surplus father who is earning above his own food he should constrain him to maintain his nothing.</p>
+<p>father; if there is no surplus above his own food, a judicial order cannot be passed against him, but as a matter of conscience he may be required to maintain his father.</p>
+<p>This is when the son is alone.</p>
+<p>If he hasa wife and young children, all that he can be compelled to do is to bring his father into his family and maintain him like one of them ; and he is not obliged to provide him with separate maintenance.</p>
+<p>When the father is able to earn something for himself, opinions differ as to the son’s liability to maintain him, some saying that he is liable and others that he is not.</p>
+<p>A grandfather is entitled to maintenance on the sole Grandparents are condition of being poor, as in the case of a father; and also ena grandfather on the mother’s side is like a grandfather on "titled to maintethe father’s; and grandmothers on either side are also nance entitled to maintenance, being in this respect like grandfrom their descendfathers.</p>
+<p>ants.</p>
+<p>Every relative within the prohibited degrees is entitled</p>
+<p>All persons to maintenance, provided that, if a male, he is either a child not themselves and poor, or, if adult, that he is infirm or blind and poor, are obliged and if a female, that she is poor whether a child or adult.</p>
+<p>to maintain their The liability of a person to maintain these relatives is in poor relaproportion to his share in their inheritance, not (of course)</p>
+<p>tives within the prohis actual share, for no one can have any share in the hibited inheritance of another till aftér his death, but his capacity degrees, to inherit.!.</p>
+<p>And this rule is applicable only among persons who are equal in respect of propinquity.?</p>
+<p>No adult male, if in health, is entitled to maintenance though he is poor; but a person is obliged to maintain his adult female relatives though in health of body, if they require it.</p>
+<p>The maintenance of a mere relative is not incumbent on any poor person ; contrary to the maintenance of a wife and child,’ for whom poor and rich are equally liable.</p>
+<p>No one shares with a husband the obligation of main-</p>
+<p>Husband alone taining his wife, as already observed.</p>
+<p>So that if a woman</p>
+<p>-liable for should have a poor husband, and a son by another husband, the maintenance of or a father or a brother, in easy circumstances, the husband, his wife. and not the son, father, or brother, is liable for her maintenance.</p>
+<p>These, however, when in easy circumstances, may be ordered to maintain her, and to have recourse against her husband when able for the amount expended.</p>
+<p>When a poor person has a father and a son’s son, both in</p>
+<p>Among relatives easy circumstances, the father is liable for his maintenance;</p>
+<p>within the and when there is a daughter and a son’s son, the daughter rohibited egreesthe only is liable, though they both divide the inheritance liability between them.‘</p>
+<p>So also, when there is a daughter’s for majntenance is daughter, or daughter’s son, and a full brother, the child of regulated</p>
+<p>—Ilst, by the daughter, whether male or female, is liable, though the propinbrother is entitled to the inheritance.</p>
+<p>When a person has quity; a parent and a child, both in easy circumstances, the latter<sup id="fnref:p525-1"><a class="footnote-ref" href="#fn:p525-1">20</a></sup><sup id="fnref:p525-2"><a class="footnote-ref" href="#fn:p525-2">21</a></sup><sup id="fnref:p525-3"><a class="footnote-ref" href="#fn:p525-3">22</a></sup> is liable, though both are equally near tohim.'’</p>
+<p>But if he have a grandfather and a son’s son, they are liable for his maintenance in proportion to their shares in the inheritance, that is, the grandfather for a sixth, and the son’s son for the remainder.</p>
+<p>If a poor person has a Christian son and a Mooslim brother, both in easy circumstances, the son is liable for the maintenance though the brother would take the inheritance.*</p>
+<p>Ifhe hasa mother and grandfather, they 2nd, by ine heritance. are both liable in proportion to their shares as heirs, that is, the mother in one third, and the grandfather in two thirds.</p>
+<p>So also, when with the mother there is a full brother, or the son of a full brother, or a full paternal uncle, or any other of the dswbah or residuaries, the maintenance is on them by thirds according to the rules of inheritance.</p>
+<p>When there is a full maternal uncle and the son of a full paternal uncle, the liability for maintenance ison the former, though the latter would have the inheritance; because the condition of liability is wanting in the latter, who is not within the forbidden degrees.</p>
+<p>Whenever there is kindred without prohibition, as in the case of the paternal uncle’s son, or prohibition without kindred as in the case of a brother or sister by fosterage, or kindred and prohibition, but the prohibition not arising out of kinship, a8 in the case of an uncle’s son who is also a brother by fosterage, there is no liability for maintenance.</p>
+<p>If a man have a paternal uncle and aunt, and a maternal Rule for regulating aunt, his maintenance is on the uncle; and if the uncle be the liam straitened circumstances it is on both the others.</p>
+<p>The bility of remoter principle in this case is, that when a person who takes the relatives whole of the inheritance is in straitened circumstances, his when the nearer is inability is the same as death, and being as it were dead, poor. the maintenance is cast on the remaining relatives in the same proportions asthey would be entitled to in the inheritance of the person to be maintained, if the other were not<sup id="fnref:p526-1"><a class="footnote-ref" href="#fn:p526-1">23</a></sup><sup id="fnref:p526-2"><a class="footnote-ref" href="#fn:p526-2">24</a></sup></p>
+<p>OF POOR RELATIONS.</p>
+<p>469 in existence ; and that when one who takes only a part of the inheritance is in straitened circumstances, he is not to be treated as if he were dead, and the maintenance is cast on the others, according to the shares of the inheritance to which they would be entitled if they should succeed together with him.</p>
+<p>In further explanation of this principle, take the case of a poor person unable to earn anything, and having a son also poor and unable to earn anything, or an infant, and three brothers of different kinds. In these circumstances, the maintenance of the father is on his full brother, and his half brother by the mother, in sixths, that is, one sixth on the latter, and five sixths on the former, and the maintenance of the child is on the former alone.'</p>
+<p>If, instead of brothers, the man has three sisters of different kinds, they are liable for his maintenance in fifths, that is, the full sister for three fifths of it, the half sister on the father’s side for one fifth, and the half sister on the mother’s side for the remaining fifth, according to their respective shares in his inheritance; and the maintenance of the son is on his full paternal auntalone.</p>
+<p>ISfwe now suppose that, instead of ason, there is a daughter, and all the other circumstances are the same, the maintenance of the father in the case of brothers of different kinds is on his full brother, and in the case of sisters of different kinds on his full sister</p>
+<p>;? and the maintenance of the daughter in<sup id="fnref:p527-1"><a class="footnote-ref" href="#fn:p527-1">25</a></sup><sup id="fnref:p527-2"><a class="footnote-ref" href="#fn:p527-2">26</a></sup></p>
+<p>470 like manner is on the full paternal uncle or paternal aunt.!</p>
+<p>Maintenance is not due where there is a difference of Difference of religion religion, except {0 a wife, both parents, grandfathers, and prevents a grandmothers, a child, and the child of a child.</p>
+<p>And a right to mainte-</p>
+<p>Christian is not liable for the maintenance of his Mooslum nance exbrother, nor a Mooslim liable for the maintenance of his cept in the case of</p>
+<p>Christian brother.</p>
+<p>Neither a Mooslim nor zimmee can wife, pabe compelled to maintain his parents who are hurbees, rents, and child.</p>
+<p>or aliens, though they should be living as moostamins or under protection within the Mussulman territory; and, in like manner, a hurbee who has come into ‘ our’</p>
+<p>territory under protection cannot be compelled to maintain his</p>
+<p>Mooslim or zimmee parents.</p>
+<p>Zimmees among themselves are, in the matter of main- Zimmees are liable tenance, like Mooslims, even though they should be of for maindifferent religions.</p>
+<p>When a zummee has embraced the tenance among faith, and his wife, not being a kitabeeah, refuses Islam, and thema separation is consequently made between them, she has eclyes, notwithstandno right to maintenance during the iddut; but when the ing a difwife embraces the faith, and the husband rejects it, and ference of religion.</p>
+<p>a separation takes place in consequence, she is entitled to both maintenance and lodging during the continuance of the iddut.</p>
+<p>When a zvmmee has married a relative within the prohibited degrees, and this is allowed by his religion, and the wife claims from him the maintenance of a wife, it should be decreed to her, according to the analogy of</p>
+<p>Aboo Huneefa’s opinion; and all are agreed that in the case of a marriage without witnesses, the wife is entitled to maintenance.<sup id="fnref:p528-1"><a class="footnote-ref" href="#fn:p528-1">27</a></sup></p>
+<p>THE MAINTENANCE OF SLAVES.</p>
+<p>471</p>
+<p>CHAPTER IV.</p>
+<p>OF THE MAINTENANCE OF SLAVES. A MAN is obliged to maintain his male and female slaves, A master whether they are absolute slaves, moodubburs, or oom-i- 1, seb wuluds, and whether young or old, infirm or in health, tain his blind or seeing, pledged or let to hire.</p>
+<p>Ifa master should eel refuse to maintain his slaves, those of them who are qualified should be let out to hire, and supported out of their wages; and those of them who for some reason are not qualified, as for instance by tenderness of years, or the like, the master should be ordered to maintain, with the alternative of selling them, if any are absolute slaves. But if they are moodubburs or oom-~-wuluds, and cannot therefore be sold, he may be compelled to maintain them. When a female is of a description that is not usually let out to hire—being beautiful, and therefore likely to excite contention—the master should be compelled either to maintain or sell her.</p>
+<p>When the gains of a slave are not sufficient for his or her maintenance, the deficiency must be supplied by the master, and the surplus, if any, belongs to him.</p>
+<p>The proper quantity of aslave’s maintenance isa suffi- Quantity ciency of the ordinary food of the city, with its condiments. (Cr ey The same rule is applicable to clothes, which it is unlawful food. to limit to the mere covering of the loins.</p>
+<p>When the master supplies the slave with food, condiments, and clothes it is not necessary that they should be committed to the slave himself.</p>
+<p>But when a master has several slaves, he should be equal in his treatment of them in respect of food, condiments, and clothes; and in like manner with regard 472 to his female slaves.</p>
+<p>And when a slave objects to the quality of his food, and brings it to his master, the master should make him sit down to eat with himself; and if the slave should decline to do so out of respect for his master, the master should help him out of his own dish; but seating the slave by himself is better, as conducive to humility and generosity of disposition.</p>
+<p>Female slaves kept for pleasure may be dressed better than others from a regard to custom.</p>
+<p>It is incumbent on a master to buy water for the purification of his slaves.</p>
+<p>He is not obliged to maintain his mookatub, or a partially emancipated slave. Slave’s re-</p>
+<p>When a man has a slave whom he does not maintain, the master #00 the slave is able to earn something for himself, he is failsto not at liberty to eat of his master’s food without his conhim, ‘ain sent; but if he is weak, he may do so.</p>
+<p>If the slave is able, but the master forbids him, to earn for himself, the slave may say to his master, ‘ Either permit me to earn for myself, or maintain me ;’ and if the master should refuse to do either, the slave may then help himself out of his master’s property. Who,</p>
+<p>The maintenance of a slave who has been sold is on the severa] 8€Ller while the slave remains in his possession, that of a reons deposited slave is on the depositor, and that of one who tereste in 18 borrowed on the borrower.</p>
+<p>A slave who is bequeathed aslave,is in property to one person while his service is bequeathed to Saar another, must be maintained by the latter, because he has him. the benefit of his services.</p>
+<p>But if the slave is too young for service, the owner is obliged to maintain him till he is able to work, when the obligation is transferred to the person who has the benefit of his service.</p>
+<p>If the slave should fall sick, and his sickness be such as to disable him for work, his maintenance is cast on his owner.</p>
+<p>But if, notwithstanding his sickness, he is still able for service, he must be maintained by the person who has the benefit of</p>
+<p>When afemale slave is bequeathed to one person, and the child of which she is pregnant to another, the former must maintain her.</p>
+<p>The maintenance of a slave who is the property of two persons is obligatory on both in proportion</p>
+<p>TREATMENT OF THE LOWER ANIMALS.</p>
+<p>473 to their shares.</p>
+<p>Yet if one of them in the absence of the other supply the whole of the maintenance, without the permission of the judge, his doing so is a voluntary act on his part, and he has no right of recourse against his co-partner.</p>
+<p>When a man has emancipated a little slave, whether malé or female, the maintenance of the slave is not on the emancipator, but on the bezt-ool-mal, or public treasury, slaves. when the child has no property of his own; and, in like manner the maintenance of the aged, infirm, and diseased, is on the public treasury when they have no property nor near relations of their own.</p>
+<p>When an emancipated slave is adult and in health, he must maintain himself by his own earnings.</p>
+<p>When a man is the proprietor of a beast of burden, it is</p>
+<p>Treatment of the incumbent on him to supply it with food and water.</p>
+<p>But lower he cannot be compelled to do go, nor to sell it, though he animals. may be enjoined, as a matter of conscience, to feed the animal or to sell it.</p>
+<p>It is abominable to overmilk a beast when it would be injurious from a deficiency in the supply of its food; it is also abominable to neglect milking it altogether.</p>
+<p>It is also proper to pare the animal’s hoofs, and to avoid taking more of its milk than the surplus after its young has had enough while the young is unable to feed by itself.</p>
+<p>It is also abominable to overload an animal or prolong its travel beyond its strength, and the like. When a beast is the property of two persons, one of whom refuses to maintain it and the other applies to the judge for an order to do so, that he may not be a voluntary in the matter, the judge should order the recusant either to sell his share in the animal or to contribute to its maintenance.</p>
+<p>When a man has bees he should leave some part of the honey in their hives, and the quantity left should be greater in winter than during the rest .of the year; but if he supplies them with other food, it is not necessary that he should leave them any of the honey.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0532.jpg" alt="Page 532 of the scan: a picture, a plate or a page with little text." loading="lazy" width="576" height="911">
+<figcaption><strong>Scan page 532.</strong> Page 532 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 499–532 of the <a href="https://archive.org/details/fatawa-alamgiri-english-translation_compress">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p499-1">
+<p>Nufukdt, pl. of nufukut.&#160;<a class="footnote-backref" href="#fnref:p499-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p499-2">
+<p>Doorr ool Mookdtar, p. 288.&#160;<a class="footnote-backref" href="#fnref:p499-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p499-3">
+<p>Fut. Al, vol. i., p. 782.&#160;<a class="footnote-backref" href="#fnref:p499-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p499-4">
+<p>As to the proper age, see ante, p. 54,&#160;<a class="footnote-backref" href="#fnref:p499-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p500-1">
+<p>The author of the Hidayah seems to be of this opinion; for he says that a wife is entitled to maintenance from her husband when she has surrendered herself to him in his house, and assigns as a reason of the right that it is the juza, or consequence of thttbas, that is, submission to hoods, or restraint; placing the maintenance of a wife on the same footing as that of a person who is imprisoned on account of a right due to another, and is entitled to maintenance from him.</p>
+<p>But the commentators on the passage say that the Zahir Rewayut and the Mubsoot are the other way, and the [Skt.] is in accordance with them.— Hidayah and Kifayah, vol. ii., p. 870; and Inayah, vol. ii., p- 299.&#160;<a class="footnote-backref" href="#fnref:p500-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p500-2">
+<p>See ante, p. 125.&#160;<a class="footnote-backref" href="#fnref:p500-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p501-1">
+<p>Doorr ool Mookhtar, p. 2865.&#160;<a class="footnote-backref" href="#fnref:p501-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p503-1">
+<p>Moosir.</p>
+<p>Literally, ‘in easy circumstances.’</p>
+<p>See post, p. 465,&#160;<a class="footnote-backref" href="#fnref:p503-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p503-2">
+<p>Mootssur.</p>
+<p>Literally, ‘ straitened.’ &gt; Literally, ‘master of a good table.’&#160;<a class="footnote-backref" href="#fnref:p503-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p504-1">
+<p>This view has the support of a text of the Koran; but there is a traditional saying of the Prophet which favours the view that regard should be had ‘to the circumstances of the woman ;’ and hence it is inferred that regard should be paid to the circumstances of both.</p>
+<p>See Hedaya, vol. i., p. 893.&#160;<a class="footnote-backref" href="#fnref:p504-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p504-2">
+<p>The Kafee is cited and it is confirmed by the InayaA, vol. ii., p. 300.&#160;<a class="footnote-backref" href="#fnref:p504-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p504-3">
+<p>Hujamah, the feminine of hujjam, a surgeon-barber.&#160;<a class="footnote-backref" href="#fnref:p504-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p508-1">
+<p>See ante, p- 447,&#160;<a class="footnote-backref" href="#fnref:p508-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p514-1">
+<p>The reason is from the Hedaya, vol. ii., p. 884.&#160;<a class="footnote-backref" href="#fnref:p514-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p515-1">
+<p>This seems merely a different way of expressing the rule on p. 466.&#160;<a class="footnote-backref" href="#fnref:p515-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p519-1">
+<p>Though the word in the original (sudce) is masculine, I think it includes female children aleo who hate property! see ante, p. 450,&#160;<a class="footnote-backref" href="#fnref:p519-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p520-1">
+<p>Arab., Kuram, pl. of Kureem, generous, noble.&#160;<a class="footnote-backref" href="#fnref:p520-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p521-1">
+<p>Doorr oot MookAtar, p. 203,&#160;<a class="footnote-backref" href="#fnref:p521-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p523-1">
+<p>The description of eeser, or easiness of circumstances, is from the Hidayah and Kifayah, vol. ii., pp. 803-4.</p>
+<p>Hii&#160;<a class="footnote-backref" href="#fnref:p523-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p525-1">
+<p>Doorr ool Mookhtar, p. 293.&#160;<a class="footnote-backref" href="#fnref:p525-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p525-2">
+<p>Ibid., p. 262. &gt; Hidayah, vol. ii., p. 392.&#160;<a class="footnote-backref" href="#fnref:p525-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p525-3">
+<p>On the principle of the nearer being first liable.</p>
+<p>[Skt.] 2&#160;<a class="footnote-backref" href="#fnref:p525-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p526-1">
+<p>It is only for the maintenance of a young --that is, a minorchild that the father is first liable.</p>
+<p>Here the liability is cast on the child probably because better able to bear it than the father.&#160;<a class="footnote-backref" href="#fnref:p526-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p526-2">
+<p>The son being excluded by difference of religion.&#160;<a class="footnote-backref" href="#fnref:p526-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p527-1">
+<p>The child, as sole heir of his father, is alone liable for his maintenance, but, being treated as if he were non-existent, the liability passes to the full brother, and the half-brother by the mother, who. in that event would be the heirs; and the father, as sole heir to the child, is alone liable for his maintenance, but, being treated as if he were non-existent, the liability passes to the father’s full brother, who, as full paternal uncle to the child, would be his dsubut or residuary, and alone entitled to his inheritance.&#160;<a class="footnote-backref" href="#fnref:p527-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p527-2">
+<p>In both these cases the daughter takes a half, the full brother being entitled to the other half as residuary, and the full sister being entitled to it as residuary with the daughter.</p>
+<p>The daughter, therefore, is only a partner in the liability, and as, in such circumstances, she is not treated as non-existent, the whole liability passes to the others who would be joint heirs with her.&#160;<a class="footnote-backref" href="#fnref:p527-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p528-1">
+<p>The father here would be sole heir to his daughter, and therefore alone liable for her maintenance.</p>
+<p>He is accordingly treated as non-existent, and the liability passes to the person who in that event would be the next heir.&#160;<a class="footnote-backref" href="#fnref:p528-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="parentage.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. PARENTAGE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. PARENTAGE
+</div>
+</div>
+</a>
+<a href="pre-emption.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. PRE-EMPTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. PRE-EMPTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
