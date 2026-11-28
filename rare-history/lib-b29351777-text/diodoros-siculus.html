@@ -1,0 +1,1504 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-b29351777-text/diodoros-siculus.html">
+<link rel="prev" href="q-curtius-rufus.html">
+<link rel="next" href="plutarch.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=47416c92d7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. DIODOROS SICULUS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-diodoros-siculus" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. DIODOROS SICULUS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The invasion of India by Alexander the Great (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-india-its-invasion-by-alexander-the-great.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANCIENT INDIA ITS INVASION BY ALEXANDER THE GREAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arrians-anabasis.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ARRIAN’S ANABASIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="q-curtius-rufus.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Q. CURTIUS RUFUS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. DIODOROS SICULUS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="diodoros-siculus.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. DIODOROS SICULUS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-diodoros-siculus" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 DIODOROS SICULUS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="plutarch.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PLUTARCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="justin.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. JUSTIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="biographical-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIOGRAPHICAL APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indices.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDICES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-diodoros-siculus" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 DIODOROS SICULUS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-diodoros-siculus">Chapter 3: DIODOROS SICULUS<a class="headerlink" href="#chapter-3-diodoros-siculus" title="Permanent link">&para;</a></h1>
+<h2 id="31-diodoros-siculus">3.1 DIODOROS SICULUS<a class="headerlink" href="#31-diodoros-siculus" title="Permanent link">&para;</a></h2>
+<p>DIODOROS SICULUS BIBLIOTHECA HISTORICA OF DIODOROS</p>
+<p>SICULUS</p>
+<p>Seventeenth Book</p>
+<p>LXXXIV. — Alexander</p>
+<p>Massaga — His Chapter who had towards</p>
+<p>Indian mercenaries treachery capitulated</p>
+<p>When had terms those been capitulation</p>
+<p>Queen ratified by oaths, the</p>
+<p>Massaga], to show her magnanimity, sent out to him admiration of Alexander’s most valuable presents, with an intimation that she would</p>
+<p>Then mercenaries stipulations. fulfil terms accordance with agreement, once, city, and evacuated distance after retiring camp unmolested pitched eighty their without stadia,</p>
+<p>Alexander, who thought of what was</p>
+<p>But happen.</p>
+<p>enmity was implacable actuated against mercenaries, and had under arms kept troops ready barbarians, and pursued falling suddenly action, for upon them, made a great</p>
+<p>The slaughter their ranks.</p>
+<p>loudly protested they were barbarians that of sworn obligations, and invoked attacked violation the gods whom he by taking had desecrated oaths false</p>
+<p>But Alexander in their name.</p>
+<p>with loud voice retorted merely bound him let them that his covenant depart city, and was by no means a league of perpetual from the</p>
+<p>The mercenamity between them and the Macedonians. aries, undismayed by the of their danger, drew greatness 270 ranks together in form of a ring, within which they their the women them and guard placed children now were they against their assailants. sides and and audacity valour, desperate, their feats made the conflict hot work in which they closed for enemy, while the Macedonians held of honour point courage by a horde to be outdone of barbarians, not great was the astonishment and alarm which peril</p>
+<p>For the combatants were locked created.</p>
+<p>crisis and wounds together fighting hand hand, death were</p>
+<p>Thus the Macedealt round every variety of form. donians, when had once long spikes shattered their barbarians, pierced with shields their vitals steel points of these weapons, and on the other hand never hurled without deadly mercenaries javelins their effect against the near mark presented by the dense ranks</p>
+<p>When many were thus wounded of the enemy.</p>
+<p>and not the women, taking the arms few of the killed, fallen, fought side by side men, for the imminence with forced them the danger and the great stake interests to do violence to their nature, and to take active part</p>
+<p>Accordingly some who of them had defence.</p>
+<p>themselves with arms, supplied did cover best their others who their husbands with their shields, while were did much to impede the enemy by flinging arms without themselves upon them and catching hold of their shields. The however, after desperately along defenders, fighting were overpowered with wives, their superior last met and which they would numbers, death glorious to exchange have disdained with dishonour.</p>
+<p>for life Alexander spared the unwarlike and unarmed multitude, as well as the women them survived, but that took still away under charge of the cavalry.<sup id="fnref:p324-1"><a class="footnote-ref" href="#fn:p324-1">1</a></sup></p>
+<p>271 Chapter LXXXV.—Alexander captures the rock A ornos</p>
+<p>He took many other cities, and all who put death</p>
+<p>He then advanced to the his arms. offered resistance rock called Aornos, unto which such of the inhabitants as survived had it was a stronghold refuge, because for fled said, had of incomparable</p>
+<p>Herakles, security. 1 rock, but had abandoned the days old assaulted siege on earthquakes and occurrence of violent</p>
+<p>Now, when this story came to Alexfrom heaven. signs it only whetted eagerness ander’s attack ears, stronghold, and match the god in a conhimself against</p>
+<p>The rock was</p>
+<p>100 circuit, 16 stadia glory. test for stadia in height, and had surface, forming a comlevel it was washed by the southern plete side circle.</p>
+<p>it was</p>
+<p>Indian rivers, but elsewhere Indus, the greatest and deep environed with ravines inaccessible cliffs. When Alexander, who perceived the difficult nature of the hope ground, had given taking place old man accompanied by assault, there came to him</p>
+<p>He was miserably poor, this man, and had his two sons. lived a long time in that neighbourhood, inhabiting a cave rock, which served as nightwith three cut into the lairs</p>
+<p>He had thus a familiar quarters for himself and his sons.</p>
+<p>This old man then, comknowledge of all that locality.</p>
+<p>to him what his circumstances ing to the king, explained his army up were, and undertook guide difficult ascent, and take him to a position which commanded</p>
+<p>Alexander occupation barbarians prorock. mised the man an ample recompense this service, and for guidance place following seized narrow pass which alone gave to the rock, and, as access there was no exit from it elsewhere, he so closely blocked enemy could possibly reach that assistance them from any quarter.</p>
+<p>next place he set all his a mound men to work up with ravine which fill<sup id="fnref:p325-1"><a class="footnote-ref" href="#fn:p325-1">2</a></sup> 272</p>
+<p>Having thus got lay at the root of the rock.</p>
+<p>nearer all possible vigour, making place, he pushed the siege with assaults for seven days and as many nights without inter-</p>
+<p>The advantage, mission, the troops taking duty by turns.</p>
+<p>first with the barbarians, who fought from however, lay at a higher position, and killed many who pressed the attack</p>
+<p>But when the mound had been completed, too recklessly. and catapults which great distance and shot bolts of war had been brought other engines bear against them, and when it became manifest besides that the king would by no means abandon siege, the Indians were</p>
+<p>Alexander, whose with sagacity foresaw struck despair. what would occur, withdrew the guard which he had left the men thus giving they pass, rock, wished free passage retire, a the barout. barians, dismayed alike by the valour of the Macedonians and the king’s fixed ambition master of the place, evacuated the rock by night. Chapter LXXX VI.—Alexander</p>
+<p>Indus, and crosses hospitably received by Taxiles</p>
+<p>Alexander having thus outwitted the Indians by these possession of the rock without risk being feints, obtained</p>
+<p>He then gave his guide the reward, incurred.</p>
+<p>stipulated moved army time when and with very off</p>
+<p>Indian who had</p>
+<p>20,000 and Aphrikes, soldiers elephants, was hovering about</p>
+<p>This that locality. man put having followers death, and, certain his head to Alexander, procured brought for service</p>
+<p>The king took them into his own ranks, their own safety. and got possession of the elephants, which were wandering at large about the country.</p>
+<p>He then came to the river Indus, and, finding that the ordered had been prepared, thirty-oared galleys which and the passage bridged, he gave his army a rest of thirty</p>
+<p>Having then days strength.</p>
+<p>offered recruit their<sup id="fnref:p326-1"><a class="footnote-ref" href="#fn:p326-1">3</a></sup></p>
+<p>273 the gods sacrifices on a magnificent scale, he led his army where he met over with other incident side, which took a strange and unexpected</p>
+<p>For Taxiles turn. being by this time dead, his son Mophis 1 had succeeded to</p>
+<p>Now Mophis had the government.</p>
+<p>not only before sent word to Alexander, then in he would</p>
+<p>Sogdiana, that against any Indians who might appear fight on side in arms against had him, but juncture sent also ambassadors to say that he surrendered his kingdom into</p>
+<p>So when Alexander was at a distance of forty his hands.</p>
+<p>him, attended by his friends, meet stadia he forth set and his army drawn up in battle order and elephants ranged in</p>
+<p>Alexander, seeing a great host advancing line. towards him drawn up action, thought that the for had Indian surrender treacherously offered that might thus fall upon</p>
+<p>Macedonians before they could prepare for battle.</p>
+<p>ordered the trumpeters therefore sound having arms, marshalled and, troops, advanced</p>
+<p>But</p>
+<p>Indians</p>
+<p>Mophis, give battle. seeing the commotion in the Macedonian ranks, and comprehending and army, forward cause, riding left with a few of his friends, corrected the mistake into which the Macedonians had fallen, and surrendered himself and his army to</p>
+<p>Alexander, to mark his approbaking.</p>
+<p>his kingdom conduct, gave back to Mophis, tion of him and and ever afterwards treated friend ally. He also changed his name to Taxiles . 2 Chapter LXXXVII.—Alexander against Poros marches</p>
+<p>— The appearance presented by the Indian army with its elephants</p>
+<p>Such were the transactions of this year—that in which Chremes was archon at Athens, and in which the Romans<sup id="fnref:p327-1"><a class="footnote-ref" href="#fn:p327-1">4</a></sup><sup id="fnref:p327-2"><a class="footnote-ref" href="#fn:p327-2">5</a></sup> 274 appointed Publius Cornelius and Aulus Postumius consuls. Thereafter Alexander, who had his army by an recruited the country of</p>
+<p>Taxiles, took the field interval rest neighbouring Indians, who against Poros, the king of the had an army of more than 50,000 foot, about 3000 horse, above 1000 chariots, and 130 elephants.</p>
+<p>This king had made an alliance with another</p>
+<p>Embisaros,2 prince called the ruler of an adjacent tribe, and who possessed an army which was his own.</p>
+<p>Alexander, on but inferior little learning that this king was 400 stadia distant, resolved to attack Poros before his ally could reach him.</p>
+<p>Poros, being warned of the near approach of the enemy, at once drew up his troops in order of battle.</p>
+<p>His cavalry he distributed wings, and elephants placed front and so arranged strike the equi-distances, line enemy with terror.</p>
+<p>In the intervals between animals soldiers, instructing them to stationed rest succour the elephants and protect them from being assailed</p>
+<p>The whole in flank by the enemy’s disposition missiles.<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">6</a></sup><sup id="fnref:p328-2"><a class="footnote-ref" href="#fn:p328-2">7</a></sup><sup id="fnref:p328-3"><a class="footnote-ref" href="#fn:p328-3">8</a></sup></p>
+<p>275 of his army gave it very much the appearance of a city its towers, and the the elephants as they stood resembling men-at-arms placed between them resembling the lines of wall intervening between tower and tower.</p>
+<p>But Alexander, having observed how the of the enemy had been forces disposed, regulated thereby the formation of his own line.</p>
+<p>Chapter LXXX VIII.— The defeat of Poros</p>
+<p>The</p>
+<p>Macedonian began and cavalry action,</p>
+<p>Upon destroyed nearly of the</p>
+<p>Indians.</p>
+<p>chariots this the elephants, applying to good prodigious use their size and strength, killed some of the enemy by trampling them and armour and under crushing their their feet, while upon they bones, others their inflicted terrible lifted them they with trunks, death, for aloft their which had round and twined they their bodies, dashed them down with ground.</p>
+<p>great violence Many others they deprived in a moment of life by goring them and</p>
+<p>But through through with their tusks. Macedonians bore brunt heroically dreadful onslaught, and having with long pikes killed their men stationed elephants, made between poise of</p>
+<p>They next animals themthe battle equal.</p>
+<p>assailed piercing them with selves with storm of javelins, thus numerous wounds, which so tortured them that the Indians mounted backs lacked strength their sufficient their movements, animals on heading control for their own against them with an ranks bore impetuosity not to be repressed, and trampled their own friends under</p>
+<p>Then ensued but great confusion,</p>
+<p>Poros, their feet. who mounted was most powerful elephants, on seeing what had happened, gathered around him were under animals forty of that control, still the enemy with and falling upon weight of the elephants, made a great slaughter with his own hand, for strength any surpassed bodily soldier far 276 army.</p>
+<p>In stature he measured five cubits, while his girth was such that his breastplate was required twice size for a man of ordinary bulk.</p>
+<p>For this reason the javelins he flung from his hand flew with impetus but</p>
+<p>Macedonians who</p>
+<p>The from stood shots catapult.</p>
+<p>him opposed being astonishing terror-struck prowess, Alexander archers sent assistance their and with every orders that divisional troops, light man make</p>
+<p>The should</p>
+<p>Poros object aim. soldiers lost no time in carrying out</p>
+<p>Their these orders.</p>
+<p>fast, and as the Indian king at whom bolts flew thick and they were aimed none broad mark, presented them failed to carry home.</p>
+<p>fought on with</p>
+<p>Poros heroic courage, but being drained of blood by the number of his wounds, he fainted away, and leaning on his elephant for was borne having ground. support, report was remnant spread king dead, that their field, but many of them were fled from Indian host slain in the flight. Chapter LXXXIX.—Losses sustained by each side battle of the Hydaspes—Alexander orders a fleet to be built 071 the Hydaspes,</p>
+<p>Alexander having gained this splendid victory, recalled his soldiers from the field by sound of trumpet.</p>
+<p>fell, among engagement more than</p>
+<p>1 2,000 of the Indians whom were two of the sons of Poros, and his generals, and</p>
+<p>More the most distinguished other than officers.</p>
+<p>men 9000 prisoners, and were taken eighty elephants himself, who was alive, was were</p>
+<p>Poros captured.</p>
+<p>still hands to be cured of given of the</p>
+<p>Indians into</p>
+<p>Of the Macedonians, there fell 280 horsemen and wounds.</p>
+<p>The king buried the dead, more than 700 foot-soldiers. and in proportion to their merits rewarded those who had signalised themselves by their bravery in the action.</p>
+<p>deity who had</p>
+<p>Sun, given sacrificed</p>
+<p>2 77 him the conquest of the eastern parts of the world.</p>
+<p>adjacent produced much mountainous country well-grown fir, and cedar and not besides pine, little unlimited quantity of other kinds of timber buildfor fit prepared what ships he required.</p>
+<p>For he ships, he ing after he had</p>
+<p>India and reached intended, limits sail down subdued stream inhabitants,</p>
+<p>He founded two cities, one beyond ocean.</p>
+<p>place where and other on crossed, field</p>
+<p>The work of building the where he had defeated Poros. ships was quickly finished, owing the great number of</p>
+<p>; and he then appointed Poros, who hands employed on had recovered from his wounds, consideration of the valour he had king of the country over displayed, to his army he had which gave formerly ruled. thirty days which yielded region, recruit unstinted supply of all the necessaries of life. Chapter XC.—Some account of the serpents, apes</p>
+<p>, and trees seen by the Macedonians in India</p>
+<p>In the mountainous country which adjoined the scene of action there were found other peculiar products besides it abounded with snakes of an timber for shipbuilding, for</p>
+<p>2 and being length extraordinary sixteen cubits size, with many kinds of apes, which also were remarkable for</p>
+<p>The what apes themselves suggested their size. stratagem should be employed in hunting them, for they see men imitate whatever doing, but prone they are easily overpowered by mere force, since they are not yet are possessed both of great strength of body and sharp-</p>
+<p>Some members, hunting therefore, of the ness wit.</p>
+<p>full view of party smear with honey, others their eyes others hang their game put on their shoes, while mirrors affixed nooses to their</p>
+<p>Then, having around their necks.<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">9</a></sup><sup id="fnref:p331-2"><a class="footnote-ref" href="#fn:p331-2">10</a></sup> 2 78 shoes, they leave these behind them, and of the place the same honey they substitute gum, and at time attach</p>
+<p>So when the apes try to do hauling-ropes to the mirrors. all that they had seen done by the men themthey find glued powerless eyelids are selves their for and entangled together, nooses, their their feet fast by circumstances bodies held these ropes.</p>
+<p>fall an easy prey to the hunters. they</p>
+<p>Alexander having king struck terror into called Embisaros, who had come too assistance late Poros, compelled him to do what he commanded.</p>
+<p>Having then crossed the river with his army, he advanced through it had various a country of surpassing kinds fertility, for trees which rose to a height of seventy cubits, and had fully four men clasp them such took that girth shadow round, while projected distance their much was 300</p>
+<p>This with region also infested feet.</p>
+<p>marked</p>
+<p>These and were with small snakes.</p>
+<p>size, colours, for while some were bronze-coloured diverse like wands, others had hair-like mane, and with a thick their sting inflicted a death of acute pain, for sufferings any one dreadful, and were accompanied bit were they a flux of sweat which with looked blood.</p>
+<p>like terribly plagued by their account the Macedonians, being trees, and kept stings, suspended couches from their awake the greater but when they had night part of the root was an learned from the natives that a certain anti-its application relieved them from their sufferings. dote,<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">11</a></sup><sup id="fnref:p332-2"><a class="footnote-ref" href="#fn:p332-2">12</a></sup></p>
+<p>279 Chapter XCI.—Alexanderpursues Poros , nephew of the great</p>
+<p>Poros— Subdues the Adrestai and</p>
+<p>Kathaians and enters the kingdom of Sopeithes—Peculiar customs of the natives of these parts</p>
+<p>When certain men he moved forward with his forces came to inform him that</p>
+<p>Poros, the king of the country, who was the nephew of that Poros whom he had defeated, had his kingdom and quitted nation of the fled</p>
+<p>Alexander, irritated at the news, despatched Gandaridai.</p>
+<p>country with a body of troops and Hephaistion into ordered him to hand over the kingdom to the other Poros</p>
+<p>He then marched in person against who was on his side.</p>
+<p>reduced some and having</p>
+<p>Adrestai, their cities which offered resistance, and persuaded others to surrender, he invaded the country of the Kathaians, a people among whom the custom prevailed that widows should be burned along with having husbands, the barbarians put their had because decree instance force effect occurred procuring husband’s death wife her</p>
+<p>The and king poison . 2 siege greatest their laid strongest city and burned it to the ground, in revenge for the many dangers incurred in capturing</p>
+<p>While he was another considerable besieging</p>
+<p>Indians in a supcity the pliant manner spared them his mercy and entreated accordingly.</p>
+<p>He next warred against the cities that were subject to the sway of Sopeithes . 3</p>
+<p>These were governed by laws in degree highest while other respects salutary, for their political system was one to admire, beauty was held among them</p>
+<p>For this reason a in the highest estimation.</p>
+<p>is made discrimination between the children born to them of infancy, when those are perfect stage that which and and have limbs constitutions their features,<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">13</a></sup><sup id="fnref:p333-2"><a class="footnote-ref" href="#fn:p333-2">14</a></sup><sup id="fnref:p333-3"><a class="footnote-ref" href="#fn:p333-3">15</a></sup> 28o promise a combination of strength and beauty, are allowed that have any bodily defect are to be reared, while those condemned worth destroyed not rearing. They make marriages also in accordance with their principle, for in selecting a bride they care nothing whether she has a dowry and a handsome fortune besides, but look her beauty and only to other advantages of the outward person.</p>
+<p>follows that the inhabitants of these cities are generally held higher estimation than the rest of their countrymen.</p>
+<p>Their king</p>
+<p>Sopeithes, who was admired by beauty for and which exceeded four stature, cubits, came from city where forth and palace surrendering was,</p>
+<p>12.—Sophytes.</p>
+<p>his kingdom to Alexander himself and Fig.</p>
+<p>authority by the was reinstated clemency of the utmost</p>
+<p>Sopeithes with conqueror.</p>
+<p>the whole army splendid cordiality feasted style for several days.</p>
+<p>Chapter XClI.—Courage and ferocity of the dogs in the dominions of Sopeithes</p>
+<p>Among the many valuable presents which he bestowed on Alexander were 150 dogs remarkable for their size and strength, and points, and superior other also said been from</p>
+<p>Being have bred desirous that tigresses.</p>
+<p>mettle by Alexander have should proof of seeing their them full-grown work, placed within lion enclosure, and selecting two least valuable of the of the</p>
+<p>When in the present, cast them to the lion. dogs included these were likely to be vanquished by the wild beast he let</p>
+<p>Then when the four dogs together loose other two dogs.</p>
+<p>lion, a man who was proved more a match than for the cut away the right leg of into the ring with sent knife</p>
+<p>When one the king loudly remonstrated, of the dogs. and his body-guards rushed forward and arrested the hand<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">16</a></sup><sup id="fnref:p334-2"><a class="footnote-ref" href="#fn:p334-2">17</a></sup></p>
+<p>281</p>
+<p>Indian, Sopeithes announced he would of the that give</p>
+<p>Then three dogs instead of the one which was mutilated.</p>
+<p>it away quietly the huntsman, taking hold of the leg, cut</p>
+<p>The dog, without uttering so much as a yell bit by bit. or a moan of pain, kept fangs fixed in the bite, until all his blood being drained he drew his last breath on the body of the lion. Chapter XCIII.— Submission of Phegeus—Advance</p>
+<p>Hypanis—Description given by Phegeus of the country to the beyond the Hypanis—Of the Praisians and their king</p>
+<p>Xandrames</p>
+<p>Hephaistion, who had made</p>
+<p>During these transactions conquests</p>
+<p>Indian with expedition large territory under his command, rejoined Alexander, who, after having and praised general valour devotion that for army dominions led into service, natives welcomed Phegeus . 1</p>
+<p>Here, presence with many</p>
+<p>Phegeus came</p>
+<p>Macedonians, and of the out gifts to meet them, Alexander consented to let him retain</p>
+<p>Then his kingdom.</p>
+<p>for two days enjoyed along having army with noble hospitality prince, advanced toward</p>
+<p>Hypanis a width river with and seven depth fathoms, six violent stadia,</p>
+<p>He had obtained current which made its passage difficult.</p>
+<p>country beyond from</p>
+<p>Phegeus description</p>
+<p>First came Indus desert which it would take twelve</p>
+<p>; beyond this was days traverse called Ganges which had stadia, and a width thirty-two</p>
+<p>; beyond any other greater depth than</p>
+<p>Indian again were the dominions nation of the of the situated<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">18</a></sup><sup id="fnref:p335-2"><a class="footnote-ref" href="#fn:p335-2">19</a></sup><sup id="fnref:p335-3"><a class="footnote-ref" href="#fn:p335-3">20</a></sup> 282 an army of 20,000 horse, 200,000 infantry, 2000 chariots, and</p>
+<p>4000 and equipped elephants trained war.</p>
+<p>for Alexander,</p>
+<p>Poros these statements, sent distrusting for questioned him as and</p>
+<p>Poros assured to their accuracy. him of the correctness of the information, but added that the king of the Gandaridai was a man of quite worthless character, and held in no respect, as he was thought to be</p>
+<p>This man—the king’s father—was the son of a barber.</p>
+<p>of him the queen had become of a comely person, and</p>
+<p>The old deeply enamoured.</p>
+<p>king having been treacherously murdered by succession had devolved his wife, the on him who now reigned.</p>
+<p>Alexander, though sensible of difficulties which would an expedition against attend</p>
+<p>Gandaridai, had nevertheless no thought of swerving from ambition, but having in his favour path the courage of the Macedonians and the responses of the oracles, he was buoyed up with the hope that he would for had not the Pythian priestess conquer the barbarians, pronounced him invincible, and had not Ammon promised him the dominion of the whole world ? Chapter XCIV.— Miserable of the Macedonian army—Its refusal to advance beyond the Hypanis condition</p>
+<p>He saw, however, that dispirited by soldiers were interminable campaigns, and by their exposure for nearly toils and dangers reduced eight years condition of the utmost misery, and he it was conceived therefore<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">21</a></sup><sup id="fnref:p336-2"><a class="footnote-ref" href="#fn:p336-2">22</a></sup></p>
+<p>283 necessary for him to animate his troops for the expedition</p>
+<p>1 by plying them</p>
+<p>Gandaridai against with suitable had made</p>
+<p>For arguments.</p>
+<p>death severe ravages ranks, and all hope was gone wars would that ever come to an end.</p>
+<p>Then their horses’ hoofs had been worn off by ceaseless marches, and their weapons worn out by</p>
+<p>The were by costumes this time</p>
+<p>Hellenic again use. threadbare and could not be replaced, and hence the men were obliged to use cloth woven in barbaric looms whereas were worn with to cut out such dresses for themselves by Indians.</p>
+<p>also so happened storms of that violent rain burst from the clouds for the space of seventy days, accompanied and with outbreaks thunder continual</p>
+<p>Alexander, considering this state of things an lightning.</p>
+<p>his hopes of gaining his obstacle to his designs, placed ends on winning by benefactions the hearty support of his allowed them</p>
+<p>Accordingly he plunder soldiers. enemy’s country where supplies of all sorts abounded, and days when the army was engaged those busily foraging he called together the soldiers’ wives and children, the women an and promised allowance give food month by month, and the children a donative accordcalculations of what ing received fathers their</p>
+<p>When soldiers who the pay of military rank.</p>
+<p>their had found a rich and ample booty returned to the camp, gathered them and well-weighed together, speech addressed assembly subject but when the Maceexpedition</p>
+<p>Gandaridai against donians would by no means proposals assent renounced his contemplated enterprise. Chapter XCV.—Alexander erects altars and other memorials near the Hypariis , and returns to the Akesines marks resolved indicate set limits to which he had advanced all he built<sup id="fnref:p337-1"><a class="footnote-ref" href="#fn:p337-1">23</a></sup> 284</p>
+<p>Having altars to the twelve gods of 50 cubits in height. next enclosed an encampment thrice the size of the one he it a trench 50 feet broad and 40 occupied, he dug round deep, and cast up from with trench earth feet a rampart of extraordinary dimensions.</p>
+<p>erected ordered quarters constructed further for foot-soldiers, each containing two beds length cubits for each man, and accommodation, two stalls of besides</p>
+<p>Whatever ordinary each horseman. twice size for else was behind was directed likewise left</p>
+<p>His proportionately increased object size. was not merely to make a camp as for heroes, but leave among same time country people of the mighty men show enormous what tokens with</p>
+<p>When they were endowed.</p>
+<p>these works bodily strength his army to were finished he steps with retraced it he found river Akesines.</p>
+<p>reaching that built, and when he had rigged these out, boats had been he ordered an additional number constructed. this time there arrived from Greece allies and mercenaries led by the generals in command allies, amounting of the to more than 30,000 foot and not much than 6000 less armour</p>
+<p>Splendid were cavalry.</p>
+<p>besides suits full</p>
+<p>2 and the number of brought infantry to</p>
+<p>2 5,000, for 100 all which he of medicinal drugs, distributed talents</p>
+<p>When among the equipment of the soldiers.</p>
+<p>fleet</p>
+<p>200</p>
+<p>800 was finished, and and boats without hatches give names tenders had been got ready, he proceeded to the cities which had been founded on the banks of the river, calling one Nikaia in commemoration of his victory, other Boukephala and horse perished that after in the battle with Poros.<sup id="fnref:p338-1"><a class="footnote-ref" href="#fn:p338-1">24</a></sup><sup id="fnref:p338-2"><a class="footnote-ref" href="#fn:p338-2">25</a></sup></p>
+<p>285 the Southern Ocean begun— Chapter XCVI.— Voyage</p>
+<p>Siboi— The Agalassians</p>
+<p>Submission of the attacked and conquered</p>
+<p>Alexander now embarked with his friends, and started</p>
+<p>The on the voyage to the Southern Ocean.</p>
+<p>bulk of the army marched banks simultaneously along the command river under of Krateros and</p>
+<p>Hephaistidn. On coming to the place where the Akesines and Hydaspes led them troops, and join each other the king landed is said, were against a people the Siboi.</p>
+<p>These, called descended from the soldiers who, under Herakles, attacked and rock</p>
+<p>Aornos, were capture failing after settled by him</p>
+<p>Alexander of the country.</p>
+<p>part encamped capital, and thereupon near their citizens who offices came to meet highest him, forth filled reminded him how they were connected by the ties and of a common</p>
+<p>They avowed themselves to be, in origin.</p>
+<p>kinship, ready and willing to do whatever of their virtue he might require, and presented him also with magnificent</p>
+<p>Alexander was so gratified by their professions gifts. goodwill that he remain permitted their cities enjoyment advanced freedom. 1 their arms</p>
+<p>; and finding that the their next neighbours against army had mustered people</p>
+<p>Agalassians called</p>
+<p>3000 horse, he gave them foot and battle, and 40,000 proving victorious put the greater number of them to the</p>
+<p>The rest, who had fled for safety to the adjacent sword.</p>
+<p>condemned which were soon towns, captured,</p>
+<p>The had been remainder inhabitants slavery.</p>
+<p>one place, and seized 20,000 of them, collected into who had taken refuge in city, which he stormed.</p>
+<p>large The narrow however, having barricaded</p>
+<p>Indians, streets, fought with great vigour from houses, so that not a few Mace- Alexander pressing attack lost</p>
+<p>This enraged him, and he donians.</p>
+<p>set city, fire<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">26</a></sup><sup id="fnref:p339-2"><a class="footnote-ref" href="#fn:p339-2">27</a></sup> 286</p>
+<p>He gave quarter, it most of burning with its defenders.</p>
+<p>survivors, who had</p>
+<p>3000 however, for fled refuge to the citadel and sued for mercy. Chapter XCVII.—Disaster the fleet at the confluence of the rivers</p>
+<p>He again embarked with his sailed down friends, and of the Indus with the two stream as far as the confluence</p>
+<p>These mighty met already mentioned.</p>
+<p>streams with tumultuous roar, and formed at their junction many formidable eddies, which destroyed whatever sailing craft</p>
+<p>The current besides was were sucked their vortex.</p>
+<p>into and strong of the that swift baffled skill</p>
+<p>Two of war foundered in consequence, and ships pilots.</p>
+<p>other vessels not a few were stranded. of the furious itself— a mishap broke surge over admiral’s ship which proved nearly</p>
+<p>Wherefore, king.</p>
+<p>fatal stared him death stripped off his itself face, clothes, and naked anything clung condition chance</p>
+<p>His were that offered friends safety.</p>
+<p>time swimming the same every one alongside ship, king eager event receive capsizing. The utmost confusion board, the men prevailed on conand tending with force current, all human skill and it was endeavour, that baffling with the greatest difficulty Alexander made the shore, on which he was</p>
+<p>For along with the vessels.</p>
+<p>cast expected deliverance he gods offered sacrifice for from extreme escape contending, peril after like Achilles, with a river.<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">28</a></sup><sup id="fnref:p340-2"><a class="footnote-ref" href="#fn:p340-2">29</a></sup></p>
+<p>287 Chapter XCVIII.— Combination and</p>
+<p>Syrakousai</p>
+<p>Malloi—A lexander, neglecting the warning of a sooth-</p>
+<p>, and scales the walls of sayer, attacks their stronghold its citadel undertook next an expedition the Syraagainst kousai 1 and</p>
+<p>Malloi, two populous people called</p>
+<p>The and had warlike found, nations.</p>
+<p>inhabitants, foot, 10,000 horse, and 700 mustered of 80,000 force</p>
+<p>Alexander’s coming they had been</p>
+<p>Before chariots.</p>
+<p>approach had each other, but feud with settled and cemented their differences, alliance interand exchange each marriage, nation taking giving their young women for wives.</p>
+<p>They did not, 10,000 of however, combine their forces and take the field, for dispute had leadership, they had drawn arisen about</p>
+<p>Alexander, while approachoff into the adjoining towns.</p>
+<p>first came way, was pondering ing that city how he it and could at the very lay siege capture when named one soothsayers, assault, Demophon, came him and had been said that forewarned by certain omens king besieging that would very dangerously wounded, and place therefore advised Alexander to let that city alone for present, and meanwhile turn his attention to other enter-</p>
+<p>But the king sharply rebuked him for hampering prises.</p>
+<p>He then made of men the valour in the heat of action. arrangements and conduct of the led for siege, himself the way city, which he was ambitious</p>
+<p>The reduce once vigorous battering assault.</p>
+<p>he was himin coming up, and train was, however, late<sup id="fnref:p341-1"><a class="footnote-ref" href="#fn:p341-1">30</a></sup><sup id="fnref:p341-2"><a class="footnote-ref" href="#fn:p341-2">31</a></sup> 288 postern, and by this burst open side self</p>
+<p>He then cut down many of entrance get into city.</p>
+<p>pursued them flight, and defenders, put rest the Macedonians were meanwhile into citadel.</p>
+<p>and wall, he detained fighting ladder, seized it to the rampart of the fortress, began to mount applying above holding while head.</p>
+<p>shield climbed such that he reached with quickly activity surprised the barbarians who were the top, and stationed</p>
+<p>The</p>
+<p>Indians not venture there guard.</p>
+<p>did close him, but assailed him from a distance off with with darts and king was sorely galled with arrows, so that</p>
+<p>By this time the Macedonians pelting storm of missiles.</p>
+<p>ladders, up which had the walls two applied scaling mounting, when them they were both from being overcrowded broke down, precipitating every one ground. Chapter XCIX.—Alexander left alone leaps down from the walls</p>
+<p>, bravely defends himself, but into the citadel dangerously wounded—He stronghold— The Greek rescued by his friends, who capture colonists</p>
+<p>Bactria revolt</p>
+<p>The all help, performed isolated from king being thus audacity, which well deserves feat of marvellous it would be unworthy put on</p>
+<p>For, thinking record. his characteristic good fortune if he retired from the walls to his men leaving his purpose unaccomplished, he leaped down, arms and alone was, into citadel. The hastened him, but with</p>
+<p>Indians assail daunted courage he sustained the brunt of their onslaught.</p>
+<p>right hand by the Protecting himself on shelter of a tree rooted by the wall, and on left by the wall itself, purhe thus kept the</p>
+<p>Indians at bay, firmly fixed in gallantly like a king by whom pose to bear himself right things had achieved, and been ambitious such great</p>
+<p>289 make the close of the most his whole glorious of life career, for numerous were the blows which he received on helmet, nor few were those which caught hit by last, however, being arrow under shield.</p>
+<p>overcome by pap, he sank knee, force</p>
+<p>The who had arrow</p>
+<p>Indian blow.</p>
+<p>shot immediately sprang forward, thinking lightly of the danger, but while he was fetching down a blow, Alexander smote ribs, and, as the wound was him with his sword under the</p>
+<p>Then grasping barbarian mortal, king, fell.</p>
+<p>hand, and himself up branch within reach of raising</p>
+<p>Indians who any of the so wished with it, challenged come forward and fight him.</p>
+<p>Just at this crisis Peukestas, hypaspists, who had mounted by a one of the different first who succeeded ladder, was the king covering the</p>
+<p>After him many others appeared on the with his shield. scene, who the barbarians and saved Alexander.</p>
+<p>terrified The city was then stormed, and the Macedonians, in their all whom for what the king had rage suffered, slew they could anywhere find, and city with dead bodies.</p>
+<p>filled for many days absorbed While attention was king’s wound,</p>
+<p>Greek with curing colonists</p>
+<p>Sogdiana, who and had long Bactria great felt among barbarians, when they grievance settled king had of a wound, heard that time that the died from the</p>
+<p>Macedonians, and, having mustered revolted</p>
+<p>They the number of 3000, set out on their return home. had many sufferings to endure on the way, and they were subsequently put to death by the Macedonians after Alexander’s death.</p>
+<p>C.—Alexander recovers from his wound— Combat Chapter between Koragos and Dioxippos— Dioxippos becomes victor his wound, gave thank-</p>
+<p>Alexander, on being cured recovery, and entertained his offerings to the gods for 290</p>
+<p>During friends with great banquets.</p>
+<p>noterevels</p>
+<p>Among the invited guests was worthy incident occurred.</p>
+<p>1 who was a Macedonian</p>
+<p>Koragos, remarkable called for the number strength and brave bodily great man, of drunken</p>
+<p>This exploits war.</p>
+<p>access combat</p>
+<p>Athenian bravado, challenged single who had crowned been Dioxippos, prize - fighter, the public games of the highest for victories distinction. The were guests present carousal naturally match, and</p>
+<p>Dioxippos having accepted terested day which king challenge, fixed</p>
+<p>At the time appointed combat should come for the off. match the people thronged in tens of thousands to witness</p>
+<p>The Macedonians, who were of the same spectacle. race with Koragos, and the king himself joined showing eagerness compatriot, success their for their while the Greeks were unanimous in backing up Dioxippos. The champions advanced lists, the Macedonian into</p>
+<p>Athenian rubbed arrayed armour, naked, costly skull-cap made oil, and wearing over with close-fitting</p>
+<p>As both men excited the wonder and admiration of felt.</p>
+<p>spectators by the massive of the strength of their limbs and it was prowess, their superlative contest, anticipated, would between two of the nature fight and gods</p>
+<p>Macedonian, form with stalwart for which splendour dazzling arms, filled amazement, was beholders with taken</p>
+<p>Mars, like</p>
+<p>Dioxippos, by his while prodigious strength, his practice in wrestling and club, showed carrying characteristic</p>
+<p>When they advanced</p>
+<p>Herakles.</p>
+<p>attack like Macedonian from proper distance discharged his antagonist, swerving a javelin, but aside, eluded little</p>
+<p>Then the former again advanced with the coming blow. his long Macedonian the charge, but the pike levelled for other on seeing him approach sufficiently near, struck the</p>
+<p>The Macepike with his club and shattered to pieces.</p>
+<p>baffled, came being donian, twice thus after<sup id="fnref:p344-1"><a class="footnote-ref" href="#fn:p344-1">32</a></sup></p>
+<p>291 next round intending now his sword, but when he use was of drawing just on</p>
+<p>Dioxippos point unexleft hand seized the pectedly sprang forward, and with his hand that was drawing while with sword, right hand he pushed Koragos from where he stood, tripped up</p>
+<p>Then Dioxippos, his legs, and hurled him to the ground.</p>
+<p>foeman’s neck and lifting up his foot on planting his club, directed his eyes towards the spectators. Chapter CI.— The Macedonians plot against Dioxippos, who life—Alexander azvay his own in consequence takes regret for his loss</p>
+<p>The multitude having loudly applauded the victor for the supreme courage whereby, contrary to all expectation, he had won ordered him king day, let antagonist go, and then, dismissing the assembly, withdrew mortified by deeply tent discomfiture</p>
+<p>Then Dioxippos, letting the fallen man go, Macedonian.</p>
+<p>field with a famous victory and wearing quitted the fillets which his countrymen had adorned brows with the honour which he had gratitude conferred for Greeks in common.</p>
+<p>Fortune, however, did not allow the victor any long time the king enjoy triumph, for became more and more alienated from him, and all Alexfriends and all the Macedonians about ander’s court were so envious his worth and fame, that they laid plot against him, and persuaded the chief steward of the royal household to hide away one of the golden wine-cups</p>
+<p>So at their next banquet when the wine under his pillow. was served, they charged Dioxippos with theft on the pretence that the cup had been found his possession, thus</p>
+<p>From this he saw subjecting him to shame and disgrace.</p>
+<p>consent had the Macedonians with one clearly that set themselves against him, and he then rose from the banquet, and soon afterwards, when within his own chamber, wrote a letter to Alexander regarding the machinations which had 292 been formed against him.</p>
+<p>This letter he entrusted to his own king’s own hands.</p>
+<p>servants into the deliver end life, and thus, by having put inconcareer by siderately accepted challenge, terminated</p>
+<p>Many of those an act of accordingly greater folly.</p>
+<p>still who blamed him for a want of sense, sarcastically remarked it was a misfortune to have great strength of body and but a modicum of</p>
+<p>The king on perusal of the brain.</p>
+<p>letter took the man’s end much to heart, and in after times often regretted the loss of a man of his noble qualities.</p>
+<p>As he made no use of him felt the want lifetime, but gone, and when him when he was regret was unavailing, he came to know the nobility of the man’s nature from contrast to the baseness of his calumniators.</p>
+<p>CII. — The and</p>
+<p>Massanoi</p>
+<p>Sambastai,</p>
+<p>Sodrai, Chapter to Alexander, who founds near submit the banks of city called Alexandreia—He conquers the kingdoms of Mousikanos, Portikanos, and Sambosriver a</p>
+<p>The last effects his escape his army to march</p>
+<p>Alexander having given orders along the parallel with course of the line navigation, proceeded on his voyage down stream towards of the Samocean, and the dominions reaching</p>
+<p>They landed invade were country.</p>
+<p>their bastai, people inferior to none either for numbers or for</p>
+<p>India</p>
+<p>They which dwelt democratic bravery.</p>
+<p>cities of government prevailed, and on form hearing that Macedonians were coming to attack them collected 60,000 soldiers, 6000 horse, and</p>
+<p>But when</p>
+<p>500 foot chariots.</p>
+<p>fleet bore in sight they were thrown into great alarm and appearance novelty presented unexpectedness presence, and, as they were disheartened by the same reports which time circulated<sup id="fnref:p346-1"><a class="footnote-ref" href="#fn:p346-1">33</a></sup><sup id="fnref:p346-2"><a class="footnote-ref" href="#fn:p346-2">34</a></sup></p>
+<p>293 about the Macedonians, they adopted the advice their elders not to fight, and therefore sent on an embassy confifty of their foremost citizens, under the sisting of belief</p>
+<p>The that they would be treated with all proper courtesy. king having commended them for coming and expressed his readiness to make peace with them, was presented by magnificence, and was the inhabitants with of great gifts moved accorded honours. besides heroic</p>
+<p>2 who and towards</p>
+<p>Sodrai</p>
+<p>Massanoi, tribes called country on river, and occupied both of the sides parts he founded city of Alexnear these in which andria, colony</p>
+<p>10,000 men.</p>
+<p>planted</p>
+<p>King dominions next reached</p>
+<p>Mousikanos, seized that potentate, and, having put him to death, sub-next invaded jugated people.</p>
+<p>territories under the sway of Portikanos, and took two cities at the first assault, which he permitted to sack and soldiers</p>
+<p>Portikanos himself burned.</p>
+<p>into a part of the fled offered means country which of defence, but battle he was defeated and</p>
+<p>All cities subject slain. sceptre Alexander captured and to the ground, and razed consternation among the by these severe measures spread</p>
+<p>He next plundered the kingdom of surrounding tribes. Sambos, and having enslaved and destroyed most put upwards</p>
+<p>80,000 barbarians cities,</p>
+<p>The nation called the Brahmanoi were involved sword.</p>
+<p>mercy, Alexsued like calamities, but, as the rest for the most guilty and ander punished acquitted the rest of</p>
+<p>King Sambos escaped the offences charged against them.</p>
+<p>he was menaced by taking danger with which flight with thirty elephants into the country beyond the Indus.<sup id="fnref:p347-1"><a class="footnote-ref" href="#fn:p347-1">35</a></sup><sup id="fnref:p347-2"><a class="footnote-ref" href="#fn:p347-2">36</a></sup><sup id="fnref:p347-3"><a class="footnote-ref" href="#fn:p347-3">37</a></sup><sup id="fnref:p347-4"><a class="footnote-ref" href="#fn:p347-4">38</a></sup><sup id="fnref:p347-5"><a class="footnote-ref" href="#fn:p347-5">39</a></sup> 294 Chapter ClII.—Harmatelia holds out against Alexanderits inhabitants Ptolemy is wounded by</p>
+<p>In a battle with is cured by an a poisoned arrow , but antidote revealed to Alexander in a dream the Brachmans extremity country ground there lay in the midst of city called difficult presumed and alike on Harmatelia, inhabitants position, Alexander their valour and the security of their troops, who against them few light -armed despatched were directed to hang on the enemy, and of the rear men</p>
+<p>These they were take case attacked.</p>
+<p>flight proceeded being only</p>
+<p>500 attack ramparts, but</p>
+<p>A body therefore of strong were regarded with contempt. 3000 men under arms out from city against sallied troops, which pretending took these panic-struck,</p>
+<p>But the king with a few followers to a precipitate flight. stood his ground against the barbarians who gave pursuit, slew some and and took severe others after conflict</p>
+<p>On the king’s side, however, not a few received prisoners. wounds which but proved barbarians since fatal, had anointed their a deadly tincture, and had steels with taken the field to bring the war to an issue in full reliance</p>
+<p>This virulent tincture was prepared from its efficacy. snakes of a certain kind which were hunted by the natives, who on killing them exposed their carcases to the sun order that the flesh might be decomposed by the burning</p>
+<p>As this process went on heat of his rays.</p>
+<p>the juices fell drops, and by this the poison was secreted out liquid</p>
+<p>Accordingly, when any from the carcases of the snakes. one was wounded, his body once became numb, and frame was the whole sharp soon succeeded, while pains</p>
+<p>The and shaken tremblings with convulsions.</p>
+<p>skin became cold and livid, and the stomach discharged bile.</p>
+<p>from foam, moreover, black colour issued wound and stage poison quickly putrefied.</p>
+<p>1 See Note T.</p>
+<p>295 of the body, and caused a death spread to the vital parts</p>
+<p>Those, therefore, who had been severely of fearful agony. wounded and those who had received nothing more than</p>
+<p>While accidental scratch suffered equally. wounded were such perishing horrible death, king was not so much grieved others, but was for account of Ptolemy, who the deepest distress of mind on for whom he had afterwards became a king, and that</p>
+<p>Now a warm time incident affection.</p>
+<p>crisis occurred of a strange and nature, which marvellous concerned Ptolemy, and which some ascribed to the provident as he was loved by care of the gods for his safety.</p>
+<p>For and unbounded bravery soldiers for generosity, so in his hour of need he obtained the kindly</p>
+<p>For the king in sleep saw a vision help he required. in which he appeared to see a serpent holding a plant its mouth, and showing its nature and its powers, and the</p>
+<p>Then Alexander, when he awoke, place where grew. had search made plant and</p>
+<p>This discovered for he ground powder, which only not into laid to him plaster on Ptolemy’s body, but administered also this means restored him potion, and by health. When the valuable properties of the plant became known,, to whom the remedy was other applied patients manner. covered siege like laid of great size and city both of the</p>
+<p>Harmatelioi, a capital however, came meet strength.</p>
+<p>inhabitants, him of suppliants, and the symbols with tendered their any them without enacting submission, dismissed retributive penalty.<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">40</a></sup> 296 Chapter CIV.—Alexander sails down the mouth of the</p>
+<p>(.Patala ?)—Starts</p>
+<p>Indus—Sails back</p>
+<p>Tauala his march homewards , instructing Nearchos explore the way with his fleet to the head of the Persian Gulf</p>
+<p>—Ravages the land of the Oritians andfounds another</p>
+<p>A lexandreia sailed down the stream with friends ocean, and when he had two seen there islands forthwith offered a sacrifice of great splendour to the gods, time many the same drinking- cups casting large the bosom gold, along with they held, libations into</p>
+<p>Having next to Tethys and of the deep.</p>
+<p>erected altars Okeanos, he assumed that he had finished the expedition</p>
+<p>He then started on the return which he had undertaken.</p>
+<p>1 a city in sailing up the river came to Tauala, voyage, and drawn of great note, with constitution political this community same</p>
+<p>Spartan lines for command in war was vested two hereditary kings two different houses, while of elders ruled council</p>
+<p>Alexander now whole with paramount authority.</p>
+<p>state that were worn burned out, and gave the vessels command were that serviceable rest still whom some Nearchos and others friends, ocean, and along instructed shores coast having whatever explored lay after carefully their route, to rejoin him at the mouth of the</p>
+<p>Euphrates.</p>
+<p>his army himself with extent traversed great country, overcoming those who opposed him, and treating humanely those who submission.</p>
+<p>thus offered their gained over without any danger being incurred the people called the Arbitai and the inhabitants of Kedrosia.</p>
+<p>Then, through passing extensive waterless after tract, which no inconsiderable part was desert, he reached his army into</p>
+<p>Here borders of Oritis.</p>
+<p>divided three parts, giving Ptolemy the command of the division,</p>
+<p>Evidently an error for Patala , for the identification of which see Note U.</p>
+<p>297 and</p>
+<p>Leonnatos</p>
+<p>Ptolemy commisbeing of the second, sioned to ravage and plunder the seaboard, and Leonnatos own under while third interior, division, command, devastated the plains towards the hills and</p>
+<p>While the fury of war was thus at one hill country itself.</p>
+<p>the same and the whole time over conloose land, let flagration, pillage, and massacre ran every special riot</p>
+<p>The accordingly soon appropriated soldiers locality. vast amount of booty, while the number of the inhabitants to many myriads.</p>
+<p>off by the amounted sword cut</p>
+<p>All the neighbours of these unfortunate tribes, appalled by the destruction which had overtaken them, submitted</p>
+<p>But Alexander, who was ambitious to found a city king. by the harbour from discovered sheltered seaside, waves, and which had a convenient violence of the site it, and he built thereon the city of Alexandreia. near</p>
+<p>CV.—How their dead— The bury Chapter</p>
+<p>Oritians</p>
+<p>Ichthyophagoi described— Stijferings and losses of the army in the Gedrosian desert—Relief sent by various satraps—Leonnatos is attacked by the Oritians</p>
+<p>Alexander having stolen into the country of the Oritai passes, quickly reduced whole sub-</p>
+<p>The while other mission.</p>
+<p>respects closely</p>
+<p>Oritai, resembling the Indians, have one custom which is different, and has altogether staggers reference to their belief.</p>
+<p>For when a man dies his relatives, treatment of the dead.</p>
+<p>carry away his body and naked holding spears, grow and oak -coppices which having country, their and and apparel there deposited stripped which they ornaments with arrayed, leave</p>
+<p>When they have devoured divided wild beasts.</p>
+<p>were worn which garments deceased, they heroes now in the under world, and give sacrifice an entertainment to the members of his household.<sup id="fnref:p351-1"><a class="footnote-ref" href="#fn:p351-1">41</a></sup> 298</p>
+<p>Alexander next advanced towards</p>
+<p>Kedrosia, following encountered on along route sea-coast. way inhospitable and savage there utterly for tribe, nails grow without ever cutting them the natives let their from the day they are born to old age, allow their growth of hair to become matted, have complexions scorched with the heat of the sun, and are dressed with the skins of wild</p>
+<p>They subsist on the flesh of whales stranded beasts.</p>
+<p>they prepare by running</p>
+<p>Their habitations their shores. up walls, and forming the roofs of the whale, of the ribs supplying beams</p>
+<p>For length these cubits. covering over the roofs they use instead of tiles the scales</p>
+<p>Alexander, through country passing fish.</p>
+<p>much savages, was these distressed scarcity next country he entered he fared but provisions it was desert and bare of everything useful still worse, for</p>
+<p>As many from support perished sheer want, life.</p>
+<p>of the Macedonians yielded to despondthe stout hearts ency, and</p>
+<p>Alexander was overwhelmed with no ordinary grief and anxiety it seemed a terrible thing that for men, who surpassed all mankind bravery and in arms, and should desert land perish ingloriously in utter despatched messengers destitution.</p>
+<p>therefore posthaste into Parthyaia,2 and Drangiane,3 and Areia,4 and the desert, enjoining them bordering other states of Karmania dromedaries and send quickly to the passes other beasts of burden food and laden with other neces-</p>
+<p>These messengers having rapidly performed saries.</p>
+<p>provinces, caused ample journey to satraps these be conveyed appointed supplies provisions</p>
+<p>Alexander had, however, before place.</p>
+<p>their arrival lost<sup id="fnref:p352-1"><a class="footnote-ref" href="#fn:p352-1">42</a></sup><sup id="fnref:p352-2"><a class="footnote-ref" href="#fn:p352-2">43</a></sup><sup id="fnref:p352-3"><a class="footnote-ref" href="#fn:p352-3">44</a></sup><sup id="fnref:p352-4"><a class="footnote-ref" href="#fn:p352-4">45</a></sup><sup id="fnref:p352-5"><a class="footnote-ref" href="#fn:p352-5">46</a></sup></p>
+<p>299 many of from soldiers inability relieve their</p>
+<p>; and afterwards, when he was wants the march, some troops commanded by of the Oritai, having attacked Leonnatos and slain a good many men, escaped scatheless into their own country.</p>
+<p>CVI.—Revels of Alexander and the army Chapter after desert— Officials who had abused escaping from account—Nearchos authority their called visits</p>
+<p>Alcxa7ider at Salmons , and recounts incidents of his voyage</p>
+<p>When the desert had been crossed with all these painhe came region which experiences, inhabited ful abounded with here allowed things useful. army to then marched powers, and exhausted recruit forward for seven days with his soldiers splendidly dressed as at a public assembly, while celebrated festival to Dionysos, heading himself the procession of the revellers, and, as he led the way, quaffing draughts intoxicating this having come the end of wine.</p>
+<p>to learn that many officials had bounds high -placed transgressed of law by an arbitrary and outrageous of their exercise and authority, he decided few of that not satraps</p>
+<p>As the odium in need generals stood of punishment.</p>
+<p>leading men were which held on account these their law was scandalous matter of public disregard notoriety, many of them who held high posts of command accused them in the army, and whose of outconscience rages and other violations their duty, became seriously</p>
+<p>Some whose mercenaries alarmed.</p>
+<p>troops consisted others who had amassed from and revolted king,</p>
+<p>The king hearing this wrote to riches took to flight.</p>
+<p>the commanders throughout Asia and that satraps<sup id="fnref:p353-1"><a class="footnote-ref" href="#fn:p353-1">47</a></sup> 300 they had immediately letter they should read after dismiss all the mercenaries.</p>
+<p>When was time king staying just</p>
+<p>Salmous, and sea-coast town holding a dramatic called expedition which had been exhibition, the officers of the ocean along shores put into navigate directed harbour, and, proceeding straightway to the theatre, saluted Alexander, and gave him an account of their adventures. The comrades</p>
+<p>Macedonians, delighted see old their once more among them, marked the event with loud and prolonged cheering, and all the theatre was in a transport</p>
+<p>The voyagers exceeded . 1 of joy that could not scribed how the ocean was subject to the strange vicissitude waters, and that when of the ebbing and flowing numerous ebbed were unexpectedly revealed islands view at the projections along of land coast, while at mentioned were again sub-these lands flood-tide just full gale blowing meanwhile towards shore, and merged, a whitening with foam</p>
+<p>But the all the surface of the water. strangest part of their story was that they had encountered great many and whales, these incredible size. They were of these monsters, and at dread great gave up at any hopes they might thinking life, moment be consigned, boats and but all, to destruction when, on recovering from their panic, they raised a simultaneous shout, which they increased by rattling their arms and sounding trumpets, took alarm creatures the strange noise, and sank to the depths below.<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">48</a></sup></p>
+<p>301 Chapter CVII.—Kalanos , the Indian philosopher</p>
+<p>, immolates himself—Alexander marries the daughter of Darius</p>
+<p>When king had heard story to the end, he their sail up ordered expedition leaders to the mouth his army he head</p>
+<p>Euphrates.</p>
+<p>of country, and arrived traversed himself a great stretch</p>
+<p>About that borders of time</p>
+<p>Kalanos,</p>
+<p>Sousiana. the Indian who had made great progress philosophy, and was held in honour and esteem by Alexander, brought singular manner for when end most life to an ten, and up he was three score and years over three till never known what had illness was, he resolved life as one who had full measure depart this received</p>
+<p>He was of happiness alike from nature and from fortune. now, however, afflicted with a malady which became daily more and more burdensome, and requested therefore for him funeral pyre, and to the king to prepare great soon as he should order servants set fire first tried to divert him from his</p>
+<p>Alexander at ascend but when found remonstrances purpose, that were unavailing, he consented to do him the service asked.</p>
+<p>work, and were accordingly doing Orders given for whole army when pyre was ready attended</p>
+<p>Then extraordinary spectacle.</p>
+<p>Kalanos, folwitness prescribed by lowing his philosophy, stepped rules the summit with unflinching courage of the pyre,</p>
+<p>Some of flames which consumed and perished the spectators condemned the man for his madness, others for the. vanity shown in of hardihood, while some act</p>
+<p>The king admired his high spirit and contempt of death. honoured him with a sumptuous funeral, and proto Sousa, where he married ceeded</p>
+<p>Stateira, the elder of the two daughters of Darius.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0321.jpg" alt="Page 321 of the scan: a picture, a plate or a page with little text." loading="lazy" width="865" height="1576">
+<figcaption><strong>Scan page 321.</strong> Page 321 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0322.jpg" alt="Page 322 of the scan: a picture, a plate or a page with little text." loading="lazy" width="865" height="1576">
+<figcaption><strong>Scan page 322.</strong> Page 322 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0356.jpg" alt="Page 356 of the scan: a picture, a plate or a page with little text." loading="lazy" width="865" height="1576">
+<figcaption><strong>Scan page 356.</strong> Page 356 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 321–356 of the <a href="https://archive.org/details/b29351777">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p324-1">
+<p>This happened</p>
+<p>Mazaga,</p>
+<p>ander</p>
+<p>the</p>
+<p>for</p>
+<p>gross</p>
+<p>violation of the</p>
+<p>this</p>
+<p>compact of Assakenos.</p>
+<p>into which he had entered</p>
+<p>Plutarch, capital justly condemns Alexwill be</p>
+<p>with the Indian mercenaries. seen,&#160;<a class="footnote-backref" href="#fnref:p324-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p325-1">
+<p>For its identification see Note F, Aornos.&#160;<a class="footnote-backref" href="#fnref:p325-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-1">
+<p>Aphrikes is called Eryx by Curtius.&#160;<a class="footnote-backref" href="#fnref:p326-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-1">
+<p>More correctly Omphis</p>
+<p>his decease, but waited</p>
+<p>till Alexander</p>
+<p>as given by Curtius.</p>
+<p>See Biog. Appendix, s.v.</p>
+<p>doing so.</p>
+<p>sanctioned</p>
+<p>his</p>
+<p>then, Omphis.</p>
+<p>as a matter of course, along with</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p327-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-2">
+<p>The father of Omphis had</p>
+<p>sovereignty assumed also the dynastic</p>
+<p>quite</p>
+<p>Omphis did</p>
+<p>and</p>
+<p>not recently</p>
+<p>title Taxiles.</p>
+<p>died, assume</p>
+<p>once</p>
+<p>sovereignty</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p327-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>Alexander’s campaign, in which</p>
+<p>the following year Spurius Postumius</p>
+<p>Albinus was master he conquered the</p>
+<p>country extending</p>
+<p>of the horse</p>
+<p>the Hindu Kush from</p>
+<p>to the Indus,</p>
+<p>the Dictator Claudius Marcellus, but</p>
+<p>find nowhere</p>
+<p>year 327</p>
+<p>can took place in the</p>
+<p>the</p>
+<p>lists the</p>
+<p>name of Aulus Postumius the year following he marched</p>
+<p>as holding</p>
+<p>eastward through the Panjab as far as the</p>
+<p>any office about that time.</p>
+<p>In Smith’s</p>
+<p>way</p>
+<p>conquering</p>
+<p>Classical Dictionary the year 327 B.C. Hyphasis,</p>
+<p>his Poros and</p>
+<p>Kathaians, and from</p>
+<p>annus</p>
+<p>appears</p>
+<p>the</p>
+<p>the</p>
+<p>?nirabilis</p>
+<p>his way to the Hyphasis he retraced</p>
+<p>Alexander’s</p>
+<p>early</p>
+<p>the</p>
+<p>for</p>
+<p>life,</p>
+<p>He then sailed down the Hydaspes.</p>
+<p>spring</p>
+<p>completes</p>
+<p>conquest</p>
+<p>the</p>
+<p>river, and then down the Ake-</p>
+<p>and</p>
+<p>Sogdiana</p>
+<p>Roxana.</p>
+<p>marries that sines into which</p>
+<p>until about</p>
+<p>Thereafter he returns to Baktra, then</p>
+<p>falls, the end of the year he reached</p>
+<p>marches</p>
+<p>India, and</p>
+<p>the</p>
+<p>to invade</p>
+<p>cross-</p>
+<p>ing the Hydaspes defeats Poros.</p>
+<p>It will be seen from</p>
+<p>Arrian, Indus.</p>
+<p>the battle with Poros was</p>
+<p>then marches</p>
+<p>the Hyphasis, and 19, that fought in the archonship of Hegemon</p>
+<p>thence returns</p>
+<p>to the Hydaspes.</p>
+<p>autumn</p>
+<p>down at Athens, whose year of office,</p>
+<p>the</p>
+<p>the</p>
+<p>sails</p>
+<p>it is</p>
+<p>Hydaspes otherwise known, extended from the</p>
+<p>Indus</p>
+<p>See</p>
+<p>the</p>
+<p>vol.</p>
+<p>1346 and vol.</p>
+<p>of June 327</p>
+<p>to the 17th of July</p>
+<p>s.v. Alexander 28th</p>
+<p>iii.</p>
+<p>Hegemon was</p>
+<p>The</p>
+<p>succeeded</p>
+<p>of two</p>
+<p>events 326</p>
+<p>III.</p>
+<p>years</p>
+<p>are by Chremes,</p>
+<p>that Diodoros ante-</p>
+<p>thus compressed into</p>
+<p>the space of a</p>
+<p>He was archon dates his archonship.</p>
+<p>single</p>
+<p>Clinton’s</p>
+<p>chronology,</p>
+<p>year.</p>
+<p>and</p>
+<p>which</p>
+<p>Poros</p>
+<p>not</p>
+<p>is very confused for the period</p>
+<p>the</p>
+<p>defeat after</p>
+<p>With</p>
+<p>two</p>
+<p>from&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-2">
+<p>7 to 323, seems to have been</p>
+<p>regard</p>
+<p>the before. consuls named,</p>
+<p>it does not appear that</p>
+<p>followed.&#160;<a class="footnote-backref" href="#fnref:p328-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-3">
+<p>His</p>
+<p>name</p>
+<p>the consulship simulthey ever held</p>
+<p>appears</p>
+<p>Arrian</p>
+<p>He may</p>
+<p>more correctly as Abisares.</p>
+<p>Publius Cornelius (Scipio taneously.</p>
+<p>the King of Kash-</p>
+<p>was</p>
+<p>be described</p>
+<p>328 Barbatus)</p>
+<p>consul along with C. Plautius Decianus.</p>
+<p>mir.&#160;<a class="footnote-backref" href="#fnref:p328-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>Boukephala&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-2">
+<p>See Note Z, Indian Serpents,</p>
+<p>and</p>
+<p>Nikaia,</p>
+<p>for</p>
+<p>p. no. which see Note on Arrian,&#160;<a class="footnote-backref" href="#fnref:p331-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>This the whip-snake which is</p>
+<p>The</p>
+<p>foaming</p>
+<p>mouth.</p>
+<p>hour,</p>
+<p>the</p>
+<p>India described</p>
+<p>British</p>
+<p>habit</p>
+<p>of the thus</p>
+<p>is truly singular,</p>
+<p>reptile the Edinburgh Cabinet</p>
+<p>it seems</p>
+<p>to proceed neither from</p>
+<p>Library, vol.</p>
+<p>for 121, 122: “The whip snake</p>
+<p>resentment</p>
+<p>from</p>
+<p>nor</p>
+<p>nor iii. pp.</p>
+<p>yet</p>
+<p>fear, is common to the Concan, where</p>
+<p>from</p>
+<p>impulse</p>
+<p>the</p>
+<p>appetite</p>
+<p>but&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-2">
+<p>more than any other known itself among the</p>
+<p>seems, conceals</p>
+<p>foliage trees, and</p>
+<p>at the cattle grazing</p>
+<p>in natural</p>
+<p>history, to partake of darts</p>
+<p>fact</p>
+<p>aiming</p>
+<p>that frightful and mysterious principle below, generally</p>
+<p>the</p>
+<p>eye.</p>
+<p>thus wounded bull, which was</p>
+<p>of evil, which tempts our species so Dazagon, tore up</p>
+<p>ground</p>
+<p>tyrannize for mere</p>
+<p>with</p>
+<p>wanton-</p>
+<p>the</p>
+<p>often to</p>
+<p>ness of power.’ ” and</p>
+<p>half an extreme</p>
+<p>died fury,&#160;<a class="footnote-backref" href="#fnref:p332-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>The&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-2">
+<p>More</p>
+<p>See</p>
+<p>See</p>
+<p>Sophytes.</p>
+<p>Adraistai</p>
+<p>Arrian.</p>
+<p>correctly Note on that author,</p>
+<p>Biog. Appendix, s.v.</p>
+<p>p. 116.&#160;<a class="footnote-backref" href="#fnref:p333-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-3">
+<p>See Note If, Suttee.&#160;<a class="footnote-backref" href="#fnref:p333-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>This was also a Spartan institution.&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-2">
+<p>See Note B b.&#160;<a class="footnote-backref" href="#fnref:p334-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>whose king, Xandrames, had Praisioi and the Gandaridai,&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-2">
+<p>More correctly Phegelas as given</p>
+<p>was sometimes, however, applied by Arrian.</p>
+<p>See Biog. Appendix, s.v.</p>
+<p>but</p>
+<p>united</p>
+<p>stream,</p>
+<p>con-</p>
+<p>the</p>
+<p>this&#160;<a class="footnote-backref" href="#fnref:p335-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-3">
+<p>Usually</p>
+<p>Hyphasis.</p>
+<p>the</p>
+<p>trary to Sanskrit usage.</p>
+<p>called</p>
+<p>See Notes Cc and D d. is now</p>
+<p>the Beas which joins the</p>
+<p>The name</p>
+<p>Hyphasis</p>
+<p>of the Satlej.&#160;<a class="footnote-backref" href="#fnref:p335-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>The</p>
+<p>(who</p>
+<p>Indian barber</p>
+<p>espoused</p>
+<p>(n&amp;pit)</p>
+<p>the</p>
+<p>party</p>
+<p>the</p>
+<p>to the Sudra or servile caste.</p>
+<p>in the time of Xerxes), and longed</p>
+<p>Persians</p>
+<p>had Besides the duties proper to his call-</p>
+<p>the</p>
+<p>spring</p>
+<p>then</p>
+<p>failed,</p>
+<p>appeared on the arrival of Alexander;</p>
+<p>has</p>
+<p>other</p>
+<p>avocations,</p>
+<p>his ing,</p>
+<p>ambassadors services being</p>
+<p>often required for the</p>
+<p>that</p>
+<p>the</p>
+<p>also</p>
+<p>the</p>
+<p>to Memphis</p>
+<p>back performance of certain domestic cere-</p>
+<p>Milesians</p>
+<p>carried</p>
+<p>numerous monies such as those connected with</p>
+<p>answers</p>
+<p>the</p>
+<p>oracle</p>
+<p>descent of Alexander</p>
+<p>respecting marriage,</p>
+<p>the</p>
+<p>etc.&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-2">
+<p>“ Kallisthenes</p>
+<p>adds</p>
+<p>from</p>
+<p>Jupiter, and the future victory</p>
+<p>the</p>
+<p>(after</p>
+<p>which he should obtain at Arbela, the exaggerating</p>
+<p>tragedy)</p>
+<p>that</p>
+<p>style when Apollo had deserted the</p>
+<p>and</p>
+<p>death</p>
+<p>oracle</p>
+<p>Darius,</p>
+<p>the</p>
+<p>political among the Branchidai, on the temple</p>
+<p>Lacedaemon ”</p>
+<p>changes</p>
+<p>(Strabo,</p>
+<p>XVII.</p>
+<p>plundered by being</p>
+<p>Branchidai</p>
+<p>See also Introd. p. 28.</p>
+<p>the</p>
+<p>i. 43).&#160;<a class="footnote-backref" href="#fnref:p336-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p337-1">
+<p>Properly the Gangaridai.&#160;<a class="footnote-backref" href="#fnref:p337-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-1">
+<p>Diodoros should have said the Hydaspes.&#160;<a class="footnote-backref" href="#fnref:p338-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-2">
+<p>See Note on Curtius, p. 231.&#160;<a class="footnote-backref" href="#fnref:p338-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>See Note Ff, The Agalassians.&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-2">
+<p>See Note E&lt;?, The Sibi.&#160;<a class="footnote-backref" href="#fnref:p339-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>See Curtius,</p>
+<p>For the sented.</p>
+<p>contest of Achilles ix. 4.&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-2">
+<p>This happened with the Simoeis and Skamander, see the junction Hydaspts the twenty-first book of the Iliad. Akesines with the of the and not with the Indus, as here repre-&#160;<a class="footnote-backref" href="#fnref:p340-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-1">
+<p>The Oxydrakai. easily understand why they</p>
+<p>did</p>
+<p>not&#160;<a class="footnote-backref" href="#fnref:p341-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-2">
+<p>“The two races ( Oxydrakai and intermarry, and were seldom at peace with each other, and that their mutual composed Malloi) were widely the name hostility was</p>
+<p>only suspended by</p>
+<p>the elements, different for</p>
+<p>which now common</p>
+<p>danger one have been appears derived</p>
+<p>threatened their independence.”—Thirlwall’s from that of the Sudra caste ; and Brahmins were Hist, of Greece, certain that the</p>
+<p>vii. We can predominant the other.&#160;<a class="footnote-backref" href="#fnref:p341-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p344-1">
+<p>Called Horratas by Curtius.&#160;<a class="footnote-backref" href="#fnref:p344-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-1">
+<p>For their identification, see Note&#160;<a class="footnote-backref" href="#fnref:p346-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-2">
+<p>For a of Dioxippos, notice see on Curtius, p. 252. Note on Curtius, p. 249.&#160;<a class="footnote-backref" href="#fnref:p346-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-1">
+<p>See Note R for&#160;<a class="footnote-backref" href="#fnref:p347-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-2">
+<p>For its identification see Note R their identificaand Note on Arrian, p.</p>
+<ol>
+<li>tion.</li>
+</ol>
+<p><a class="footnote-backref" href="#fnref:p347-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-3">
+<p>Cunningham&#160;<a class="footnote-backref" href="#fnref:p347-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-4">
+<p>See Note on Arrian, to believe inclines</p>
+<p>157, re-the Massanoi of Diodoros garding the position of this country. are that</p>
+<p>Porticanos is called Oxykanos by Musarnoi whose Ptolemy, the</p>
+<p>See Note on name, he says, Arrian.</p>
+<p>author, the</p>
+<p>that still exists disof Muzarka to the west of the p. 158. trict&#160;<a class="footnote-backref" href="#fnref:p347-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-5">
+<p>For the kingdom of Sambos see Indus below Mithankot. See his Note S. Anc. Geog. of hid. p. 254.&#160;<a class="footnote-backref" href="#fnref:p347-5" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>See Note on Curtius, p. 256.&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-1">
+<p>See Note on Curtius, p. 262.&#160;<a class="footnote-backref" href="#fnref:p351-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-1">
+<p>All these particulars are recorded</p>
+<p>now</p>
+<p>Baitian</p>
+<p>mountains,</p>
+<p>the</p>
+<p>called</p>
+<p>the Indika</p>
+<p>Washati. length</p>
+<p>Arrian,&#160;<a class="footnote-backref" href="#fnref:p352-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-2">
+<p>Areia from</p>
+<p>was</p>
+<p>c. 24 to c.</p>
+<p>small</p>
+<p>province&#160;<a class="footnote-backref" href="#fnref:p352-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-3">
+<p>Generally called</p>
+<p>which</p>
+<p>embraced</p>
+<p>Parthia, then a</p>
+<p>cluded</p>
+<p>Ariana</p>
+<p>nearly the whole small state.</p>
+<p>of ancient</p>
+<p>Persia.&#160;<a class="footnote-backref" href="#fnref:p352-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-4">
+<p>Drangiane, now the</p>
+<p>The</p>
+<p>name</p>
+<p>province of</p>
+<p>connected</p>
+<p>with</p>
+<p>the</p>
+<p>The</p>
+<p>word</p>
+<p>“noble”</p>
+<p>inhabitants Drangoi,</p>
+<p>Indian</p>
+<p>drya, Seistan.&#160;<a class="footnote-backref" href="#fnref:p352-4" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-5">
+<p>excellent.” and</p>
+<p>Drangiane was</p>
+<p>Zarangoi.</p>
+<p>It occupied also</p>
+<p>the</p>
+<p>tract</p>
+<p>from Meshed to Herat.</p>
+<p>from</p>
+<p>Gedrosia separated</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p352-5" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-1">
+<p>Arrian, a great battle in which all the leaders however, relates his and 6000 men were Indika Leonnatos de-</p>
+<p>while that</p>
+<p>his</p>
+<p>slain, own loss was very trifling. Oreitai and feated the their allies in&#160;<a class="footnote-backref" href="#fnref:p353-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>Arrian</p>
+<p>Indika</p>
+<p>it was</p>
+<p>gives</p>
+<p>based</p>
+<p>his</p>
+<p>plicitly</p>
+<p>trusted,</p>
+<p>the Journal of Nearchos, whose ver-</p>
+<p>of the journey of</p>
+<p>details 33-35)</p>
+<p>full</p>
+<p>The admiral</p>
+<p>Alex-</p>
+<p>acity is unimpeachable. Nearchos</p>
+<p>from</p>
+<p>the</p>
+<p>coast ander’s camp, which lay a</p>
+<p>did not appear in the theatre until his</p>
+<p>days’</p>
+<p>five march</p>
+<p>and</p>
+<p>interview with</p>
+<p>had been</p>
+<p>the</p>
+<p>Alexander</p>
+<p>inland,</p>
+<p>affecting interview between</p>
+<p>the king and</p>
+<p>concluded.</p>
+<p>Diodoros</p>
+<p>his</p>
+<p>clearly admiral, whom he had given up</p>
+<p>Salmous</p>
+<p>placing</p>
+<p>for</p>
+<p>error</p>
+<p>the</p>
+<p>Arrian’s narrative may be im-</p>
+<p>coast. lost.&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="q-curtius-rufus.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. Q. CURTIUS RUFUS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. Q. CURTIUS RUFUS
+</div>
+</div>
+</a>
+<a href="plutarch.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. PLUTARCH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. PLUTARCH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
