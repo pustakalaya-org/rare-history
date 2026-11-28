@@ -1,0 +1,1779 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-annualreportsoft031168mbp-text/exploration-mohenjo-daro.html">
+<link rel="prev" href="rajputana-conservation.html">
+<link rel="next" href="exploration-harappa.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=47416c92d7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. EXPLORATION: MOHENJO-DARO - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-exploration-mohenjo-daro" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. EXPLORATION: MOHENJO-DARO
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Reports Of The Archaeological Survey Of India Part I (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-reports-of-the-archaeological-survey-of-india-1932-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNUAL REPORTS OF THE ARCHAEOLOGICAL SURVEY OF INDIA 1932-33
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents-part-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS. PART ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addendum.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conservation-united-provinces.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CONSERVATION: UNITED PROVINCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="northern-circle-delhi-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. NORTHERN CIRCLE: DELHI PROVINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-north-west-frontier-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE NORTH-WEST FRONTIER PROVINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bombay-presidency-conservation.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOMBAY PRESIDENCY. CONSERVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="p-b-conservation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. P. & B. CONSERVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conservation-bengal-and-assam.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CONSERVATION: BENGAL AND ASSAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="madras-and-coorg-conservation.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MADRAS AND COORG. CONSERVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conservation-burma-circle.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CONSERVATION: BURMA CIRCLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajputana-conservation.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. RAJPUTANA & CONSERVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. EXPLORATION: MOHENJO-DARO
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="exploration-mohenjo-daro.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. EXPLORATION: MOHENJO-DARO
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-exploration-mohenjo-daro" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 EXPLORATION: MOHENJO-DARO
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="exploration-harappa.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. EXPLORATION: HARAPPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-sind.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. EXPLORATION: SIND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-chalcolithic-site-at-chak-purbane-siyal.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE CHALCOLITHIC SITE AT CHAK PURBANE SIYAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagarjunikonda.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. NAGARJUNIKONDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="southern-circle-exploration.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SOUTHERN CIRCLE. EXPLORATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paharpur-exploration.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. PAHARPUR. EXPLORATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-at-other-sites-in-the-eastern-circle.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. EXPLORATION AT OTHER SITES IN THE EASTERN CIRCLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="excavations-at-nalanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. EXCAVATIONS AT NALANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-exploration-work-in-the-central-circle.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. OTHER EXPLORATION WORK IN THE CENTRAL CIRCLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theh-polar-exploration.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THEH POLAR. EXPLORATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-lahore-fort.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. EXPLORATION: LAHORE FORT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="excavations-at-the-bijai-mandal-delhi.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. EXCAVATIONS AT THE BIJAI MANDAL, DELHI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-at-taxila.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. EXPLORATION AT TAXILA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-burma.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. EXPLORATION: BURMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iii-epigraphy-summary-of-work-in-1930-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SECTION III.-EPIGRAPHY. SUMMARY OF WORK IN 1930-31
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-exploration-mohenjo-daro" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 EXPLORATION: MOHENJO-DARO
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-exploration-mohenjo-daro">Chapter 10: EXPLORATION: MOHENJO-DARO<a class="headerlink" href="#chapter-10-exploration-mohenjo-daro" title="Permanent link">&para;</a></h1>
+<h2 id="101-exploration-mohenjo-daro">10.1 EXPLORATION: MOHENJO-DARO<a class="headerlink" href="#101-exploration-mohenjo-daro" title="Permanent link">&para;</a></h2>
+<p>By Mr E. J. H. Mackay.</p>
+<p>Editor's Preliminary Remarks.</p>
+<p>November excavations were scale Large</p>
+<p>Mohenjo-daro suspended was which worth after excavation done. 6th, 1931, any mentioning hardly Mr MACKAY from conducted the seen</p>
+<p>1930-31 his will operations which note</p>
+<p>His been has without follows.</p>
+<p>here alteration any report printed</p>
+<p>Editor, who worth mentioning;</p>
+<p>a few words been the only having changed had and</p>
+<p>Such as have the here been omitted curtail text sentences there. have been selected with the detract from the care as not greatest lucidity by Mr MACKAY and value the the submitted</p>
+<p>All photographs exposition.</p>
+<p>(Plates XIX to XXII I have been published.</p>
+<p>incl.)</p>
+<p>MACKAY s found brief will after contribution, report giving scale which Mr</p>
+<p>N. Pum, account the excavations small</p>
+<p>Custodian the Museum and Mr Q. M. MONEER conducted during 1933-34.</p>
+<p>Mohenjo-daro, and draftsman there attached photographer unfortunately, illustrations can the these more, latter site any given diggings.</p>
+<p>will deeply regret that the work Scholars all over the learned world so splenremarkable cannot at present be brought to completion this begun site didly</p>
+<p>As most owing to the cut this purpose.</p>
+<p>readers the for will grants realize, of Mohenjo-daro is enormous, and only an area the ancient infinitesimal city been has far. part explored in Dk</p>
+<p>Excavations</p>
+<p>1930-31</p>
+<p>Area,</p>
+<p>Section.</p>
+<p>during The excavation at Mohenjo-daro was resumed on October</p>
+<p>20th,</p>
+<p>1930, shortly</p>
+<p>MACKAY</p>
+<p>From from return that date until after leave, reports.</p>
+<p>of Mr H.</p>
+<p>had</p>
+<p>L. SRIVASTAVA, the able assistance</p>
+<p>Asst.</p>
+<p>1931, February</p>
+<p>1st, was until transferred</p>
+<p>Survey</p>
+<p>India, Superintendent,</p>
+<p>Archaeological</p>
+<p>Mr Devi DAYAL, acting Excavation of the Northern take charge Agra to</p>
+<p>Circle.</p>
+<p>took Mr to March</p>
+<p>1931, when then</p>
+<p>SRIVASTAVA'S the Assistant place up</p>
+<p>28th, season was work the concluded. The for excavation was a considerable space immediately north area selected of the area in the Dk mound that has been excavated during the previous three</p>
+<p>This new is bounded on east by a wide street running north area the seasons.</p>
+<p>of what we now south, and which of which other is part</p>
+<p>"First call</p>
+<p>Street",</p>
+<p>The was were area uncovered discovered total sections seasons.</p>
+<p>previous and was dug down the the</p>
+<p>Late like level</p>
+<p>170,000 square something feet, II Period. The with but between excavations the season's work, previous join is an important thoroughfare which we have two, and running from east to west,</p>
+<p>(Plate XIX, and Plate XX,</p>
+<p>This has</p>
+<p>Street".</p>
+<p>average width of 15 ft. except at its western end where it is some 20 ft. broad and bounded by buildings of very indifferent construction.</p>
+<p>In the narrow of ground lying along and immediately south of Central strip there are several Street, here elsewhere interest.</p>
+<p>buildings</p>
+<p>Unfortunately, the search for building material by the people of the topmost strata of the mound has resulted the and demolition these few indications partial structures, of the doorways now remain.</p>
+<p>The northern side of a building of special interest area</p>
+<p>(Plate XIX, Block</p>
+<p>8, IV) measures on this the outside long by ft. 4 ins. wide on the southern</p>
+<p>The other two dimensions are 38 side. on the west and 48 ins. on the eastern</p>
+<p>The building side.</p>
+<p>is not, then, rectangular, but its very thick walls which average 4 in width shew exactly it to have been, though small, a building of some importance.</p>
+<p>The walls shown in the plan</p>
+<p>(Plate XIX, Block</p>
+<p>IV) belong to the Late</p>
+<p>II Period; they were in the Late at the end of which phase they raised</p>
+<p>Period into decay fell with the of the rest city.</p>
+<p>were found us any that this indication antiquities building give is so peculiar in many respects that there its use, but its design is reason to it may have been a think that</p>
+<p>In the Late</p>
+<p>II Period the building was temple. entered by the public from the east by a doorway measuring 5 ft. in width whose sill was below datum level. 2</p>
+<p>This doorway small access gave antechamber, on the north of which was a small paved room containing a well which</p>
+<p>Block</p>
+<p>The described below.</p>
+<p>(Plate XIX,</p>
+<p>IV, rooms the which thin wall antechamber part comparatively this greater separated of room</p>
+<p>44) from the main has been destroyed, and now there (north hall, a doorway, though that one must have trace certain existed.</p>
+<p>large main</p>
+<p>32-40), which the size 62 hall</p>
+<p>(nos.</p>
+<p>averages ins.</p>
+<p>long by ft. 4 piers, averaging 4 ins. wide, square ft. 2 ins. each side, are bonded into</p>
+<p>Two are found along the northern the outer these walls.</p>
+<p>wall, one in piers the middle wall, and two of the western in the southern</p>
+<p>(Plate XXI, a wall.</p>
+<p>Some of these attached piers rest on slightly smaller piers of an and earlier and broad the northern side the along period.</p>
+<p>footing along portions sides of the chamber marks the level of a pavement whose thickness other three is not known, but which lay approximately at a level of</p>
+<p>8-2 ft. (Late II Period).</p>
+<p>These square piers or pilasters may have served to support a heavy wooden around the the roof sides the order part greater building provide</p>
+<p>But from and sun shelter their massiveness with rain.</p>
+<p>the coupled thickof the building lead me to think that of the outer walls ness this building had second were piers would this substantial certainly have been storey. necessary to support the very heavy beams required to span so wide a space.</p>
+<p>As no trace of a stairway was found inside the building, is possible that floor was gained from outside by a wide the upper remains of which stairway<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">1</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">2</a></sup></p>
+<p>traced the western northern wall the end.</p>
+<p>against its building not shown This it was present low the stairway plan owing its level; found below chamber 95 of house XII, Block in the plan.</p>
+<p>The little chamber built up against the middle of the northern wall measures ins. by a doorway</p>
+<p>(Plate XXI,</p>
+<p>It has ins.</p>
+<p>ins. wide towards the north and traces of another to the south, only 2 ins. wide. 1 This apartment was level this carefully paved first sight</p>
+<p>I am inclined might be taken for another entrance building, but think to the it was or some</p>
+<p>The entrance that shrine for sacred perhaps deity object.</p>
+<p>Street may</p>
+<p>Central but militate this first thought against theory, it would certainly have been if the image deity ever took its part useful of the place we</p>
+<p>That sacred such have take evidence did processions.</p>
+<p>processions from two amulets 2 found chamber was small seasons.</p>
+<p>this previous this would account the very narrow end, which door southern for shrine, its those modern feature</p>
+<p>Indian that hold the shrines general temple figure would be more natural than the god that</p>
+<p>Nothing, imagine, deity.</p>
+<p>should have been outer world sometimes forth into the goddess thought taken out addition the state occasion festivals.</p>
+<p>being religious that we think, more than any This have like temple building building yet excavated.</p>
+<p>that we</p>
+<p>The have above would well referred course, necessary temple, and situated where one would find adjunct expect viz., main room near entrance the</p>
+<p>XIX,</p>
+<p>Block the building</p>
+<p>(Plate well was from main the shut the this subsequent</p>
+<p>(Late off period entirely</p>
+<p>Some human what know.</p>
+<p>reason not remains were for disbuilding;</p>
+<p>end well-chamber and covered the eastern the this also street outside</p>
+<p>The which under circumstances.</p>
+<p>ins.</p>
+<p>exceptionally well, interesting with wedge-shaped internal lined bricks measuring 11-5 diameter, carefully other, and wide at one at the long by ins.</p>
+<p>end, ins.</p>
+<p>ins.</p>
+<p>thick. ins. The coping and laid pavement the well the level neatly it was some</p>
+<p>The pavement and can lower.</p>
+<p>well ins. surrounding definitely the Late</p>
+<p>Period, but during the next phase be dated of the city a someflight of steps was made in the eastern wall of this what roughly built well-chamin the the city, in order to ber, evidently owing to the levels allow rise its without</p>
+<p>While used the the well. still being steening excavating raising this stairway we came across the remains of two bodies, one of which was moderately well preserved and lay crouched upon the stairs (Plate XXI, latter was badly crushed and was found facing north.</p>
+<p>The</p>
+<p>The of the skull step below and position between the two. pelvis was on the the vertebra lay The left leg which was flexed and drawn up rested on the same step as the pelvis.</p>
+<p>leg was extended and hung down over the</p>
+<p>From The the stairs.</p>
+<p>right position possibly a woman, seems to have fallen down and of the bones, a young person,</p>
+<p>The remains while the second died stairs.</p>
+<p>body actually ascending lay<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">3</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">4</a></sup> at the foot of the stairs, but in this case the bones were so badly decayed that it was difficult to make out the original position of the body.</p>
+<p>The skull is seen in the photograph to lie on the bottom step between the bones of the legs, which fallen down had</p>
+<p>The that the backwards.</p>
+<p>remains body suggests third skull were found in the dtbris above the staircase, but there were no other bones with the outside well-chamber street this sediment just measuring pit, ins. square and 4 ins. deep, with a paved</p>
+<p>In this pit there floor. were found the skull and remains of a body which must have been placed or there when the pit was empty for some of the bones rested on fallen d&amp;bris, the floor.</p>
+<p>There seems no doubt that these four people were murdered, but who the murderers were seems that quite impossible moreover, say.</p>
+<p>likely, of the three killed inside the chamber, one found to crawl up sufficient strength steps, but not the to get out.</p>
+<p>It can be taken certain that these skeletal remains date from the latter end of the Indus Valley civilization and are not later intrusions.</p>
+<p>The fact that some of the bones of the lower rested on skeletons brick pavement the of the and that the remains found in the street outside lay in a sediment well-chamber, pit proves beyond any doubt that both well-chamber and pit were use when the tragedy happened.</p>
+<p>Here and of Mohenjo-daro we have been there the ruins bricks finding of a very averaging 22-6x11-6x3 surmized that they had ins.</p>
+<p>large size, though we served drain had never found them</p>
+<p>That covers, position. they were certainly made is now proved this purpose for in the case of a short section of drain unearthed this season in Block</p>
+<p>8, room 50 on the plan a little south the that have</p>
+<p>The described.</p>
+<p>temple-like channel building just wide by measures this and is most</p>
+<p>4-75</p>
+<p>10*25 drain, ins.</p>
+<p>ins.</p>
+<p>deep, carefully with covered these</p>
+<p>This sized drain bricks.</p>
+<p>dates from large presumably the Late I Period, for the top of its channel is only a foot below a pavement whose below datum. level</p>
+<p>In the extensive area north of Central Street there is a large building (Plate XIX, Block</p>
+<p>18), averaging 177 ft. long N.</p>
+<p>S., by 116 ft. wide, B.</p>
+<p>W., which probably belongs to the Late is, however, so encumbered with</p>
+<p>III</p>
+<p>Period.</p>
+<p>later structures, most of which will have to be removed, that is impossible properly determine and further work until done its plan purpose</p>
+<p>The upon best preserved of its outer walls, the one upon the west, is 5 ft. 9 ins.</p>
+<p>thick; that thicker than of the Great Bath the outer wall considerably the building,</p>
+<p>Area,1 which most the found hitherto important building</p>
+<p>Mohenjo-</p>
+<p>The daro.</p>
+<p>other three walls not are thick the western one;</p>
+<p>they vary from 3 to 4 in the southern wall.</p>
+<p>Possibly we ins.</p>
+<p>ins.</p>
+<p>shall find that the four building were walls once uniform this but that thickness, three of them being narrowed down considerably.</p>
+<p>later led repairs period</p>
+<p>XokenjoJaro and the Into* Civilkaiion, p. 132.</p>
+<p>The walb am uniformly 4 ffc. 5} im. tfalok.</p>
+<p>No main entrance has been found this traces exist building, though yet of a narrow doorway on the western side; but this ins.</p>
+<p>only wide, it seems hardly adequate its nature rendered more large a building, unless for than one door undesirable.</p>
+<p>the other destruction the hand, partial eastern and northern walls may have removed doorways on these two sides.</p>
+<p>of, and</p>
+<p>East there small this strucadjacent building closely great</p>
+<p>W. by 51</p>
+<p>22), 56</p>
+<p>S., whose ture (Block ft., N.</p>
+<p>outer walls average the</p>
+<p>This building was perhaps once an annexe considerable width of 3 ins.</p>
+<p>left between</p>
+<p>Like there a small space the two. its neighbour only larger have had it appears rather than the secular use larger building religious</p>
+<p>Two were there that blocked for well.</p>
+<p>later doorways period in the southern side average 2 wide.</p>
+<p>ins.</p>
+<p>The western has the the the sake street side for along larger building been named</p>
+<p>West convenience wide</p>
+<p>Street.</p>
+<p>approximately</p>
+<p>(Plate XX, southern end and</p>
+<p>(Plate XX, b and north the the western there side are several built the its small, badly houses, mostly whose mainly on</p>
+<p>These Late foundations houses rest rubble.</p>
+<p>Period, yielded and than hoards and four bronze vessels other less copper implements, adornment, some use and of which household are illustrated</p>
+<p>Plate objects and and</p>
+<p>These</p>
+<p>16-18</p>
+<p>Plate</p>
+<p>XXII, XXIII, nos.</p>
+<p>nos.</p>
+<p>fortunate very have more and and bronze than have valuable finds produced copper objects ever been found at Mohenjo-daro before.</p>
+<p>a comhoards should such say why these confined difficult</p>
+<p>As they were buried below it seems paratively small the houses, area.</p>
+<p>floors them but owners intended that were the retrieve unable that they later,</p>
+<p>The some would household reason.</p>
+<p>vessels for cooking hardly were some immediate unless there buried their looted danger being an invader; and even then there was always the that a search might probability</p>
+<p>1 am be made buried beneath the house.</p>
+<p>valuables for floor inclined to whom had the buried that these articles think belonged sufficient people more some and valuable trouble their impending bury goods warning with but that did</p>
+<p>Dot their lives.</p>
+<p>escape enemy they chattels,</p>
+<p>Possibly, and it was some and time derelict for attacked</p>
+<p>Mohenjo-daro left appreciable was another deserted.</p>
+<p>brief</p>
+<p>(Late after very occupation finally trouble had but have there been lasted would, two, the imagine, year houses when beneath the too search floors only willing people plenty connection seems owners return.</p>
+<p>this that the failed their likely found the referred this which bodies well-chamber, already</p>
+<p>Report, of the same far from these houses, were perhaps those of victims not raids.</p>
+<p>Lower Levels.</p>
+<p>had when sunk water the the level soil</p>
+<p>March,</p>
+<p>1931, conveniently low, we the lower levels the began</p>
+<p>Mohenjo-daro, site investigation fairly open space in an area that was excavated this purpose being a selected for season down oomewnat bottom the the</p>
+<p>Intermediate renoa.* last surprise, we found that some bricks, that had our of the platforms of sun-dried go down to a very formed the foundations consilater places buildings, to as much as foundations down mud-brick derable traced these depth.</p>
+<p>datum, beneath which was some below</p>
+<p>This 28*8 d&amp;bris.</p>
+<p>layer of dSbris may be due to a temporary desertion of this part of the mound during it was apparently used as a quarry which time for bricks.</p>
+<p>In the lower stages of this deep dig we came across walling here and there, all in a very bad state of preservation; indeed what was it indicated that left of levied by brick-robbers.1 had been</p>
+<p>XXI, bricks heavy toll its</p>
+<p>(Plate 6, d and /.)</p>
+<p>In the course of removing the bricks a few objects were left behind in an advanced as broken weapons and tools, which were by the wreckers, such corrosion when and</p>
+<p>Between the state found.</p>
+<p>28-8</p>
+<p>35-5 levels a number were which animals the found, pottery majority figurines seem much made have handiwork been the too well children.</p>
+<p>They of some may have been offerings thrown votive out establishment religious that was the the they may search for havebrick.</p>
+<p>vicinity destroyed, of them been are badly children's playthings for the majority broken.</p>
+<p>both that considerable several interest glazed pieces pottery, and had removed from which dark been the unglazed, light-coloured</p>
+<p>-slips</p>
+<p>" Reserved a comb by means what been termed instrument has other Slip Ware"</p>
+<p>were found as were the few pieces unthese also levels, early seasons.8 is known method earthed</p>
+<p>This previous decorating pottery of the many connections between the Indus Valley in early Sumer: yet another and that country.</p>
+<p>datum, we uncovered the remains of a small</p>
+<p>At a depth ft. below averaging 9-2x4-6x2-2 ins.</p>
+<p>of unusually structure constructed small-sized bricks,</p>
+<p>As we have no (Plate XXI, bricks were re-used from evidence that these periods, we can form some more idea the brick earlier definite size still made at that period than in any city, when the majority later phase of the of which had been sizes, some the included bricks re-used several buildings from earlier strata.</p>
+<p>At the deal this structure level little stiff great clay containing fine grey sand here and there which appears to have been pockets deposited flood.</p>
+<p>Environs the</p>
+<p>City.</p>
+<p>this season we fortifications and the search for walls, early possible city trench through an irregular mound cut a deep situated about 100 yards beyond</p>
+<p>This digging ww done beneath part* of Block 7.<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">5</a></sup> slightly to the east of the point where the northern end of</p>
+<p>First Street debouches</p>
+<p>The this mound is now into the below highest plain.</p>
+<p>part &lt;latum; and extent just above is some 200 the level of the plain its ft., E.</p>
+<p>of course, much larger in area below the present level by 170 ft., N.</p>
+<p>S., but it</p>
+<p>It was found the alluvium.</p>
+<p>ashes and broken consist solely pottery, and humus, the seems the product latter decaying matter;</p>
+<p>vegetable there were no traces of masonry except deep down near to water level. This for further evidence rubbish-heap, nothing else, provides yet that the city was sanitation the looked it was not after.</p>
+<p>Though carefully far removed from with modern the houses the comply requirements, was idea rubbish acted removing upon;</p>
+<p>and, moreover, clearly quite the dump had that been it would situated further not have possible away, been used. properly Several and were found copper the course seals, tablets, rings bangles which this and trench, were, digging doubtless, dropped accidentally lost; the trench has the additional value of fixing the northern limit of the city during</p>
+<p>Period when the the latter was Intermediate zenith.</p>
+<p>its clearly With a view to a more the low ground detailed outside the exploration then had a number northern entrance the trenches cut line city, the mound the over 500 distance well right angles periphery feet from it and passing across the previously cut trench in the rubbish-mound.</p>
+<p>this work we came the course across of good though parts buildings now it was ruined masonry, but cases ascerimpossible all unfortunately tain the level of their foundations owing to water level being reached at a depth 34-2 the limited view afforded by trenches, we were these unable determine the but these none them purpose buildings, quite clearly had ever formed the walls the part fortifications did find, city.</p>
+<p>incontrovertible proof that this low ground outside the city was flooded however, on more than one occasion.</p>
+<p>In fact, the stratification of the soil in these trenches has been thrown proved considerable has the illuminating.</p>
+<p>light the have conditions that been buildings the explored layer layer neighbouring mound and elsewhere the city.</p>
+<p>the Dk In the second trench, which about from feet mound, the follows .stratification band from decomposed reddish brick, ground level colour;</p>
+<p>below about below datum)</p>
+<p>some feet datum, three feet thick places. (6) Sandy deposited by about 2 feet clay thick.</p>
+<p>flood;</p>
+<p>about 2 (c) Decomposed feet brick;</p>
+<p>thick.</p>
+<p>rubbish and</p>
+<p>(broken ashes not layer brick, humus)</p>
+<p>potsherds,</p>
+<p>The bottom this quite deep.</p>
+<p>declines however, layer, towards the north at the rate of about 2 feet in 24 feet.</p>
+<p>thick bed above stiff feet thickness waterroughly clay, level, whose actual depth could not be ascertained waterowing level being reached at a depth feet below datum</p>
+<p>33-7 level.</p>
+<p>then, we have this of two distinct evidence one of which pit, floods, occurred at the of 24 feet below datum and the other much level earlier still As tie ground outside city must always have been considerably lower than the the floods would hardly have penetrated street these the levels, into itself.</p>
+<p>city But that they affected its buildings is proved by the subsidences that seriously have been our</p>
+<p>The revealed excavations.</p>
+<p>walls the</p>
+<p>Intermediate III phase have in most cases sunk very badly, and that the mound was thoroughly saturated that is proved by period by the that even percolation fact such pavements had structures</p>
+<p>The comparatively light average level collapsed. of the pavements and door-sills of the</p>
+<p>Intermediate</p>
+<p>III Period is 20-4 ft. below if we allow 3 feet or more of foundations below this level, datum, and the layer soil between them and the lower band of clay, whose upper surface averages below is only and it must have datum, been waterslight, completely</p>
+<p>After the re-occupation large mound 'of rubbish of the the referred to city, above has accumulated over a period three phases occupation.</p>
+<p>The second flood which deposited a layer some two feet thick, we can perhaps correlate with the Late</p>
+<p>III for during or just after this period the phase, oily seems to have been</p>
+<p>When it was deserted.</p>
+<p>the type entirely re-occupied, erected was very house and the art poor, deteriorated building steadily the end of the period.</p>
+<p>The most pit shows is no similar strata, though northerly there superficial layer of decomposed brick as the pit is 574 feet from the edge of the Dk mound. Here the ground level is 22-6 ft. below datum level and there is a band of waterlaid, sandy clay down to 32 ft. below datum, which corresponds with the upper flood stratum of the southern</p>
+<p>Below this lay a thick bed of clay containpit. ing numbers potsherds; which suggests that water was still this standing region when city was the the flood and after earlier rubbish was re-occupied first thrown out on the the future site rubbish</p>
+<p>What present)</p>
+<p>heap.</p>
+<p>still further down at this spot, we could not ascertain, as water was reached lies at 34-2 ft. below datum.</p>
+<p>Objects found</p>
+<p>Principal</p>
+<p>Mohenjo-daro during 1930-31. Plate XXU.</p>
+<p>18-6' long by 2-39* wide by 0-48*</p>
+<p>12682.)</p>
+<p>dirk.</p>
+<p>Copper.</p>
+<p>thick near</p>
+<p>Late</p>
+<p>Period:</p>
+<p>below</p>
+<p>Level:</p>
+<p>datum.</p>
+<p>tang.</p>
+<p>Locus:</p>
+<p>Block house</p>
+<p>VIII, room</p>
+<p>This formidable weapon is the second of its kind to be found at Mbhenjoa much and longer and daro, than the finer specimen first</p>
+<p>(Plate XXIII, figs. 13 and</p>
+<p>Its long tang and the rivet holes show that it is not a spearfor which it would also be head,</p>
+<p>The too blade is rhomdouble-edged long.</p>
+<p>section with a sharp mid-rib down each side. boidal</p>
+<p>It is thickest where the blade and fines down the and joins tang very towards gradually evenly the</p>
+<p>There faces which may have is a all four point.</p>
+<p>slight concavity been tentional allow the other easy sharpening.</p>
+<p>hand, this slight modern hollowing, compared may hollow-ground razor, have been caused by the smith beating out the casting from the centre towards</p>
+<p>The tapering square-out</p>
+<p>0-39* thick near and tang the blade the^edges.</p>
+<p>The handle, which was probably of wood, was possibly made 0-18" at the tip. in two pieces that were kept in place by rivets and, perhaps, by a lashing also.</p>
+<p>this weapon resembles one found in Egypt and dated to general shape the time dirk was</p>
+<p>Barneses that doubtless an either from importation,</p>
+<p>Another weapon Cyprus also found in Egypt,</p>
+<p>Syria.</p>
+<p>Cypriote origin, not unlike the</p>
+<p>Mohenjo-daro that specimen, slimmer and more except the rapier-like like type.</p>
+<p>This, has</p>
+<p>Mohenjo-daro specimen, very sharp</p>
+<p>No weapons mid-rib.1 this have yet come description ancient light Burner, nor can I find any record of their having been found at any later date in Mesopotamia.</p>
+<p>I think the term</p>
+<p>"dirk"</p>
+<p>the most this weapon which suitable for after term only sword would all, very elongated dagger.</p>
+<p>that suggest it had only one edge, and hardly meets the is a</p>
+<p>"rapier"</p>
+<p>for the case, latter long and attenuated weapon.</p>
+<p>saw.</p>
+<p>18-8* long by</p>
+<p>4-48* wide by</p>
+<p>11337.)</p>
+<p>Copper.</p>
+<p>0-13* thick at back and tang, and</p>
+<p>0-06* thick</p>
+<p>Late</p>
+<p>Period:</p>
+<p>Level:</p>
+<p>edge. Locus: Block</p>
+<p>16, house</p>
+<p>III, room 28.</p>
+<p>This well implement was found buried preserved beneath the floor quite unimportant house, together with other took and utensils of copper (Plata XXIII, no.</p>
+<p>It is in shape not unlike saws of the Old Kingdom of</p>
+<p>Egypt, though much wider.</p>
+<p>originally had a wooden handle secured by three rivets which were placed wide apart for the sake</p>
+<p>This handle embraced strength. a considerable portion of the blade itself, as in the modern type</p>
+<p>The of saw. teeth are but enough barely owing of them perceptible remains corrosion, show that were they notches.</p>
+<p>saw fact, merely</p>
+<p>This irregular, rough appears to have been used for cutting wood; except for 2-11' from the tip, the edge was set first to one side and then to the other, in the same way as the teeth of a modern saw.</p>
+<p>The object of this was, of course, to prevent the blade from</p>
+<p>This setting was jamming cut.</p>
+<p>regular and was, fairly careevidently, fully done, there being an average distance of 0-72* between the bends.</p>
+<p>No saws have ever been found in Burner, as far as I am aware, with which can</p>
+<p>The this with which object compared.</p>
+<p>only shapes comparable are those</p>
+<p>PJSTBIB has remarked in Roman times, early Egypt.</p>
+<p>that, except is known with set or splayed teeth; no ancient saw this specimen therefore, its land to be found.' the first of</p>
+<p>The actual this implement edge</p>
+<p>0-06'</p>
+<p>thick, and, the taking setting the width of the cut would have been 0-15" into account, more likely leas, since the thickness added to the blade by corrosion must be taken into account.<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">6</a></sup></p>
+<p>Bronze.</p>
+<p>12728.)</p>
+<p>Figure dancing includ-</p>
+<p>Height:</p>
+<p>girl.</p>
+<p>Late</p>
+<p>Period: ing tang feet.</p>
+<p>Level:</p>
+<p>Locus:</p>
+<p>Block house X, room</p>
+<p>That in bronze must be regarded as certain, and, judging this is cast figure from is perhaps solid metal and was not made by the wax its weight, process.</p>
+<p>It is the same type of figure as the one found in the Hr. Area in 1927. 1 is nothing well preserved owing like to the fortunately, exceptionally salty in which ground lay.</p>
+<p>be noticed that the two figures are differently posed.</p>
+<p>will</p>
+<p>In the present hand the right that rests on the left instead of the hip, and the figure other hand, which in both held some is now statuettes that object missing, somewhat</p>
+<p>The held this which are figure close higher.</p>
+<p>are legs together as long and attenuated as in the Hr.</p>
+<p>of the elaborate arrangeplace figure. ment of hair of the here is simply latter tied at the nape of the neck figure, with a neat bow whose broad ends project stiffly on</p>
+<p>The left arm either side. is covered with many right arm the the bangles there are figure; only one or two on the other arm.</p>
+<p>is no</p>
+<p>There necklace but there are indicaof two anklets on each</p>
+<p>From tions the a broken presence tang below leg. the is evident that figure was set up on feet this little stand.</p>
+<p>Despite the in workmanship and damage by corrosion clear that finish this later figure that found inferior earlier. JVo.</p>
+<p>vase.</p>
+<p>9404.)</p>
+<p>Theriomorphic</p>
+<p>5-35*</p>
+<p>Pottery.</p>
+<p>Period:</p>
+<p>long.</p>
+<p>Early</p>
+<p>Locus: Dk</p>
+<p>Level:</p>
+<p>Area</p>
+<p>Southern</p>
+<p>Section), portion,</p>
+<p>Early trial pits.</p>
+<p>which a ram</p>
+<p>This vase couchant the represents kind first its found</p>
+<p>The at Mohenjo-daro.</p>
+<p>head is good the but fore and modelling the hind-</p>
+<p>The body legs are roughly fashioned.</p>
+<p>entirely hollow and is a there slightly rimmed aperture in the middle of the back,</p>
+<p>0-62"</p>
+<p>in diameter.</p>
+<p>The eye on the side shown held an the photograph once oval the pellet represent pupil;</p>
+<p>is present on the other</p>
+<p>The ware this pellet side.</p>
+<p>light red in colour, coated with a cream slip.</p>
+<p>and vessels are known,</p>
+<p>Theriomorphic the especially stone, early most ancient but periods civilizations;</p>
+<p>representations are sheep rare occurrence, and</p>
+<p>I can only trace two.</p>
+<p>One is a model of an ewe from one of the is now that</p>
+<p>Ashmolean islands the ^Bgean</p>
+<p>Oxford. 2</p>
+<p>Museum,</p>
+<p>The other vase from Ur the shape of a ram, is dated to about arragonite the</p>
+<p>7th</p>
+<p>B.c.8 century</p>
+<p>EVANS</p>
+<p>Arthur has</p>
+<p>Sir elaborated the that ingenious some suggestion vessels may these have least been used theriomorphic inkstands.4</p>
+<p>This<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">7</a></sup> is not impossible and specimen from well have the could all</p>
+<p>Mohenjo-daro been used certainly would have but for held this purpose.</p>
+<p>plenty ink, there may have been in many a pad prevent undue inside evaporation, there are no ink inkpots of the stains to be seen on our example, east.</p>
+<p>True, but ancient ink had not the moderb ink and staining properties readily soluble even when it has dried.1</p>
+<p>Head</p>
+<p>Pottery, 3-68' long by</p>
+<p>Period:</p>
+<p>bull.</p>
+<p>12431.)</p>
+<p>high. Late room</p>
+<p>Level:</p>
+<p>Locus:</p>
+<p>Block house</p>
+<p>This modern modelled head which has bull powerfully curiously look about it, was for a possibly used for ritual conical hole purposes;</p>
+<p>slightly it was</p>
+<p>1-39* deep by an diameter shows that</p>
+<p>0-65" its base, average mounted standard.8 could sort something, conceivably possibly have had an architectural use, but if so employed, the head of the animal would have pointed downwards.</p>
+<p>It was found in quite an ordinary room.</p>
+<p>The horns and ears are missing; but there is evidence that they were inserted in holes made for them and were possibly made of some other material.</p>
+<p>The eyes are represented by round pellets of clay inserted in two narrow cuts, and roughly scored above the wrinkles the skin the red once lines indicate</p>
+<p>Light eyes.</p>
+<p>clay, covered by a thick red dip.</p>
+<p>Animal</p>
+<p>Late</p>
+<p>2-41'</p>
+<p>Period:</p>
+<p>10721.)</p>
+<p>Pottery.</p>
+<p>high.</p>
+<p>figure.</p>
+<p>house HI, room</p>
+<p>Locus: Block Level:</p>
+<p>A number of heads that illustrated have 'been found at various similar bodies, and they have been thought to represent a fabulous times without the</p>
+<p>We have now, however, found beast.</p>
+<p>this practically complete</p>
+<p>Though figure. the roughness of make suggests it to be the work of a child, the modelling shows of nature; the hind in a position that careful observance legs are arranged of many animals when</p>
+<p>That animal dog, must be the typical resting. regarded, I think, as probable, in spite of the enormous mouth and very obvious</p>
+<p>The would former beard.</p>
+<p>feature child.</p>
+<p>naturally exaggerated make realism complete, the animal is represented with both forepaws the claspbone.9 ing a</p>
+<p>Figure of a</p>
+<p>Bronze.</p>
+<p>2-18'</p>
+<p>long by</p>
+<p>2-12*</p>
+<p>10781.)</p>
+<p>goat.</p>
+<p>high</p>
+<p>Period: Late</p>
+<p>Locus: Block</p>
+<p>14, house III, room</p>
+<p>Level: cluding tang.</p>
+<p>The is due state this unusually good goat preservation figure it was buried with its having been protected by the copper vessel in which</p>
+<p>The which in a value owner.</p>
+<p>the other small animal, objects lying position, is tied to a post by a strip of cloth round the neck, just as are several is somewhat far-reaching.</p>
+<p>There must hare beenmany kind, of ink in i ink"</p>
+<p>tad, to mention only one instance, Egyptian ink has proved to stand the ravage* of many thooundi of yean. Perhaps in * ifflute manner to the ram'i head in steatite, found in * small shrine at Ur. Cp. JBwIr. London Jfrut, Ifanh 21* 1981. p. 401 fig. 1. That the animal is intended to represent a dog, ^</p>
+<p>Any animal of prey may be</p>
+<p>L by a bon* and neither the head, iwr the Ixrty of th^</p>
+<p>The sunrise that it was child U strongly eontradiotedtytto</p>
+<p>See also my note under object no. 8 of the models</p>
+<p>The abort and pottery curved dogs.</p>
+<p>upturned tail long spirally horns show lateral the</p>
+<p>That figure was this figure goat.</p>
+<p>originally fixed to a stand is proved by the 0-7" long tang beneath</p>
+<p>There are traces of a beard under the muzzle.</p>
+<p>Unfortunately, one legs was bent the front in ancient times and cannot the straightened owing the brittieness</p>
+<p>As the eye cavities are very deep, metal it is possible that some other material was once inlaid.</p>
+<p>The it was this probably made by modelling little figure excellent;</p>
+<p>CMV the can perdue though definite said process, nothing further withput</p>
+<p>We may have examination.</p>
+<p>figure a copy this a pet or an animal pre-it was for the pared for latter purpose, we can sacrifice.</p>
+<p>visualize a setting where it was affixed to a stand before the figure of a god.</p>
+<p>It should be pointed out, however, that the goat itself seems to have been regarded as a sacred animal by the Indus Valley people, for it is represented on one seal at least with a human face and forming part of a seal apparently associated with a spirit. 1 tree</p>
+<p>Seated figure. Pottery.</p>
+<p>4-2" high.</p>
+<p>Period: Late</p>
+<p>12041.)</p>
+<p>II. Level:</p>
+<p>Block room</p>
+<p>Locus:</p>
+<p>This but of a man roughly modelled unusual, the figure again possibly work of a child.</p>
+<p>Though, unfortunately, the top of the head is missing, enough remains to show that the hair was gathered in a knot behind and secured by a narrow round</p>
+<p>The the beard fillet forehead.</p>
+<p>is- very and curled prominent</p>
+<p>We already have a figure from Mohenjo-daro with a similar inwards at the end.</p>
+<p>is a better specimen. beard, but</p>
+<p>The appendage this to mind the beards calls worn by the monarchs ancient Egypt, except that their case the end of the beard curls up outwards instead of inwards.</p>
+<p>is usual with the pottery figures of males found at Mohenjo-daro, the body is nude save for a collar loosely tied around the neck with the ends hanging down in front.1</p>
+<p>The eyes, which merely added are but pellets clay, slope considerably, in the reverse direction from the Mongolian shut, as is the case in some of the stone heads found attempt was made seasons.</p>
+<p>previous fashion the ears by adding a piece of clay to represent the lobe beneath a small hole for the</p>
+<p>The two holes for the ear.</p>
+<p>nostrils themselves are an unusual feature and add</p>
+<p>This figure may represent a deity, and it was perhaps made expression. by an rather than by a adult unskilled</p>
+<p>The of which child.</p>
+<p>this clay figure is made is light red in colour, and the figure itself would seem to have formerly been washed over with a red paint.</p>
+<p>mask.</p>
+<p>18013.)</p>
+<p>2-98*</p>
+<p>Period:</p>
+<p>Late</p>
+<p>IIL</p>
+<p>Pottery.</p>
+<p>Level:</p>
+<p>high.</p>
+<p>Locus:</p>
+<p>First</p>
+<p>Street, portion</p>
+<p>That this head is a is shown by its two horns.</p>
+<p>deity the</p>
+<p>Unfortunately, greater part of the hitter are missing, but from what remains they seem to have been the horns of a</p>
+<p>The face which was moulded bull.</p>
+<p>is very powerful and b tk.. Pfeto Xn. fig. 18.</p>
+<p>Jfofcntfwfaw, etc.. op. with Plate XCIV, flg. 11.</p>
+<p>I hue m doubt in ohiMren.</p>
+<p>"primW,." ia^., j^ ,^ oonrttamlito rile fa prwwUUy popntv nlfeta ta</p>
+<p>8wh and em wore difldim). te.udanFndiwd^peMMitoMidtia^pottm^ possesses much beard adds the short tufted very dignity.</p>
+<p>expression face and is, moreover, of especial interest in that it suggests that the other bearded figures which we have found, even though hornless, may also be figures of deities.</p>
+<p>This mask is hollow behind, and are two just below the horns there holes it to some</p>
+<p>The</p>
+<p>The eyes are almondfor fastening ears are missing.</p>
+<p>support. shaped and well formed and the nose with set nostrils broad, horizontally; represented by two shallow holes.</p>
+<p>The lips are full and remind us of the steatite head</p>
+<p>This mask was found season.2 ware and red previous light once washed over with dark which remain chocolate-coloured there slip, here and indications there.</p>
+<p>this may is to be noticed that there is nothing repellant about this face;</p>
+<p>deity whom represented was benign that the in character with indicate attributes perhaps like the very similar horned figures that have been found in early</p>
+<p>Sumer. 8 sites</p>
+<p>Late</p>
+<p>Level:</p>
+<p>vase.</p>
+<p>Period:</p>
+<p>Polychrome</p>
+<p>III.</p>
+<p>12485.)</p>
+<p>Pottery.</p>
+<p>6, house IV, room</p>
+<p>Locus: Block is made</p>
+<p>This wheel-turned red the vessel for covered, except light clay with a slip which was</p>
+<p>The neck thick white recessed neck, carefully polished. and the rim were coated with a black paint of which a good deal remains.</p>
+<p>Originally this vessel was decorated with a design in black, and possibly green, red, was indication this colour remains.</p>
+<p>This though last apparently design made with motifs black.</p>
+<p>edged geometrically arranged red, petal-like But is a few patches of black and red paint inside and out* all that left of side the hollow foot.</p>
+<p>that we have foimd</p>
+<p>This is the this shape at Mohenjo-daro.</p>
+<p>vessel first The very narrow aperture, only 035"</p>
+<p>in diameter suggests that it served to hold either some liquid or a fine powder probably used as a cosmetic.</p>
+<p>Unfortunately, it was found quite empty and there are no give us any inkling stains its former contents. Plate XXIII.</p>
+<p>Dark coloured</p>
+<p>1-36" square.</p>
+<p>seal.</p>
+<p>steatite.</p>
+<p>11704.)</p>
+<p>Impression</p>
+<p>III, room</p>
+<p>Late</p>
+<p>Block</p>
+<p>Level:</p>
+<p>Locus:</p>
+<p>house Period:</p>
+<p>A most interesting seal portraying a deity or hero of very muscular appeargripping two</p>
+<p>The throat, one on each ance tigers by the is nude, side.</p>
+<p>figure<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">8</a></sup><sup id="fnref:p111-2"><a class="footnote-ref" href="#fn:p111-2">9</a></sup> worn with knobs behind or a peculiar arrangement of the hair is depicted.</p>
+<p>claws and shown with mouths.</p>
+<p>are open tigers have no</p>
+<p>As .is above the scene this appears customary, inscription</p>
+<p>11373), on which there is a very similar it, for on another seal (Dk. reference to the different.</p>
+<p>completely scene, inscription scene on knife-handle from Gebelthe</p>
+<p>This recalls ivory figure strikingly</p>
+<p>There can be no with two lions.1 el-'Arak showing a dressed grips figure shows</p>
+<p>Sumerian</p>
+<p>Elamite doubt from that this seal</p>
+<p>Mohenjo-daro influence, it into agreement with the Indian fauna, tigers have been but in order to bring</p>
+<p>The lions. 2 nude not unlike certain substituted for itself figure figures Gilgamesh and it is conceivable that the knobs at the back of the head are copies of that coiled locks of the usual deity.</p>
+<p>1-09X 1-06X0-34*.</p>
+<p>Steatite.</p>
+<p>seal.</p>
+<p>Impression</p>
+<p>12050).</p>
+<p>I, room</p>
+<p>Block</p>
+<p>Locus:</p>
+<p>15, house</p>
+<p>Late II or</p>
+<p>Level: Period:</p>
+<p>III.</p>
+<p>We have now found seated on a three seals with this peculiar dais.</p>
+<p>figure Sir John MARSHALL has pointed out the best his example,* description the yogi attitude with the soles of the that it represents a figure of Siva seated in new</p>
+<p>For shows</p>
+<p>This certain details however, feet seal, clearly.</p>
+<p>together. instance, the legs of the dais upon which the god of a is seated represent those bull,4 and the spike at the top of the head appears to be a twig of the pipal tree. The horns worn by the god on the other two seals appear in this case to be re-for, whatever they may be, they are definitely separated placed by something else,</p>
+<p>The figure from the head and are, moreover, fastened to the base of the twig. is represented with either three or four faces as on the first seat of this type that found.</p>
+<p>1-36X 1-39X 0-38*.</p>
+<p>Steatite.</p>
+<p>seal.</p>
+<p>12688).</p>
+<p>Impression room</p>
+<p>Block</p>
+<p>Late</p>
+<p>Level:</p>
+<p>Locus:</p>
+<ol>
+<li>Period:</li>
+</ol>
+<p>seal represents a combination of the usual unicorn-like animal with two</p>
+<p>This antelope and</p>
+<p>The of an of a short-horned those other heads, bull.</p>
+<p>inscription it would apparently have been written from right on this seal is unusually long;</p>
+<p>The arrangement of the two extra heads suggests that they were out left. as an afterthought, and this were so, the lower line of inscription may have time.6 same added the been seal.</p>
+<p>Steatite.</p>
+<p>Impression fragment very</p>
+<p>12245.)</p>
+<p>large</p>
+<p>Late</p>
+<p>Block</p>
+<p>Period:</p>
+<p>Level:</p>
+<p>Locus: Present</p>
+<p>III.</p>
+<p>length room house</p>
+<p>Only a portion of this seal was found, but that one is one of the most realistic animal representations that we have come across at Mohenjo-daro.</p>
+<p>a tiger</p>
+<p>It is portrayed with open mouth and protruding tongue, as lion in Syrian and is the other Asiatic art in contrast with that. of Egypt where the animal is always much</p>
+<p>T. H p. 283, fig. 326.-u4f*fcm Jfytfl, 1917. p. S9. iKaQ*x:~tol&gt;rM*ofaon**taU.</p>
+<p>ThMe b an viraiMNU rannias in thto aigDmMK mow often in Indian art than tigen.</p>
+<p>Itb only in the latt lew himdred yean that lion hare</p>
+<p>Like the furniture of Egypt dating tan Tory early time*, i For similar derice on a neal Me JfotatfcMforo, tie., Plate</p>
+<p>The broad stripes of animal's body ia appearance.</p>
+<p>the are less ferocious cleverly suggested by double wavy lines which are broken intervals.</p>
+<p>is what is perhaps a representation of a collar round is possible that there seal-cutter has merely intended the animal's neck, but is conceivable that the to show loose folds of skin.</p>
+<p>Though perhaps a collar would be out of place on a animal was that sometimes for there certain this kept captivity, tiger, seals on which a is represented with a food-trough before are other tiger and bead.</p>
+<p>Shell JVo.</p>
+<p>Compound</p>
+<p>1-08"</p>
+<p>10942).</p>
+<p>pink-limestone.</p>
+<p>Late</p>
+<p>Locus:</p>
+<p>Block diameter</p>
+<p>Period!</p>
+<p>Level:</p>
+<p>0-31"</p>
+<p>thick.</p>
+<p>room is a very unusual bead, being made in two pieces, and the first of its kind</p>
+<p>This</p>
+<p>The found which has stone</p>
+<p>Mohenjo-daro.</p>
+<p>thick, carefully portion, made groove,</p>
+<p>0-1" wide, on the</p>
+<p>The is (HI* thick and has shell plate flat side.</p>
+<p>The bead appears to be limestone the unfinished portion groove. still shows marks of the abrasive used to shape it, but the piece is highly of shell is now no and as the two portions were found</p>
+<p>There of cement, trace polished.</p>
+<p>the same room, is reason think that they were never there apart, though polish would have been this was stuck the final after given</p>
+<p>Possibly together. done.</p>
+<p>of compound do not know of any examples beads than other this one,</p>
+<p>CAMPBELL THOMPSON found by</p>
+<p>Nineveh and save date late specimen described by BECK as having</p>
+<p>"a white agate back plate, on to which is cemented an obsidian so as to represent one of the typical onyx eye beads". 1</p>
+<p>That front, was an onyx from our intended simulate bead also</p>
+<p>Mohenjo-daro specimen seems evident.</p>
+<p>and Noa.</p>
+<p>amulet.</p>
+<p>Enlarged photograph</p>
+<p>10237).</p>
+<p>Pottery. 1-52 X 0-45 XO27".</p>
+<p>Late</p>
+<p>Block</p>
+<p>Period:</p>
+<p>Level:</p>
+<p>Locus:</p>
+<p>room house which amulet has been</p>
+<p>This thin twisted rectangular plaque slightly under</p>
+<p>The but depicted on scenes are little angle purposely unusually clear and do not present a rubbed appearance is generally the case.</p>
+<p>On one reading from is an intertwining pattern that has there the side, left, seen, though somewhat indistinctly, on another amulet. already been</p>
+<p>Devices so common kind not ancient but are this</p>
+<p>Mohenjo-daro</p>
+<p>Sumer, their another whether here trade occurrence link, with through provides otherwise, interest on account. 3 and this Babylonia special is a group of pictographs each of which is frequently</p>
+<p>Further to the right there</p>
+<p>To the before what seen on the right again a devotee kneels is probably seals.</p>
+<p>holding in his hands a tong-like object which has not yet been identia sacred tree, this same object appears in the group of pictographs, we can reason-</p>
+<p>Since fied.</p>
+<p>is an ideogram rather than a phonetic symbol.</p>
+<p>that infer ably<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">10</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">11</a></sup> is not possible definitely to the not is evidently the identify tree;</p>
+<p>pipal, is portrayed on the since wherever the pipal tree its leaves are always careseals, delineated. 1 fully</p>
+<p>The reverse of this amulet is even more interesting than the obverse.</p>
+<p>(fig. On the left a man is seated in a tree just above a disproportionately large figure of tiger, which cat-like frequently on animal, the probably appears seals.</p>
+<p>is now well known to This particular several examples have been found seal seals from Mohenjo-daro.</p>
+<p>it has been thought to be an attempt</p>
+<p>Hitherto, at humour, but taken into connection with the obviously religious subject to its it may be an allegory of which we have yet to find the meaning.</p>
+<p>It should right, tree in which the man be noted that in the arrangement its branches the seated is quite different from the tree on the obverse, though there is some similarity between their leaves.</p>
+<p>is what appears to be a the this animal of a form right pictograph unknown the</p>
+<p>This has hitherto upon resemblance seals.</p>
+<p>sign striking vessel found at Mohenjo-daro pottery, and either type copper silver, lid.3 provided with conical frequently</p>
+<p>The scene to the right might represent the marriage of two trees presided over by a tree</p>
+<p>The marriage of one tree to another well known of course, deity.</p>
+<p>and India the down comes that present day;</p>
+<p>undoubtedly rite from very</p>
+<p>The fact that the young carried by the two men times.</p>
+<p>trees early seem to be species lends support</p>
+<p>The different tree on this explanation. the left resembles that on the obverse of the amulet, whereas the tree on the right in which the man is very the one like seated.</p>
+<p>An alternative explanation of this scene is that the two men have torn a tree it up by the asunder as well as plucking</p>
+<p>The central if that be so, roots.</p>
+<p>figure, may represent a spirit, which has been released from confinement in tree deity or is either wearing a number of bracelets on each arm or an the</p>
+<p>This figure tree.</p>
+<p>is made represent a figure with branches arms.4 attempt for be made between and the comparison may, this scene perhaps, tale Nalakubara and Manigriva, sons</p>
+<p>Kubera, who, the according</p>
+<p>Bhdgavata, had been metamorphosed through a of Narada into two arjuna curse trees, and finally liberated by Krishna when he pulled these were trees down.5</p>
+<p>This legend a much older one. may survival possibly</p>
+<p>A few days later we found another amulet from the same mould, but at a distance from considerable the</p>
+<p>This last specimen has a of a twist first.</p>
+<p>little under<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">12</a></sup><sup id="fnref:p114-2"><a class="footnote-ref" href="#fn:p114-2">13</a></sup><sup id="fnref:p114-3"><a class="footnote-ref" href="#fn:p114-3">14</a></sup></p>
+<p>and</p>
+<p>1-45XO'54X Noa.</p>
+<p>amulet.</p>
+<p>11583).</p>
+<p>Rectangular</p>
+<p>Pottery.</p>
+<p>II, room</p>
+<p>Block house</p>
+<p>Late</p>
+<p>Period:</p>
+<p>Level:</p>
+<p>Locus: 0-45".</p>
+<p>narrow that one the amulet there scene sides this</p>
+<p>The entirely new us, but owing to rubbing it is unfortunately not very clear.</p>
+<p>and shows black-and-white illustration eye-copy enlargement, drawing.</p>
+<p>At the extreme tree from whose spreading branches hang left there is a fruit, of the offerings, or water-bags, or possibly weaver-birds'</p>
+<p>either side nests.</p>
+<p>In the middle are two trunk is a long-horned goat reaching up to eat the leaves. human is seated and holds with both hands what appears a male,</p>
+<p>One, figures.</p>
+<p>is that of a woman bending down to be a plant or young</p>
+<p>The other figure tree. to lift what</p>
+<p>At the right is possibly another figure accompanied may be a basket.</p>
+<p>of the same is not unlike that depicted on no.</p>
+<p>the base of which a vessel(?)</p>
+<p>to be the rubbed condition the amulet, is impossible but, owing to plate;</p>
+<p>to be hoped that we this amulet find a duplicate certain shall this.</p>
+<p>for possibly we have these most in which details are better preserved, interesting here an scene. 1 agrarian a row one the broader animals the there faces facing right, rhinoceros, an elephant, and reading from the so-called left</p>
+<p>'unicorn*, right.</p>
+<p>a man On the tree behind cat-like animal looks round seated reverse, of what five pictographs which are no doubt explanatory him, and there are also has become well-known</p>
+<p>Mohenjo-daro very subject.</p>
+<p>and comb.</p>
+<p>wide</p>
+<p>Small toothed</p>
+<p>0-35"</p>
+<p>1-11"</p>
+<p>12769).</p>
+<p>Ivory.</p>
+<p>room</p>
+<p>Block house VIII,</p>
+<p>Late</p>
+<p>Locus:</p>
+<p>Period:</p>
+<p>Level: thick.</p>
+<p>comb must</p>
+<p>Y~shaPe(l have been used unusual</p>
+<p>This either very pattern it of vermin, or perhaps, like the modern for combing the hair, lock by lock, to free but lock made, for hair-slide, fastening place.</p>
+<p>beautifully single is missing from the reverse.</p>
+<p>Like the back of the comb, unfortunately a portion also form a Y-shaped carefully cut with a saw,</p>
+<p>They were very the teeth edge.</p>
+<p>not know and roundness the indicates considerable their use.</p>
+<p>angles of a comb of exactly this shape from any other country, but one found at Badari in Egypt which may, with it. 2 compared perhaps, rim stone</p>
+<p>1*98 vessel.</p>
+<p>Steatite.</p>
+<p>fragment</p>
+<p>9605).</p>
+<p>Irregular</p>
+<p>Area</p>
+<p>Locus: X1-5XO-25".</p>
+<p>Period:</p>
+<p>Level:</p>
+<p>III.</p>
+<p>28-1'.</p>
+<p>Early southern trial deep Section), portion, pits.</p>
+<p>steatite was found on one</p>
+<p>This important fragment very greyish-blue</p>
+<p>The the</p>
+<p>Period</p>
+<p>(Plate XXI, lower the</p>
+<p>Area. the levels</p>
+<p>Early made and part was of which it formed as the vessel very evidently carefully will show was decorated with a* basket-work pattern incised relief. fragment rarely found at Mohenjo-daro, but colour this</p>
+<p>Steatite very particular</p>
+<p>On this account is fairly common in ancient Sumer.</p>
+<p>is a reasonable supposition that the Mohenjo-daro vessel was an importation from that country or Elam.<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">15</a></sup> This is greatly strengthened by of a double vase belief the existence steatite which was found at a very early level at Susa and is now in the Louvre. 1</p>
+<p>The one the compartments outside that vase is decorated with exactly the same pattern (and an unusual one)</p>
+<p>as the sherd from Mohenjo-&gt;daro.</p>
+<p>It is quite that the latter fragment, though not enough remains to prove it, once possible formed part of a the one from Susa;</p>
+<p>similar vessel lo its estimated outside diameter</p>
+<p>This</p>
+<p>2-85".</p>
+<p>approaches some first object, insignificant appears, of the seals in value as a proof of a trading relationship between Sumer and Sind.</p>
+<p>Portion of a measuring rod or</p>
+<p>2-62x0-62</p>
+<p>10144).</p>
+<p>scale.</p>
+<p>Shell.</p>
+<p>Late XO-27".</p>
+<p>Period:</p>
+<p>Level:</p>
+<p>Locus:</p>
+<p>Block</p>
+<p>18, room 46.</p>
+<p>We are well acquainted with the system use at Mohenjo-daro, weights which was similar to that but this scale the to be found fcJumer;</p>
+<p>first shows many and</p>
+<p>The Mohenjo-daro</p>
+<p>Harappa, features.</p>
+<p>unique material which is made, namely is probably the best that could have been shell, used, it was not liable warping cracking.</p>
+<p>There left, but how many are nine definite divisions there were still in the unbroken rule we cannot say;</p>
+<p>that they were a multiple of five.</p>
+<p>it is likely</p>
+<p>Each</p>
+<p>The division</p>
+<p>0-264*.</p>
+<p>decimal seems have been averages system employed, for the complete rod appears to have been circular markings separated by into divisions which ten were halved groups into</p>
+<p>This sub-groups five.</p>
+<p>scale is beautifully made and finished, and the are, on the whole, division lines very carefully cut with a thin saw.</p>
+<p>The kerfs average 0-02" wide and deep.</p>
+<p>A cast of this measure was aent to Professor Sir William Flinders PETBIE for examination whose further follows:</p>
+<p>report</p>
+<p>"The cast was measured along both sides by an ivory scale, divided to -02, estimated to</p>
+<p>-001 inch.</p>
+<p>The weighted average length of one space is -264 in.</p>
+<p>The mean error of graduation is -003 in.</p>
+<p>The marks and being 5 divisions apart show a decimal scale</p>
+<p>S (probably rising to ***) ins.</p>
+<p>This is 1/10 of the northern foot of</p>
+<p>13.20 ins.</p>
+<p>In Egypt by rod measures, Xllth Dynasty</p>
+<p>13-2</p>
+<p>In Egypt by a standard slab, Ptolemaic</p>
+<p>13.4</p>
+<p>Buildings in Asia Minor</p>
+<p>13.3</p>
+<p>Buildings in Greece</p>
+<p>13-3</p>
+<p>Buildings in Roman Africa</p>
+<p>134</p>
+<p>By Silbury HOI (neolithic ?)</p>
+<p>Belgic foot adopted in Roman lands</p>
+<p>13.1</p>
+<p>British land measure (chain, furlong, old mile)</p>
+<p>13-2</p>
+<p>British medieval builder's foot</p>
+<p>13.2</p>
+<p>French architects'</p>
+<p>13-0</p>
+<p>This seems to be a unit of northern origin</p>
+<p>, and it is of great interest linking it with early India<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">16</a></sup></p>
+<p>Amulet.</p>
+<p>0-19"</p>
+<p>Period:</p>
+<p>Shell.</p>
+<p>thick.</p>
+<p>10021).</p>
+<p>long</p>
+<p>West Late</p>
+<p>Locus:</p>
+<p>Level:</p>
+<p>Street.</p>
+<p>ornament two which with that</p>
+<p>This curious holes suggest perforated is most was sewn the interest finished.</p>
+<p>particular clothing.</p>
+<p>carefully</p>
+<p>On account of this knot I regard this object as an amulet is the knot at the top. which was sewn its owner the order prevent loss.</p>
+<p>possible clothing In many ancient as w rell as in modern countries the knot is regarded as a charm. FRASER says that is maleficent or beneficent according as the thing</p>
+<p>"its influence in some it impedes is good hinders evil". 1 for instance countries, as much whereas knots were avoided others, Egypt,</p>
+<p>Assyria possible knots was and</p>
+<p>Indus charm.</p>
+<p>the the favourite tying evidently</p>
+<p>Valley, A knot worn on the person, this amulet evidently was, was doubtless regarded it was a in warding off the evil; being cut efficacious moreover, pershell, charm manent never could untied.</p>
+<p>XO-66</p>
+<p>Steatite.</p>
+<p>1-35 seal.</p>
+<p>Enlarged</p>
+<p>10355-6).</p>
+<p>impression</p>
+<p>Late</p>
+<p>Block house</p>
+<p>Locus:</p>
+<p>Period:</p>
+<p>Level: XO-39". room is broken away, was found of whose back in two</p>
+<p>This part seal, pieces. is rectangular in shape, and the incomplete motif on the back consists of roughly</p>
+<p>The nearly complete and cross one that another.</p>
+<p>face scratched lines clearly its kind to be found on a seal from of a the bears a representation first of boat;</p>
+<p>indeed, on any other material</p>
+<p>Why in the Indus Valley sites. Mohenjo-daro, is more than boats are so rare difficult explain, representations river Indus was largely used for probable that the all kinds.</p>
+<p>traffic</p>
+<p>The vessel portrayed on the is boldly but roughly cut with a seal triangular and work of an not hence the seal-cutter; burin, experienced evidently</p>
+<p>The boat has a sharply and not upturned prow engraving.</p>
+<p>stern, stereotyped which archaic feature for present nearly all boats;</p>
+<p>representations</p>
+<p>Minoan boat this</p>
+<p>Early type appears seals, predynastic example, and on</p>
+<p>Sumer. 6 last country the the seals</p>
+<p>Egypt, cylinder pottery of boat extended down the this type times.</p>
+<p>knife-handle</p>
+<p>Assyrian ivory in the Louvre boats which bear the closest resem-</p>
+<p>Gebel-el-'Arak are depicted seal, and these and the other the one on seals on handle blance to this this are explained by PETRIE but of an not</p>
+<p>"the indeed</p>
+<p>Oriental product</p>
+<p>Egyptian,</p>
+<p>Elam and the region". people inspired</p>
+<p>Tigris at both bow is shown will be this boat noticed that lashed together it was made primitive boats and indicating perhaps that of reed the like stern, the swamps of Egypt and that were the boats used southern</p>
+<p>Babylonia.</p>
+<p>also appears to be of reed, and fastened at each The house or shrine in its centre<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">17</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">18</a></sup><sup id="fnref:p117-3"><a class="footnote-ref" href="#fn:p117-3">19</a></sup><sup id="fnref:p117-4"><a class="footnote-ref" href="#fn:p117-4">20</a></sup> end of</p>
+<p>At one end with the ensigns on the of the boat on the</p>
+<p>Gebel-ei-'Arak handle. 1 a steersman whose head seated seal Mohenjo-daro unfortunately missing</p>
+<p>The seal-cutter here was not at a rudder or sure his oar.</p>
+<p>all steering figure and above the well seat.</p>
+<p>placed</p>
+<p>The absence of a mast suggests that this boat was used only for river traffic, as are some of the wooden boats that ply on the Indus at the present day.</p>
+<p>The and stern but have have also upturned prow latter less acutely generally erection in the middle, sometimes constructed of wood and sometimes of cabin-like</p>
+<p>These modern boats which are largely used for fishing are either rowed or reed.</p>
+<p>stream. punted against</p>
+<p>This seal is invaluable for indicating a type of vessel that was in use in ancient Sind.</p>
+<p>November</p>
+<p>Excavations</p>
+<p>1931.</p>
+<p>during</p>
+<p>On reference to the site plan of Mohenjo-daro in Mohenjo-daro and the Indus Civilization, a chain of small mounds will be seen immediately north of Site No.</p>
+<p>These mounds was thought of the Stupa Mound.</p>
+<p>for long might possibly be</p>
+<p>With remains surmise the clearance the wall.</p>
+<p>this this supposed city wall was begun on of November, with four gangs of men;</p>
+<p>the</p>
+<p>3rd but</p>
+<p>1931, of the measures to be taken to meet the adverse owing to notice financial condiof November tions the operations had to be stopped on the afternoon</p>
+<p>6th,</p>
+<p>1931, before more than some preliminary top clearance had been done.</p>
+<p>Consequently,</p>
+<p>Even of this work could be made.</p>
+<p>so, what no plan or photographs little came much would excavations that further reveal indicates interest.</p>
+<p>light be an wall running north There thick unusually appears certainly south, gateway which takes two turns narrow its passage penetrated by through the structure, a feature to be fortified wall.</p>
+<p>expected</p>
+<p>Naturally, found excavation were not short the many.</p>
+<p>knife fine objects the same pattern as that illustrated in the Annual Report for 1926-27, Plate XXII, and also what appears to be the wall part of the rim close of a lay beautiful uniform dark blue. small lapis-lazuli jar,</p>
+<p>Excavations</p>
+<p>Trial</p>
+<p>1932.</p>
+<p>April</p>
+<p>1932, when the end sub-soil water at Mohenjo-daro was the</p>
+<p>April</p>
+<p>I asked Mr K. N. FUBI, the Custodian at Mohenjo-daro, to dig a its lowest.</p>
+<p>trial in the Dk of our excavations the lowest the trench interior level possible</p>
+<p>The new trench measured area, and was carried down</p>
+<p>18'xl4' Area.</p>
+<p>nearly the mound.</p>
+<p>3" from</p>
+<p>Three to a depth the courses top sun-dried bricks were unearthed at one side of this pit at the level</p>
+<p>374', but owing to the it was the the bricks for examination dampness soil separate impossible potsherds was and measurement.</p>
+<p>found, most depth layer without any of which layer immediately above the are interest.</p>
+<p>water-level</p>
+<p>Very much the same kind of ensign IB seen on the boats portrayed on the predynutio pottery of<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">21</a></sup></p>
+<p>were found charcoal and</p>
+<p>The there traces the ashes.</p>
+<p>level seepage-water of May recorded on the morning it had been accumulate allowed after</p>
+<p>10th, was below the datum. during night,</p>
+<p>On the whole, nothing found in this trial trench suggests any break in cultural continuity between</p>
+<p>Early and the</p>
+<p>Intermediate</p>
+<p>Periods at Mohenjo-daro, though digging on a more extensive scale might conceivably do all events, site extend as far down as 42' below the datum certain that the buildings of this the objects found at these very low levels do not differ materilevel.</p>
+<p>Moreover, character from found above them.</p>
+<p>those the strata ally the number that were found.</p>
+<p>noticeable small pottery cones</p>
+<p>Especially There were 35 all, most of them coated with a chocolate-coloured paint and of the types illustrated in plate CXXXIV, of Mohenjo-daro and the Indus</p>
+<p>13-16, figs.</p>
+<p>a number</p>
+<p>These cones were found associated with Civilization.</p>
+<p>balls pottery but and small sizes varying rattle:</p>
+<p>may, pottery they therefore, large have been some used game.</p>
+<p>toys and ten were one another terracotta the six buffalo, bulls, figures, a ram movable head</p>
+<p>The two and were headless bodies remaining figure. cannot</p>
+<p>Three model of burnt were found chariot wheels identified.</p>
+<p>clay with some of model broken frames carts chariots. together some cream coated with broad thick pieces pottery zig-zag slip, had been scratched with lines instrument</p>
+<p>This cone-like before baking.</p>
+<p>only known which 'reserved the the resembles levels site deeper slip'</p>
+<p>Kish and pottery from this certain particular technique early</p>
+<p>One of the most interesting objects of all those found in this little excavation was model socketted axe.</p>
+<p>pottery</p>
+<p>Work</p>
+<p>Excavations.</p>
+<p>Mackaijs the</p>
+<p>Suspension after onwards my</p>
+<p>From November time was devoted the</p>
+<p>1931, preparation with my book the excavations supplementary</p>
+<p>Mohenjo-daro there dealing from</p>
+<p>1927 had tabulated and</p>
+<p>1931.</p>
+<p>the</p>
+<p>Every field object carefully measurements checked.</p>
+<p>staff was fully occupied with this work;</p>
+<p>the draftsmen had to put finishing touches to the many field plans that had been made and the for prepare necessary tracings publication.</p>
+<p>The Museum.</p>
+<p>the Museum season at Mohenjo-daro was very the</p>
+<p>During</p>
+<p>1931-32, popular; and though a charge was made for the admission of visitors it apparently did not prevent even the poorer townspeople and folk from coming see village feature was the number visitors from</p>
+<p>Sind, both</p>
+<p>Indian and outside striking abroad, who came the Museum on from their way from Lahore</p>
+<p>Karachi local museum</p>
+<p>The of a at Mohenjo-daro as an adjunct vice retention versa.</p>
+<p>in Mr</p>
+<p>MACKAY'S the site for despite itself opinion, really necessary; its apparent isolation is being used with profit by visitors from far and wide.</p>
+<p>Work during</p>
+<p>1933-34.</p>
+<p>jl/oneer'* While the at Mohenjoconservation estimate preparation supervising</p>
+<p><em>Scan pages 99–119 of the <a href="https://archive.org/details/annualreportsoft031168mbp">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p100-1">
+<p>This building would eeem to have been commenced in the Uto</p>
+<p>The room marked 38 and the pavement&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>[I Period. went of it are of Late I date, and do not form part of it* original plan. This entrance was blocked up in th</p>
+<p>Late I Period and is iihown so in the plan.&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>The steps shown in the photograph iu front of this doorway arc modern.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>Mohenjo-daro and, the Indus Civilization,</p>
+<p>pi. OXV1II,</p>
+<p>fig. 9.&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>Bee A.</p>
+<p>., 1928.29. it. of Conine, powiblc that them wan no Civic oontrol at thb time. See Mok**jo4are and to Indvt Civitoafum, pi. CLIX, fig*. 1 and 2. According to an agreement fetched at the MeBopotamian Conference at Baghdad on January 6th, [Skt.] concerning the me of</p>
+<p>technical terms to deecribo pottery in scientific publication*, the term "RoMwe Slip",</p>
+<p>equivalent to French</p>
+<p>ihall he wed for pottery on whtoh a slip doei not entirely "rterve d'engobo" and to German</p>
+<p>"nnterbrochene Engobe" cover the want:</p>
+<p>"ffir einen nlcht vollcndeten Tonflberwig".</p>
+<p>Editor.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>Praitt</p>
+<p>Toob owl Wtapuu, Plata XXXIV,</p>
+<p>flgt. 39-41.</p>
+<p>TooU mi Wtapats, p. 44, Plate L.</p>
+<p>The Mamtty of copper aawi may be aeoribcd to two probable eanaM. *fa. (1) tka* wbrnaw a oopjw objwt beoaia* wm out, it wold be re-melted and forged again, and (S) that itone win were excellent and moon cheaper intota When the Kdttor awompanied Sir Ami 9mm on an expedition to Innian Baloohietaa (IBM) he oaoe oied a &amp;OM oM aim knife and raooaadad in ratting the branch of a tree, abort [Skt.] inohw tiiiot within tiim minute*-*^</p>
+<p>WlfrMAT*&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Mohenjo-daro, etc., Plate XCIV, figs. 6-8. That figurine proved to be of bronze, but neither R. B. 8. R. [Skt.] (pp. 209 f.) nor Sir John [Skt.] tan. 44 M ^n</p>
+<p>[Skt.] ** f'' te]1</p>
+<p>it wa. made by the cire ptrdue prooeBa.-^tor. whether [Skt.]</p>
+<p>Studies in Early Pottery, Part I, Plate IX, fig. 4.</p>
+<p>Tkcriomorphic Vast* in to BritM Muttum.</p>
+<p>M:-Jtaflf</p>
+<p>In Jour*. Eg. Arch., vol. *. p</p>
+<p>ofMiM*. voL m. pp. 422-426.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>and</p>
+<p>for a very</p>
+<p>brief cincture around the</p>
+<p>is represented with head except</p>
+<p>loins,</p>
+<p>and</p>
+<p>out.6</p>
+<p>with</p>
+<p>the</p>
+<p>Either</p>
+<p>helmet</p>
+<p>apparently</p>
+<p>tongue</p>
+<p>hanging</p>
+<p>profile</p>
+<p>ale., Plate XCV, 0.</p>
+<p>Mohenjo-daro,</p>
+<p>IMd., Plate XCVIII.</p>
+<p>to me</p>
+<p>The Author mentioned the bearded monarch* of Egypt in connexion with</p>
+<p>It seems</p>
+<p>that</p>
+<p>the</p>
+<p>suprd.</p>
+<p>fig. .jumilarity is much more marked in the present</p>
+<p>head; the heard here is remarkably reminiscent of Egyptian sculptures, and the longish head and especially the mouth are very Egyptian in character.</p>
+<p>Editor.</p>
+<p>Perhaps comparable to the design on the painted jar in Mohtnjo-daro, etc., Plate [Skt.] fig. 2.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-2">
+<p>1 suggest that what</p>
+<p>the Author</p>
+<p>as a</p>
+<p>is in reality a penis erectwt, the urdhmlinga of</p>
+<p>describes</p>
+<p>"brief cincture"</p>
+<p>The male member can clearly be discerned in the next seal, fig. 2 of the same plate.</p>
+<p>Editor. .Sanskrit iconography.</p>
+<p>I have examined this head very carefully and think that the apparent tongue is duo merely to a break in the st^ne and was not intentionally out.</p>
+<p>In Indian art, however, deities</p>
+<p>are sometimes</p>
+<p>with</p>
+<p>represented</p>
+<p>protruding</p>
+<p>tongue*</p>
+<p>But this feature seems to be confined exclusively to goddesses. indicate fierceness or rage.</p>
+<p>Yama and r&amp;luhawu are often shown with protruding</p>
+<p>This last remark of the Author</p>
+<p>is not quite right.</p>
+<p>tonguoi; ven Vishnu in one of his avatanu.</p>
+<p>Editor.&#160;<a class="footnote-backref" href="#fnref:p111-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>Archaologia, vol. 79 (1929), p. 143. This twisting is quite a common feature of the Mohenjo-daro amulets, though the reason for it is not apparent.&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>The motif is doubtless a religious one or, it is perhaps more correct to say, magical one. To the above remark of the Author I would like to add that</p>
+<p>"magical" and</p>
+<p>diagrams of a kind are well</p>
+<p>symbolical known to Indian religion in the form of yantras.</p>
+<p>Editor.&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>I would Huggcat the new tree (Azadirachta Jndica, or Melia azadirachta).&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-2">
+<p>MoKenjo-daro etc., Plate CXI, 353 and 365. JfttcZ., Plate CXLVlII.fr. Though the last suggestion is a tempting one, I think bracelet* are indicated. It seems to have escaped the Author's notice that the seated figure in fig. 2, Plato XXIII, has also these kind of anus. It is evident to me that a tree-spirit is indicated by this symbolism, especially as that seated figure also wears a trte branch for a crown.</p>
+<p>Editor.&#160;<a class="footnote-backref" href="#fnref:p114-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-3">
+<p>WiLSOif:</p>
+<p>TAc Vithnu Pwrrfwa, vol. IV, p. 281, n.</p>
+<p>This act of Kriflhna, which is by no means commonly pictured, may be seen on a stone slab found by Mr K. N. [Skt.] at Paharpur and dated to</p>
+<p>the 8th</p>
+<p>century, I.D. or thereabouts A. S. K.. 1926-27, Plate XXXII, (6).&#160;<a class="footnote-backref" href="#fnref:p114-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>1 suggest that hero, as in numerous other seals and amulets, is again a scene</p>
+<p>of Tree</p>
+<p>The</p>
+<p>Spirit worship.</p>
+<p>reverse, as the Author says, shows the now well-known (legendary) scene of</p>
+<p>'The Tiger and the Tree Spirit</p>
+<p>; consequently it is very</p>
+<p>The personage in the long robe is probably a king likely that figs. 8-9 show an offering (of</p>
+<p>cereals?) before a Sacred Tree. or a priest, depositing a donation before the Spirit who is shown kneeling, as usual, before the tree.</p>
+<p>Editor.</p>
+<p>Badarian Civilization, Plate XXIV, fig. 4.</p>
+<p>and CATON-THOMPSON:&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>May, 1931.</p>
+<p>Blinds PjSTaiH</p>
+<p>. m^,,^ W1B5^ [Skt.]</p>
+<p>.Tol.I,p,27fmig.1.-ft.</p>
+<p>SevertlBtcatite vosaeU, both dark grey and bluish grey, or fragment* of such, hare been excavated by me for Sir Ami</p>
+<p>Ainw</p>
+<p>MBflp^^ aglllll&gt;_^&lt;Wor</p>
+<p>To the Editor it U not quite clear why a northern origin should be ourmbod when not a</p>
+<p>tingle one of the above oldMt one among them, that of the XDth Dynasty of Egypt (Middle Kingdom), is not older than whilst the mi are exnwiderably latw.</p>
+<p>JWitor.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>Taboo and the Perils of the Soul, p. 310. Knots, by M. A. MURRAY, in Ancient Egypt, 1922, pp. 14-19. CAMPBELL THOMPSON:</p>
+<p>Assyrian Medical Texts.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>HALL:</p>
+<p>Civilization of the Bronze Age of Greece, pp. 35, 39.</p>
+<p>Prehistoric Egypt, Plates XIX, XX, XXII, [Skt.]</p>
+<p>etc. [Skt.]</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-3">
+<p>and</p>
+<p>Seal Cylinders of Western Asia, pp. 40-42.</p>
+<p>Catalogue des cylindres, T. II, Plate</p>
+<p>figs. It should be remembered that high prows and sterns are necessary in a river with shallow banks and seas with shelving shores.&#160;<a class="footnote-backref" href="#fnref:p117-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-4">
+<p>Ancient Egypt, 1927, pp. 27 and 30.&#160;<a class="footnote-backref" href="#fnref:p117-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>Ibid., p. 28. fig. 3.</p>
+<p>Egypt.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="rajputana-conservation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. RAJPUTANA &amp; CONSERVATION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. RAJPUTANA & CONSERVATION
+</div>
+</div>
+</a>
+<a href="exploration-harappa.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. EXPLORATION: HARAPPA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. EXPLORATION: HARAPPA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
