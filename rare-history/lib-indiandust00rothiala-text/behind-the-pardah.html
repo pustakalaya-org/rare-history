@@ -1,0 +1,762 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-indiandust00rothiala-text/behind-the-pardah.html">
+<link rel="prev" href="on-thy-head.html">
+<link rel="next" href="from-sudden-death.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=47416c92d7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. Behind the Pardah - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-behind-the-pardah" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. Behind the Pardah
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian dust (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-dust.html" class="md-nav__link">
+<span class="md-ellipsis">
+Indian Dust
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="song-of-the-mhowra-tree.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Song of the Mhowra Tree
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="de-profundis.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. De Profundis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-crime-of-narsingji.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Crime of Narsingji
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-bhil.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. A Bhil
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-bhil-dance.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. A Bhil Dance
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-rajput-lady.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A Rajput Lady
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-looting-of-hirachand.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Looting of Hirachand
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-thy-head.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. On Thy Head
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. Behind the Pardah
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="behind-the-pardah.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. Behind the Pardah
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-behind-the-pardah" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 Behind the Pardah
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="from-sudden-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. From Sudden Death
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-the-twilight.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. In the Twilight
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="laurence-hope.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Laurence Hope
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-behind-the-pardah" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 Behind the Pardah
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-behind-the-pardah">Chapter 9: Behind the Pardah<a class="headerlink" href="#chapter-9-behind-the-pardah" title="Permanent link">&para;</a></h1>
+<h2 id="91-behind-the-pardah">9.1 Behind the Pardah<a class="headerlink" href="#91-behind-the-pardah" title="Permanent link">&para;</a></h2>
+<p>BEHIND THE PARDAH</p>
+<p>BEHIND THE PARDAH</p>
+<p>" YES,</p>
+<p>I mar-</p>
+<p>Think you that</p>
+<p>I despise you. ried you by choice, and that</p>
+<p>I wanted a husband without ambition?</p>
+<p>No, no stories</p>
+<p>I was married to you the gods are old stories. because my parents wanted and you were ready to accept a small dowry.</p>
+<p>I pre-first</p>
+<p>I saw you truly tended love.</p>
+<p>But after a year for what you were weak, what the world calls with fiddling away old good-natured, always books and pictures and music nice pleasures</p>
+<p>And soi husband for a</p>
+<p>I despised you prince. mine</p>
+<p>The young man, who was angrily stalking from one end of the room to the other, stepped and forward and her wrist caught quickly dragged her to the floor.</p>
+<p>say how loathe you.</p>
+<p>cannot too,</p>
+<p>You are loathe you, vile woman, faithless wife.</p>
+<p>And evil, and you know even not all good.</p>
+<p>to whom honour unblemished now</p>
+<p>I, a Rajput,</p>
+<p>129</p>
+<p>I do not even know should be the torch of life,</p>
+<p>I cannot think why whether our Son tnine. I do not slay you."</p>
+<p>With a jerk that threw her to the ground, he her arm and rushed released furiously door.</p>
+<p>the woman, he reached</p>
+<p>But, quickly all her pride and jumping to her feet, erect cried disdain,</p>
+<p>" Never you know shall secret either. Let that be the punishment of your weakness, ever to doubt our child's paternity but to know, never were</p>
+<p>Rajah speakers</p>
+<p>Ramsingji, the Mewar and Chief</p>
+<p>State</p>
+<p>Hathiwada, wife</p>
+<p>Princess</p>
+<p>Distorted his</p>
+<p>Ruplibai. his face was by passion, Ramsingji was still a handsome young man, with voluptuous large, lips somewhat eyes, and hair, the soft, curling full and sensuous, the chin round and delicate. Twenty-four years of age, he had assumed the reins three after sovranty years before, five years during which</p>
+<p>State minority had administered on behalf by been his</p>
+<p>Over end</p>
+<p>Government.</p>
+<p>his British father's there hung the dark cloud of suspected poisoning which So often looms heavy and threatening</p>
+<p>130</p>
+<p>To the young on the horizon of native rulers. prince the suspicion was</p>
+<p>; and all but certainty in the gloomy watches night, he often, had</p>
+<p>Seemed and with grope grapple spirit of the dead for vindication and for ven-</p>
+<p>For had been his geance.</p>
+<p>youth rest, of most young spent as is that</p>
+<p>In the chiefs.</p>
+<p>he had Princes'</p>
+<p>football tjeen</p>
+<p>College taught and polo, had studied a little, had been initiated in photography, and had learnt to mix like a man and a gentleman with his equals and with had usual suffered trials strangers. and contended with the usual temptations, and had and character his pleasure slowly, in rivalry and learnt the last pain, solitude, and greatest lesson, to know itself.</p>
+<p>Princess stranger seeing</p>
+<p>Ruplibai would have been struck first by the richness of</p>
+<p>From her head, of a royal the apparel lady.</p>
+<p>folds over shoulder and full flowing draped to her feet, hung a mantle of shot breast silk, and with hues rose -pink, changing green, the hem woven yellow, gold. palest richly flowered brocade and bodice short interwoven fabric skirt stiff pleated silk and cotton peered and glimmered underwere neath mantle.</p>
+<p>ankles dainty circled with chains of silver, and the deft toes were covered with rings and neckbells.</p>
+<p>of leaf upon leaf of gold with a jewelled lace as are found death - pendant</p>
+<p>(such stifling chambers under</p>
+<p>Egyptian pyramids volcanic ashes circled</p>
+<p>Pompeii)</p>
+<p>full</p>
+<p>The ears were round neck.</p>
+<p>pierced by rings gold, on which trembled and quivered little of pearls and emeralds</p>
+<p>; and the high clusters was colour forehead, wheat, ripe framed and with chain rubies pearls carefully drawn black</p>
+<p>But hair. against the face had an interest more subtle and more than sensuous rich enduring appeal</p>
+<p>For it was raiment.</p>
+<p>with intelstamped lectual energy and a pride of will-power rarely to be found in the soft and affectionate women a long nose</p>
+<p>East.</p>
+<p>lofty brow, fine nostrils, and with clearly chiselled mobile thin, lips made which seemed countenance tight to command action.</p>
+<p>will and destined</p>
+<p>Her marriage of Hathiwada with chief had taken place seven years ago, when he was seventeen and she for but, except just fifteen, had formal not lived they first meeting, till he came as husband and wife together and had age began rule.</p>
+<p>marriage</p>
+<p>132 been made, as is the custom, without any prior each accordance with knowledge other,</p>
+<p>Wish dead and father</p>
+<p>Ramsingji's</p>
+<p>In addition, Ramsingji had Ruplibai's parents.</p>
+<p>on coming another married, age, princess, girl, who had plain, and uninteresting timid, and second was tranquilly accepted place, content to await with resignation either neglect</p>
+<p>This second marriage had been affection. prompted entirely by financial expectations, with a view to replenishing the treasury of the State with a large dower.</p>
+<p>with</p>
+<p>Chief's first marriage</p>
+<p>Ruplibai had to him destined for appeared happiness. Charmed and her find clever intellectual, he recognised in her with admiration and self-decision and a power congratulation a will in which he knew himself to be lacking.</p>
+<p>That in themselves so excellent, and which qualities,</p>
+<p>Chief might have been desirable, could be in a wife and destructive to happiness, perilous was a reflection beyond his experience life. And doubtless in the beginning the girl, joying and novelty of love for caresses, moment carelessness happy indulgent the man who years, had overlooked of her the cup of held out temperament pleasure</p>
+<p>133 ultimately alien and discordant.</p>
+<p>For even from difference first character, always occasionally became overt. latent, dispo-t which end conceived sition life and and which honours consist wealth, determined all action to those ends, could have no patience with a nature which knew happiness careless varying enjoyment art only and and save for nothing sought literature, freedom from trammelling and intention naressential discordance had</p>
+<p>This rowing effort.</p>
+<p>tone bitterness into their brought early and discussions but waning required the novel enjoyments of love for the discusto become quarrels and sions quarrels</p>
+<p>The birth of a child had, as often end in hate.</p>
+<p>in actual life, served only to embitter happens and education their feelings questions</p>
+<p>And future action.</p>
+<p>frequency finally, a Brahmin priest's visits to the zenana quarhad sown doubts worst ters last, and he each Chief's mind, sought gesture and glance of his heir for a certainty which he feared might be worse than doubt.</p>
+<p>A week quarrel, on the night after this last of the amas, when the crescent moon veils herself to mourn the waning of her predecessor, at</p>
+<p>134 hour when breezes cool first thej passing night temper the heat which rises with the dusk from the parched earth after an Indian summer the Brahmin</p>
+<p>Mahipatram day, priest stood within the walled courtyard of the palace. As he quietly walked to the postern -gate of the forbidden lady quarters</p>
+<p>Ruplibai, could see by the red sparks of the log fire at the further end two sleeping watchmen lying huddled on the ground under rough cotton cloths.</p>
+<p>Court who, knowing for third, priest a person well privilege sanctity, allowed him had assurance his pass aH urgent message from the sat on</p>
+<p>Chief, still his haunches before the fire, pulling through his hands the fumes of the rough tobacco remainin a clay pipe -bowl. ing</p>
+<p>Hardly had tapped door, priest when the bolt was drawn and a hand caught his wrist and drew him into the dark passage.</p>
+<p>" Walk very of waking quietly for fear said voice maids,"</p>
+<p>lady</p>
+<p>Ruplibai, herself who had it was she waited for door.</p>
+<p>him</p>
+<p>Her hand she his led still wrist, it bent and curved iilently along the passage as round thick walls.</p>
+<p>Very angled</p>
+<p>135 led him she the open ante -room silently past where three maids slept by the feeble light of a wick in a saucer oil.</p>
+<p>floating clay last, with a glance round, she opened the door of her own bedroom and quickly behind shut them. There she let him go, and, as she chained the door, burst into a long soft laugh.</p>
+<p>Then, her arm she throwing neck, priest's led him nestled down to a couch and beside him.</p>
+<p>" At last, at last," she said, as he pressed her</p>
+<p>" How long scented head to his breast. since we</p>
+<p>But no,"</p>
+<p>last sat together like this she added, as he sought to draw her closer on</p>
+<p>" not yet, my</p>
+<p>I have asked his knee, priest.</p>
+<p>to come to-night as</p>
+<p>I have serious things you talk over.</p>
+<p>First them, after-let settle if you are not tired, my life wards afterwards see."</p>
+<p>shall</p>
+<p>I know nothing serious said love,"</p>
+<p>priest, smiling.</p>
+<p>Indeed there other are things, yes</p>
+<p>" And we answered too,"</p>
+<p>lady, quietly. must think them over first."</p>
+<p>Then lucidly, with a quiet bitterness in every tone and her told choice</p>
+<p>Ruplibai phrase, quartrel with her huslover the history of her</p>
+<p>136 band, of his suspicions and of her open defiance.</p>
+<p>Brahmin's showed face, listened, signs of disturbance and depression.</p>
+<p>It was imprudent of you,"</p>
+<p>said, when</p>
+<p>" to have so openly opposed him she had done, and far uncovered your mind.</p>
+<p>to have more would have been dissimulation little expedient.</p>
+<p>know she</p>
+<p>True, true,"</p>
+<p>interrupted.</p>
+<p>But you have not that.</p>
+<p>that. all grant all to live day by day with a man you despise, bear caresses from one you to be tied detest, to one whose every word is easy irritates.</p>
+<p>I am for you a woman, and to be wise.</p>
+<p>But are moments when must</p>
+<p>But there speak. the point now</p>
+<p>For the last week, this.</p>
+<p>slept always with my co- Chief has eaten and</p>
+<p>I know unattractive and she wife.</p>
+<p>stupid, but he must have some one,</p>
+<p>I suppose, and there</p>
+<p>Now my her is no cannot bear other.</p>
+<p>pride in my place, and her ascendancy would prove influence, my our ruin your all plans schemes even perhaps aggrandisement,</p>
+<p>Therefore, bethink the suocession of our boy. you how to combat his growing fondness for the Thakrani."</p>
+<p>After some discussion conditions</p>
+<p>137 the problem, the Brahmin summed up the position.</p>
+<p>" that essential," he obviously said, you and not the other princess should sway the is unfortunately now Chief.</p>
+<p>for impossible recover your directly and by you influence your own beauty and charm.</p>
+<p>Yet he can be diverted from the other princess only by love for some other woman.</p>
+<p>Therefore she</p>
+<p>Therefore,"</p>
+<p>cried, interrupting, therefore, my her hands with clapping joy,</p>
+<p>I know the very thing dear little pet of a priest, girl who will make him love her and yet will be entirely devoted to me a girl who will influence him, yet only for my sake a pearl, a jewel, my handmaiden Motiba."</p>
+<p>The girl Motiba was indeed well cast for the part which her mistress had assigned</p>
+<p>. Belonging domestic that slaves family hereditary who people chiefs, who the palaces of Rajput at their master's comlive and marry and love mands, and are sent with brides as a portion of she had come with their dower, princess home when from her she father's Ruplibai arrived at Hathiwada as the bride of the Rajah</p>
+<p>Her ancestry was preserved in no Ramsingji.</p>
+<p>138 versified genealogy, such as the family minstrels of the</p>
+<p>; but course of ages chiefs sing in zenanas with the condescending loves spent and passions of young chiefs and of education at the side of princesses, her race was, fact, in name, barely to be distinguished though not proudest Chohan from noblest of the White Rathors.</p>
+<p>Since first the hordes Huns and the Yavas and the lonians had mi-</p>
+<p>India and founded grated empires old Aryan the maidens ruins dynasties, the lower soldiery had mingled with the kingly blood to produce this race of family servants.</p>
+<p>The colour of the girl was the ripe gold of the wheat, when the harvester whets his sickle for the gleaning and the rich Bhal, like a yellow ocean, mile upon mile waves and ripples as the</p>
+<p>Her eyes winds breathe on the ripened corn. were like gleaming sapphires veiled under the flower, and her mouth of a lids lotus languid was pomegranate.</p>
+<p>bursting smile, which broke upon the tender oval of her face, was like a beam of sunshine in a mountain tarn and the dimple at her chin like the petal of a woodland was</p>
+<p>Girlhood her flower.</p>
+<p>just to the woman, and the curves of her ripening lithe figure, as they swelled to maturity, at once</p>
+<p>139 spoke her purity and whispered a summons for love.</p>
+<p>This was the girl whom now the Chief found ever on his passage as he stalked gloomily and vast loveless his wearily through halls mansion.</p>
+<p>Barely had he her noticed before, first she had been but little more than a for at child, and then, as she grew beautiful, his wife had kept her out of the way when she expected</p>
+<p>And now her husband's at once she visits.</p>
+<p>all was lovely, and he stared amazed at her beauty. So, meeting her often passages house, he would stop and speak and ask how</p>
+<p>And he saw how she did and whither she went and how bore her modestly herself, girl voice grew tremulous with she anpassion swered, and twice or thrice he thought to read a message of tenderness in her eyes.</p>
+<p>And evening came one end.</p>
+<p>inevitable It was one those languid evenings rains when in sympathy with later heart, nature, yearns for cherishing and softness idly on a heap of cushions chief reclined after feast, a manuscript of the Sanskrit his solitary Upanishads drooping from his listless fingers. Bored with the placid amiability of one princess, and evil of the other, he had still wroth at the</p>
+<p>140 in his books distraction</p>
+<p>; but the sought thrill season was upon that wonderful of nature</p>
+<p>And he raised his him, and he could not read. eyes and saw Motiba before him leaning against</p>
+<p>And he the shadows hall.</p>
+<p>pillar called her, and she sat on the floor before him. And the scent of the tuberoses at her ears and the jasmine in her hair caught him by the nostrils and intoxicated him</p>
+<p>; and the smile on her lips danced eyes and dazzled him.</p>
+<p>to his he drew her to the cushions and made her sit beside him, and he bent over her and he kissed</p>
+<p>And he her lips.</p>
+<p>felt her tremble against him, and lost himself in the sensation.</p>
+<p>" May</p>
+<p>I love you, best beloved? "</p>
+<p>whispered</p>
+<p>Chief.</p>
+<p>And</p>
+<p>I am your softly the girl murmured, handmaiden, and is your love could right.</p>
+<p>king, know lord and never say you nay.</p>
+<p>But,</p>
+<p>I have worshipped you since first</p>
+<p>I saw you, that for one moment and that of your careless love I would gladly give life and soul."</p>
+<p>opened now</p>
+<p>There for</p>
+<p>Chief young period of happiness such as he had dreamt but had never his imaginative only hours, hoped realize.</p>
+<p>141</p>
+<p>Motiba he found clever and anxious docile, and and understand learn study moods.</p>
+<p>was her with lover's sympathize not long before she told him of Ruplibai's plot, and of her intention to bring the</p>
+<p>Chief under her sway by means of her servant.</p>
+<p>added consented</p>
+<p>But,"</p>
+<p>Motiba, only had because and always worshipped you wanted your love</p>
+<p>; and it was only by pretending to submit to her wishes and in her act</p>
+<p>Now</p>
+<p>I could hope to meet you. interests that I have succeeded, and my King has honoured with for brief his love.</p>
+<p>day only And</p>
+<p>I belong to him and know none other. am his creature, and live only for his service."</p>
+<p>Then was the Chief wroth.</p>
+<p>So he broke the rules of custom and took Motiba from the ser-</p>
+<p>; and he gave her of Ruplibai vice suite apartments to herself, and bade all speak of her</p>
+<p>" and</p>
+<p>And give her honour.</p>
+<p>lady every evening he went to her rooms and ate with her and loved.</p>
+<p>Thus for a year the Rajah Ramsingji found</p>
+<p>; and finding it himself, gave of happiness fullest measure to his well -beloved, the former head her his slave-girl.</p>
+<p>PilLowalng lap, his eyes turned back upon her smiling face, he</p>
+<p>142</p>
+<p>Pardah would compose verses, which remain, still his native Hindi</p>
+<p>; and the lines were hot with passion and soft with sweet guardianship</p>
+<p>Or he would stroke the true love.</p>
+<p>strings long-lost mevina or rebeck and seek in more martial strain pinch lodies of love, or the wires taus which looks of the great like a peacock's tail, and sing legends of old wars and</p>
+<p>And at last he found in love Rajput chivalry. sympathy and encouragement to the arts which were dearest to him.</p>
+<p>One the Brahmin Mahipatram was evening the Lady chambers. again</p>
+<p>Ruplibai's of both were stamped with the faces strain</p>
+<p>; and their speech was overcast serious thought with gloomy decision.</p>
+<p>" Who would have that thought girl faithless to my trust?"</p>
+<p>said Ruwould prove</p>
+<p>" A mere slave, with after generation plibai. generation of servitude to my race in her blood, betray my interests chief stranger Was her? and a mere can emotion love for outweigh duty to race and name ? "</p>
+<p>" Love is a dangerous toy to play with," said</p>
+<p>" What woman can hold her hand priest.</p>
+<p>But now that its rosy bloom ? from is plain purpose, and she blind to your seeks only</p>
+<p>143 one and with her lover hope every fear, we dare not wait our fortune imperil longer. M</p>
+<p>" You are cried</p>
+<p>Ruplibai, sharp, right,"</p>
+<p>" There is but one way, and we swift tones. must be comrades on</p>
+<p>This that path. cholera month, and the Chief must die."</p>
+<p>*' You</p>
+<p>I," murmured have not said take no forbid gods life priest.</p>
+<p>I may perchance obtain a Yet for your philtre hand, which if you give it to the Chief well, knowing no why should not too happy, sin myself ? "</p>
+<p>Four days later a maid from the zenana Ruplibai stood before the Chief and salaamed. In answer to his gesture she gave this message</p>
+<p>" The Lady bids me remind that you,</p>
+<p>Sire, wedding.</p>
+<p>anniversary your to-night She craves forgiveness for any fault, and humbly at least this evening you will honour begs that her with your presence at dinner, and show the if she be out Court yet she favour, that,</p>
+<p>So says the Lady." your lawful wife.</p>
+<p>The Rajah frowned.</p>
+<p>Then after a minute's thought</p>
+<p>" Tell her</p>
+<p>I come," he said.</p>
+<p>144</p>
+<p>Pardah</p>
+<p>Motiba would have protested, but the</p>
+<p>Chief checked her.</p>
+<p>" We both know that</p>
+<p>I must go," he said.</p>
+<p>But men are the bondsmen pleasure.</p>
+<p>and habit custom.</p>
+<p>In the eye serfs of custom</p>
+<p>I have already sufficiently wronged my noble wife " my wife he added, bitterly " by breaking etiquette and taking you from her at our pleasure.</p>
+<p>cannot again withservice stand custom.</p>
+<p>Probably she will only weep or</p>
+<p>I must and endure her temper for an storm,</p>
+<p>And hour there be more two.</p>
+<p>say well, is the life of man but a ripple on the surwhat of ocean face gossamer against floating</p>
+<p>We come and go the sky?</p>
+<p>blasts fate, and our actions are but movements of the winds</p>
+<p>Farewell, my</p>
+<p>Motiba.</p>
+<p>compulsion.</p>
+<p>Ruplibai received the Chief without recrimieven</p>
+<p>She with nation, prostration.</p>
+<p>carefully avoided dispute and waited on for all subject him dutifully and with reverence.</p>
+<p>Dinner was eaten, and while his wife finished hers, the Chief drew solace from the long tubes of the scented hookah.</p>
+<p>Of a sudden the gripe of pain was upon him and he wrestled with the terror of poison. amber holder dropped from his writhing hand</p>
+<p>And and the woman splintered on the floor. stood before hate body, twisting leaping from her from like eyes tongue fire embers.</p>
+<p>was curse cold his and were and chilled dry palate, lips parched</p>
+<p>" Thou wouldst the maid from set free slowly said, and venom seemed mistress," she</p>
+<p>" Thou to be stilling from her wouldst lips. tear honour from thy diadem and cast it into the purling stream of love.</p>
+<p>Thy fingers were nerveless for the sceptre's grasp and sought the neck</p>
+<p>And now thou diest.</p>
+<p>Thou diest, of the lute. and on thy throne his mother's son shall sit</p>
+<p>Thou diest and not thine.</p>
+<p>I rule."</p>
+<p>The Chief sought to call a physician, but the were doors attendants guarded by princess, and not one there was who would hear word.</p>
+<p>limbs cold his his</p>
+<p>Slowly last grew creased, and the pangs fainter the weakness of coming death.</p>
+<p>Then of a sudden the dying man sat straight</p>
+<p>He bent his brow on in a will.</p>
+<p>last effort the Arab who guarded the nearest door, and in a in which spoke a tone line ancestors, royal</p>
+<p>" and bring " Call the Lady Motiba," he cried,</p>
+<p>146</p>
+<p>Brahmin with also save you</p>
+<p>Brahmin, any only Mahipatram."</p>
+<p>The man was minded to refuse, but before the and master's his glance eye quailed, his hand his head in obedience and lifted went.</p>
+<p>And the Chief lay back with a sigh.</p>
+<p>When they came</p>
+<p>Motiba in tears, the Brahmin and</p>
+<p>Chief horrified afraid spoke again</p>
+<p>I have no time to lose</p>
+<p>I die and</p>
+<p>; for this woman slain me.</p>
+<p>has can prove nothing, and no stain of doubt must rest on our line.</p>
+<p>it pass, and say only that</p>
+<p>I died of cholera, let in my stead. and</p>
+<p>But one let her child reign join the hem</p>
+<p>I can still do. thing priest, to my of Motiba 's garment recite mantle, shlokas, and us be sacred</p>
+<p>Sanskrit let joined future of Moin matrimony</p>
+<p>; that so shall the tiba be assured as my wife."</p>
+<p>Thus was</p>
+<p>Motiba married a dying man, and last music of Ramsingji, ears of Hathiwada, was the dull chanting of Rajah the marriage shlokas of the Sanskrit service.</p>
+<p>147</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0139.jpg" alt="Page 139 of the scan: a picture, a plate or a page with little text." loading="lazy" width="451" height="749">
+<figcaption><strong>Scan page 139.</strong> Page 139 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0140.jpg" alt="Page 140 of the scan: a picture, a plate or a page with little text." loading="lazy" width="451" height="749">
+<figcaption><strong>Scan page 140.</strong> Page 140 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0160.jpg" alt="Page 160 of the scan: a picture, a plate or a page with little text." loading="lazy" width="451" height="749">
+<figcaption><strong>Scan page 160.</strong> Page 160 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 139–160 of the <a href="https://archive.org/details/indiandust00rothiala">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-thy-head.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. On Thy Head">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. On Thy Head
+</div>
+</div>
+</a>
+<a href="from-sudden-death.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. From Sudden Death">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. From Sudden Death
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
