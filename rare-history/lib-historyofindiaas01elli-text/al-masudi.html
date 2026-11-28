@@ -1,0 +1,734 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-historyofindiaas01elli-text/al-masudi.html">
+<link rel="prev" href="ibn-khurdadba.html">
+<link rel="next" href="al-istakhri.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=47416c92d7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. AL MAS’UDI. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-al-masudi" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. AL MAS’UDI.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The history of India, as told by its own historians (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-history-of-india-by-its-own-historians-the-muhammadan.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HISTORY OF INDIA, BY ITS OWN HISTORIANS. THE MUHAMMADAN PERIOD.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY NOTE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editors-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITOR’S PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sir-henry-elliots-original-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+SIR HENRY ELLIOT’S ORIGINAL PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notice-of-sir-henry-m-elliot.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTICE OF SIR HENRY M. ELLIOT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA ET CORRIGENDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-arab-geographers.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. EARLY ARAB GEOGRAPHERS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abu-zaid.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ABU ZAID.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ibn-khurdadba.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IBN KHURDADBA.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. AL MAS’UDI.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="al-masudi.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. AL MAS’UDI.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-al-masudi" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 AL MAS’UDI.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="al-istakhri.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. AL ISTAKHRI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ibn-haukal.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. IBN HAUKAL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suru-l-bulda-n.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SU’RU-L BULDA'N.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rashidu-d-din.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. RASHIDU-D DIN.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="al-idrisi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. AL IDRISI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="al-kazwini.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. AL KAZWINI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="historians-of-sind.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. HISTORIANS OF SIND.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chach-nama.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHACH-NAMA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tarikh-i-masumi.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. TARIKH-I M’ASUMI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tarikh-i-tahiri.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. TARIKH-I TAHIRI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beg-lar-nama.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BEG-LAR-NAMA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tarkhan-nama.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. TARKHAN-NAMA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tuhfatu-l-kiram.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. TUHFATU-L KIRAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-al-masudi" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 AL MAS’UDI.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-al-masudi">Chapter 4: AL MAS’UDI.<a class="headerlink" href="#chapter-4-al-masudi" title="Permanent link">&para;</a></h1>
+<h2 id="41-al-masudi">4.1 AL MAS’UDI.<a class="headerlink" href="#41-al-masudi" title="Permanent link">&para;</a></h2>
+<p>The date of his birth which form the subject of their labours. is not known, but he died in Egypt in 345 a.h. (956 a.d.) The first part of the “ Meadows of Gold ” was translated into English by Dr. Sprenger (London, 1841), and the complete text, with a translation into French, has since been published by MM.</p>
+<p>Meynard</p>
+<p>Pavet Barbier de and</p>
+<p>Courteille</p>
+<p>(Paris,</p>
+<p>1851). Both these works have been used preparation of the folin the lowing extracts</p>
+<p>Extracts. Chapter VII.—Mas'udi begins chapter stating this the general opinion that India was the portion of the earth in which order and wisdom</p>
+<p>The</p>
+<p>Indians gave prevailed distant ages. themselves a king, Brahma the Great, who reigned 366 years, and whose booh</p>
+<p>Sindhind</p>
+<p>[Siddhdnta ]</p>
+<p>and</p>
+<p>Arjabaliad times</p>
+<p>His descendants have [.Aryabliatta]</p>
+<p>were composed.</p>
+<p>retained</p>
+<p>They are honoured by Indians our days the name of Brahmans.</p>
+<p>most noble and</p>
+<p>They do forming illustrious not caste.</p>
+<p>both men and women any and wear animal, eat flesh yellow threads suspended round their necks, like a baldrick, to dis-</p>
+<p>He was succeeded by tinguish them from the other castes of India. his eldest son Bahbud, who reigned 100 years.</p>
+<p>After him came Zdmdn</p>
+<p>He was [llama If who reigned nearly succeeded years. Por [Porus], who gave battle to Alexander, and was killed by that prince in single combat, after reigning 140 years.</p>
+<p>After him came</p>
+<p>“ Kalila wa Dimna,” who reigned 110 Dabshalim, author reigned 80 years, but according years.</p>
+<p>Balhit, next hing, was</p>
+<p>Koresh manuscripts,</p>
+<p>130 succeeded other years. [Harsha ?] , who abandoned the doctrines of the past, and introduced into India new religious ideas more suited to the requirements of the and more consonance with tendencies time, his</p>
+<p>He died after a reign of 120 years.</p>
+<p>At his temporaries arose among the broke up</p>
+<p>Indians, and death discord they into divers nations and tribes, each country having a chief of its own. Thus w rere formed the kingdoms</p>
+<p>Sind, Kanauj, and Kashmir The city of Mankir, which was the great centre of India, submitted</p>
+<p>[Sprenger’s Mas’udi,</p>
+<p>Preface.] to a king called the Balhara, and the name of this prince continues to his successors who reign in that until the present time capital (332 a.h.)</p>
+<p>land, and moun- India is a vast country, extending over sea, and it borders on the country of Zabaj [Java], which is the kingdom tains of the Maharaj, the king of the islands, whose dominions separate and India</p>
+<p>China, but considered part</p>
+<p>India are</p>
+<p>India. extends on the mountains to Khurasan and</p>
+<p>Sind, side of</p>
+<p>There language and prevails a great difference</p>
+<p>Tibet. far religion in these kingdoms, and they are frequently at war with each</p>
+<p>The most of them believe in the metempsychosis, or the other.</p>
+<p>The Hindus are distinct from all other transmigration of the soul. black people, as the Zanjis, the Damadams, and in point of others, and government, strength philosophy, constitution, intellect, purity of colour. No king can succeed to the throne in India before he is forty years of age</p>
+<p>; nor does their sovereign ever appear before the public, except distant intervals, and then only for the inspection of state at certain their dignity and bring the kings opinion, affairs.</p>
+<p>tlicir lose contempt on their privileges if the public gazes at them frequently. Government is only maintained by good feeling and by respect for various dignities state . 1 [Royalty is limited to the descendants of one family, and never goes</p>
+<p>The same is the case with the families of the wazirs, to another. kazis, and other high officers.</p>
+<p>They are all (hereditary and) never changed or altered.</p>
+<p>censure those who The Hindus abstain from drinking wine, and consume it</p>
+<p>; not because their religion forbids it, but in the dread of its clouding their reason and depriving them of its powers.</p>
+<p>If it can be proved of one of their kings, that he has drunk</p>
+<p>(wine), he to be) able to rule and forfeits the crown for he is (not considered if his mind is affected. govern (the empire)<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">1</a></sup></p>
+<p>AL MAS’ CD r. The greatest of the kings of India in our time is the Balhara,</p>
+<p>Many of Mankrr.</p>
+<p>kings of India sovereign city their prayers, and they make turn their faces towards him in supplications to his ambassadors, who come to visit them. The kingdom is bordered by many</p>
+<p>Some of Balhara other countries of India. kings have their territory in the mountains away from the sea, like</p>
+<p>Kai, King of Kashmir, the King of Tafan, and</p>
+<p>There others. are other kings who possess both land and sea.</p>
+<p>The capital of the Balhara is eighty Sindi parasangs from the sea, and the parasang is</p>
+<p>His troops and elephants are innumerable, but equal to eight miles. his troops are mostly infantiy, because the seat of his government is among the moimtains.</p>
+<p>One neighbouring kings of India, who is far from the</p>
+<p>Bauiira, who is lord of the city of sea, Kanauj. This is the title given to all the sovereigns of that kingdom. He has large armies in garrisons on the north and on the south, on the east and on the west, for he is surrounded on all sides by warlike kings. Chapter IX.—Al-Jahiz supposes that the river Mihran in Sind comes from the Nile, alleging as a proof that crocodiles live I cannot understand how he advanced this</p>
+<p>He states as a proof, it in his book, “ Kitubu-VAmsdr wa</p>
+<p>’ ajaibu-1 biddan” (“On great cities and the wonders of the countries.”)</p>
+<p>It is an excellent work, but as the author has never made a voyage and but few journeys and travels cities, he did not know that the Mihran of through kingdoms and Sind comes from well-known highlands sources</p>
+<p>Sind, from the country belonging to Kanauj in the kingdom of Bauiira, and from Kashmir, Kandahar, and Tafan; and at length, running into it receives the name of the Mihran of gold, just as Multan Multan, means boundary of gold.</p>
+<p>The king of Multan is a Kuraishite, and of the children of Usamah bin Lawi bin Ghalib.</p>
+<p>The caravans for</p>
+<p>The lord who rules over the kingdom of Khurasan assemble here.</p>
+<p>a Kuraishite, who from Habbar bin Mansiira is descended</p>
+<p>The crown of Multan has been hereditary in the family Aswad. which rules present, since ancient times, from the beginning of Islam. The river Mihran takes its course through the country of Mansura, and falls near Debal into the Indian ocean.</p>
+<p>In the bays of this sea there are many crocodiles, as in the bay of Sindabur in the kingdom of Baghara, the bay in India:</p>
+<p>the dominions of the of Zabaj, in Maliaraj, and the gulfs of the aghyab [aghbab], which extend towards</p>
+<p>Sarandfb live more island</p>
+<p>[Ceylon].</p>
+<p>Crocodiles particularly in sweet water, and, as we have said, in the estuaries of India, the water of which for the most part sweet, because the streams which form them are derived from the rains. Chapter XYI.—The Icing of India the king of is the Balhara; Kanauj, who is one of the kings of Sind, is Bauiira this is a title common to all kings of Kanauj.</p>
+<p>There is also a city called Bauiira, after its princes, which is now in the territories of Islam, and is one</p>
+<p>Through this town passes one of of the dependencies of Multan. the (five) rivers, which form together the river Mihran in Sind, which is considered by al-Jahiz as derived from the Nile, and by others from</p>
+<p>This Bauiira, who is the king of Kanauj, the Jaihun of Khurasan. is an enemy of the Balhara, the king of India.</p>
+<p>The king of Kandahar, who is one of the kings of Sind and its mountains, is called is common this name Ilahaj all sovereigns that country. From his dominions comes the river Raid, one of the five rivers which form the Mihran of Sind.</p>
+<p>Kandahar is called the country the Rahbut '[Rajput?].</p>
+<p>Another river five called it comes also from the mountains of Sind, and runs through Bahatil,</p>
+<p>[This must be intended for “ Balhara,” in whose kingdom SindabCir seems to have been situated.]</p>
+<p>, • «j This name is so given in the Paris edition, but Sprenger reads it “ Budah<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">2</a></sup></p>
+<p>MAS’lTDr.</p>
+<p>is the country of Kandahar the country of the Rahbut, which fourth river comes from the country of Kabul, and its mountains on the frontier of Sind towards Bust, Ghazni n, Zara’un, ar-Rukhaj, and</p>
+<p>The last of the country of Dawar, which is the frontier of Sijistan.</p>
+<p>The king five rivers comes from the country of Kashmir. Kashmir has the name of Rai, which is a general title for all the</p>
+<p>Kashmir forms part of Sind. kings. The kingdom of the Baufira, king of Kanauj, extends about one hundred and twenty square parasangs of Sind, each parasang being-</p>
+<p>This king has four armies, equal to eight miles of this country.</p>
+<p>Each of them numbers according to the four quarters of the wind.</p>
+<p>The army of the north wars against the 700,000 or 900,000 men. prince of Multan, and with the Musulmans, his subjects, on the frontier. The army of the south fights against the Balhara, king of Mankir. The other two armies march to meet enemies in every direction. Multan is one of the strongest frontier places of the Musalmans, and around are one hundred and twenty thousand towns it there is the idol also known by the name of Multan. and villages. The and</p>
+<p>Sind</p>
+<p>India perform pilgrimages inhabitants from</p>
+<p>\: they carry money, precious the most distant places stones, and of perfumes their vows. aloe-wood, there all sorts fulfil The greatest part of the revenue the king of Multan is derived from the rich presents brought to the idol of the pure aloe-wood of Kumar, which quality, and one man of which of the finest</p>
+<p>When march worth</p>
+<p>200 dinars unbelievers and</p>
+<p>Multan, against not themselves strong faithful feel enough to oppose them, they threaten to break their idol, and their enemies immediately withdraw. When livers which we have enumerated have passed the all the meaning of the gold,” which the house ‘•'boundary name of Multan, they unite at about three days’ journey below this<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">3</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">4</a></sup> bank and belongs to Mansura, where it receives the name of Mihran. There it divides into two branches, both of which fall at the town of</p>
+<p>1 which belongs also to one of the districts of Mansura, into Shakira, the Inchan sea, under the name of Mihran of Sind, about two days’ journey from the town of Debal.</p>
+<p>Each Multan is seventy-five Sindian parasangs from Mansura. parasang</p>
+<p>The estates and villages is eight miles, as stated above. dependent on Mansura amount</p>
+<p>The to three himdred thousand. whole and and country well covered with cultivated, trees is constantly at war with a nation called the Meds, who fields. are a race of Sind, and also with other races on the frontiers of Sind. Like Midtan it is on the frontier of Sind, and so are the towns and</p>
+<p>Mansura has its name from Mansur bin villages belonging to</p>
+<p>The king of Mansura has Jamhur, governor of the ’Ummayides. eighty war supported by which every one elephants, five hundred infantry in battle, as we have already remarked</p>
+<p>; and these elephants oppose thousands of horses. Let us now resume our short account of the kings of Sind and</p>
+<p>The language of Sind is different from that of India.</p>
+<p>Sind India. is the country which is nearer the dominions of the</p>
+<p>Moslims, India</p>
+<p>The of Mankir, which farther from them.</p>
+<p>is the inhabitants the Kiriya language, which has this</p>
+<p>Balhara, speak capital of the</p>
+<p>On the coast, as in name from Kira, the place where it is spoken. Saimur, Subara, Tana, and other towns, a language called Lariya 2 its name from is spoken which has sea which washes these</p>
+<p>; and the Larawi sea, which has been described countries this is rivers, which run from the above.</p>
+<p>coast there are great this south, whilst all other rivers of the world flow from north to south, excepting the Kile of Egypt, and the Mihran of Sind, and a few others,</p>
+<p>Of all the kings of Sind and India, there is no one who pays greater respect to the Musuhnans than the Balhara.</p>
+<p>In his kingdom</p>
+<p>The money consists of Islam is honoured and protected</p>
+<p>3 each weighing a dirham and a half.<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">5</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">6</a></sup><sup id="fnref:p60-3"><a class="footnote-ref" href="#fn:p60-3">7</a></sup> are impressed with the date of the</p>
+<p>The Balhara possesses reign. many war elephants.</p>
+<p>On one</p>
+<p>This country is also called Kamkar.</p>
+<p>is exposed to the attacks of the king of Juzr [Guzerat] side king who is rich in horses and camels, and has a large army. Next comes the country of Tafan.</p>
+<p>The king is on friendly terms with the neighbouring sovereigns and with the Moslims</p>
+<p>; his military forces are less considerable than those of the kings whom we have named. Beyond this kingdom is that of Ralima, which is the title for their kings, and generally at the same time their name.</p>
+<p>His dominions border on those of the king of Juzr [Guzerat], and, on one side, on those of the Balhara, with both of whom he is frequently at war. The Rahma has more troops, elephants, and horses, than the Balhara, the king of Juzr and of Tafan. When he takes the field, he has no less</p>
+<p>He never goes to war but in winter, than fifty thousand elephants.</p>
+<p>His elephants cannot bear generally because forces are thirst. exaggerated; some assert that the number of fullers and washers in his camp is from ten to fifteen thousand</p>
+<p>The kingdom of Rahma extends both along the sea and the continent. is bounded by an inland the kingdom of Kaman.</p>
+<p>called state The inhabitants are fair, and have their ears pierced.</p>
+<p>They have elephants, camels, and horses.</p>
+<p>Both sexes are generally handsome.</p>
+<p>1 which has power both Afterwards comes the kingdom of Firanj, is situated on a tongue of land which stretches on land and sea, sea, from whence large quantities of amber are into the obtained. The country produces only little pepper, but large numbers of ele-</p>
+<p>The king is brave, haughty, and proud, but phants are found here.</p>
+<p>truth he has more haughtiness than power, and more tell the pride than courage.<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">8</a></sup></p>
+<p>KITABU-L AKA'LrM,</p>
+<p>ABU' IS,HAK, AL ISTAKHRr. Shaikh Abu Is,hak received the cognomen of Istakhri from his and he called A1 native of Istakhr city</p>
+<p>Persepolis, also Farsi, from the province of Fars in which that city situated.</p>
+<p>the Muhammadan His travels extended through countries, all from to the Atlantic ocean, from the Persian Gulf to</p>
+<p>India</p>
+<p>The time of his journies and the date of his work Caspian Sea. have not. been precisely determined, but it is certain that he wrote about the middle of the tenth century (340 a.h., 951 A.D.). was a little anterior in point of time to Ibn Haukal, but these two travellers met in the valley of the Indus, and exchanged observations. A comparison of the following extracts will show how Ibn Haukal availed himself of his cotemporary’s writings, and made</p>
+<p>The text of Istakhri’s “ Book them the basis of his own work. of Climates ” was published in lithography by Dr.</p>
+<p>Moeller, Gotha, in 1839, under the title “ Liber Climatum.</p>
+<p>is a facsimile of the MS. in the Gotha Library, which is the only one in Europe;</p>
+<p>but, although the lithography has evidently been exeis unsatisfactory, for the MS. cuted with great care, the work</p>
+<p>A translation from very faulty in the spelling of proper names. the same into German was printed at Hamburg in 1845, by Dr.</p>
+<p>11 Las Buck der LanderL Mordtmann, as</p>
+<p>The portion relating Italian by</p>
+<p><em>Scan pages 55–62 of the <a href="https://archive.org/details/historyofindiaas01elli">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p56-1">
+<p>[The Paris translation says, “ Le pouvoir ne se maintient chez eux que par le</p>
+<p>is “The</p>
+<p>Sprenger’s dcspotisme</p>
+<p>hierarchie</p>
+<p>politique.”</p>
+<p>version</p>
+<p>respect measures of government must he carried by mildness</p>
+<p>India, and by</p>
+<p>degradation from a higher rank.”]&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>to a place of the same name among the and the</p>
+<p>reference immediately afterwards dependencies of Multan, can hardly refer to any other than the country commonly</p>
+<p>General Cunningham says</p>
+<p>this name “ is said by Gildemeister</p>
+<p>to he called</p>
+<p>Budlia. written Bovara in the original, for which he proposes to read Povara for</p>
+<p>the</p>
+<p>well-</p>
+<p>From known Paurava.</p>
+<p>the King</p>
+<p>of Oudh’s</p>
+<p>Dictionary two different spellings are</p>
+<p>; while in Ferishta the name is either Korrah, as written quoted, as Poran and Fordn</p>
+<p>Now</p>
+<p>In Abu ’1 Fcda the name is Noda. by Dow, or Kuivar, as written by Briggs. as the name, of which so many readings have just been given, was that of the king’s</p>
+<p>believe we may almost certainly adopt Tovara as the true reading family or tribe, I</p>
+<p>spelling, and Torah according</p>
+<p>one</p>
+<p>according to the other.</p>
+<p>In the Sanskrit Incriptions of the Gwalior dynasty the word</p>
+<p>Kkarg Rai</p>
+<p>is invariably spelt Tomara. writes TomdrTo'ar ?], which is much the same as Col. Tod’s Titur, and the Tuvdr of the Kumaon and Garkwal [Skt.]</p>
+<p>Lastly, in Gladwin’s Ayin Akbari, I find</p>
+<p>Ttnore</p>
+<p>From a</p>
+<p>original has Tumvar and Tanwar. and Too?ioor,</p>
+<p>for which</p>
+<p>I presume the</p>
+<p>all these various readings, I conclude that the family name of the Raja comparison of</p>
+<p>a.d. 915, when M as’ hdi visited India, was, in all probability, Tovar ox of Kanauj</p>
+<p>Genl. Cunningham’s Archadogical Report, Journ. As. Soc., Bengal, 1864.] Tomar.”&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>into one stream, city and above Mansura, at a place called Dushab, which proceeds to the town of A1 Rur [Alor]</p>
+<p>, which lies on its western&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>[Ddub</p>
+<p>? referring either to the country between the Gliara and the Chinab, or to that between the Panj-nad and the Indus.] They dirhams, called Tahiriya,&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>[The Sanskrit “ Siigara.”</p>
+<p>See Mem. sur l’lnde, p. 215.]&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>[Sanskrit “ Lata,” the country about the mouth of the Nerbudda.]&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-3">
+<p>[Sprenger reads this Talatawiya, as does another Paris MS, See note page 3.]&#160;<a class="footnote-backref" href="#fnref:p60-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>[Sulaiman writes this name “ Kiranj.”</p>
+<p>See. note ante, p. 5.] rJ&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ibn-khurdadba.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. IBN KHURDADBA.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. IBN KHURDADBA.
+</div>
+</div>
+</a>
+<a href="al-istakhri.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. AL ISTAKHRI.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. AL ISTAKHRI.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
