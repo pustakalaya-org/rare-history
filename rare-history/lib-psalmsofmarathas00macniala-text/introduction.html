@@ -1,0 +1,991 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-psalmsofmarathas00macniala-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="note.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=47416c92d7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Psalms of Maratha saints (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-heritage-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HERITAGE OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="note.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jnanesvar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. JNANESVAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muktabai.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MUKTABAI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="namdev.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. NAMDEV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="janabap.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. JANABAP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ekanath.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. EKANATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tukaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TUKARAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-translations.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF TRANSLATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE period of the Maratha renaissance, during which and</p>
+<p>Maharastra the saints poets great flourished, extends from the seventeenth the thirteenth century. This found revival its impulse literary religious indeed the awakening.</p>
+<p>appropriate call poets their most characteristic, this period psalmists, because work most their consisted short certainly popular, abhangs, which utterances, called express usually lyrical</p>
+<p>All those religious longing or describe religious experience. whose work is represented in this volume were Vaisnavites, whose adherents the bhakti while members, sect, they are to be found at many different periods and in many and while different they worshipped districts</p>
+<p>India, to reach God in seeking united variety of deities, are</p>
+<p>Most of these saints the path of bhakti, or loving devotion. were at the same time, the tradition, ardent according</p>
+<p>How of Vithoba of Pandharpur. devotees the shrine this god became the of bhakti worship in the high place Maratha country we cannot now sufficient tell. say that around it and</p>
+<p>Vitthal, whose</p>
+<p>Vithoba its god, name is believed by some scholars corruption Visnu and who is identified with Krisna, has gathered for many centuries the devotion company great worshippers, who come there on pilgrimage singing songs saints who in their lives centuries ago</p>
+<p>Those praise. had been devoted to the god still borne are palankins, in which are placed models of their holy footprints, to the presence of Vithoba in this village on the river Bhima.</p>
+<p>On Bhima's banks all gladness abode of</p>
+<p>Pandhari, bliss.</p>
+<p>of many This that re-echoed is the refrain song the choirs of singers that journey with eager expectation year by year, to this Deccan village to look upon the face of the god.</p>
+<p>There is little outwardly to distinguish the worship a hundred this shrine from others throughout the that</p>
+<p>The image is rudely fashioned and has no land.</p>
+<p>grace of</p>
+<p>The worship is that which is commonly performed form.</p>
+<p>What gives in any Hindu temple.</p>
+<p>chardistinctive its klrtans and bhajans is the song-services, the acter special that are conducted for pilgrims, and the instruction which their deep religious emotion finds its fullest utterance. Great numbers of pilgrims sit for hours at Pandharpur and the other village centres of the cult, listening to the exhortations of some famous preacher or Haridas, who bases his discourse upon verses from such poet-saints as Jnandev</p>
+<p>Tukaram.</p>
+<p>With Ekanath the teaching skilfully</p>
+<p>These combined the klrtans have choir.</p>
+<p>singing profound emotional effect upon the multitudes gathered in</p>
+<p>The songs of the old eager expectation at the holy place. saints awaken, and in some degree satisfy, the deep desires also groups will gather for what their hearts.</p>
+<p>are called bhajans, when there is no preaching but conthey for hours singing those songs of longing and tinue often of ecstacy.</p>
+<p>It would be easy to show that religious and intelthis of a movement lectual awakening was part widely spread is, however, only with the Maratha</p>
+<p>India. throughout poet saints that we are here concerned.</p>
+<p>influence its all strata of society this movement, in the opinion upon Mr. M. G. Ranade, was far more powerful than the corresponding movement northern and eastern</p>
+<p>Cer-</p>
+<p>India.</p>
+<p>leaders were drawn from class, from the every tainly its</p>
+<p>" Roughly speaking,"</p>
+<p>says Mr. highest to the humblest.</p>
+<p>" we may Ranade in his Rise of the Maratha Power, state</p>
+<p>Maharastra the that the revival history religious hundred years, and covers a period nearly five during this period some fifty saints and prophets flourished in this land who left their mark upon the country and its people. A few saints were women, a few were Muhamof these</p>
+<p>See frontispiece. madan of them were converts</p>
+<p>Hinduism, nearly half Brahmans, while there were the other representatives from among the other half castes, Marathas, kunbis, all tailors, gardeners, potters, goldsmiths, repentant prostitutes,</p>
+<p>Mahars. "</p>
+<p>From and girls, even the out-caste the slave some account these as well traditional saints, poems, we from voluminous can a study form their some the character remarkable conception this movement.</p>
+<p>The earliest of them all, a dimly discerned but powera Brahman, named Jnanesvar, whose chief ful figure, work, the Jndnesvan, can be dated with certainty, having</p>
+<p>" Jnane6var's influbeen completed in the year A.D. 1290.</p>
+<p>" has been ence," says Mr.</p>
+<p>greater than that of</p>
+<p>Ranade, any other Maratha sadhu except Tukaram.</p>
+<p>(saint) Jnanesvar the tendencies our appeals pantheistic</p>
+<p>Tukaram charm while the and people's intellect, Namdev lies in their appeal to the heart and in the subjective truth of the experiences felt by them in common with all who are religious by nature." To the common people the author of the Jndnesvan is little more than the shadow is a name linked with a great name, but that that Tukaram in the songs that go on they sing they pilthe shrine</p>
+<p>Pandharpur.</p>
+<p>they go they grimage chant two names names the the chief chorus, faith, "</p>
+<p>Jiianoba, Tukaram their</p>
+<p>Jnanoba, prophets Tukaram."</p>
+<p>These two, the one in the thirteenth and the may, with other the seventeenth</p>
+<p>Namdev, century, whom we may them place between the fourteenth century, be taken as representative in their life and in their influence of the whole of this social and religious quicken-</p>
+<p>From</p>
+<p>Maratha the the traditional country. ing accounts even these of these saints though are largely legendary and as well as from the specimens unreliable of their voluminous poems that are translated here, we may be able to form some conception of the character of this remarkable movement.</p>
+<p>The life of Jiiane&amp;var is surrounded by many obscurities. Much controversy has centred round the question whether really two JnaneSvars, the one the author there were not of the Jndnesvari and the Amrit Anubhav of them both poems character the philosophical theological other the author of abhahgs or short lyrics, the utterances a much</p>
+<p>The more and popular personal religion.</p>
+<p>is one which cannot be here, but question investigated were must admitted that the that there hypothesis really two of the name resolves some difficulties which the</p>
+<p>If, however, we traditional history undoubtedly presents. accept the traditional account, this Brahman poet belonged</p>
+<p>Poona.</p>
+<p>His twelve miles north</p>
+<p>Alandl, village father had come there when on pilgrimage and had married a woman resumed the his place, but, presently,</p>
+<p>He spent some and proceeded</p>
+<p>Benares. wandering, timethere under the instruction of aguru, orspiritual teacher, in defiance of religious law and but presently the sannyasl, usage, resumed duties and returned his family to Alandl.</p>
+<p>him, but when Three sons and a daughter were born was known was conduct this grave irregularity</p>
+<p>The persecution excommunicated.</p>
+<p>that he and his wife to commit endure them had have caused said but the their inheritance trouble passed suicide, who much hands suffered the the children, Brahmans.</p>
+<p>Nivrittinath, who was</p>
+<p>Jnanesvar's two the brothers, and and the eldest</p>
+<p>Sopandev, his family, sister, to have Muktabal, are said been, like himself, saints all</p>
+<p>Some and poets.</p>
+<p>have been of the legendary that tales down handed furnish the with indications conflict and orthodoxy, which Brahmanical authority evidently centred around these "</p>
+<p>sannyasVs children."</p>
+<p>Jnanesvar confounded</p>
+<p>Brahman have said his persecutors buffalo recite the Vedas, though these are causing that the twice-born may read.</p>
+<p>only scriptures alleged, on another occasion, to have gone riding on a wall to meet a famous Brahman yogi and miracle-worker, who, to impress young heretics, was approaching him riding on a tiger with a snake for a whip.</p>
+<p>The work upon which Jnanesvar's fame rests chiefly is the Jnanesvari, a free and copious paraphrase in Marathi</p>
+<p>The seven hundred slokas of verse of the Bhagavadgita. the</p>
+<p>Gita here ten thousand are expanded into verses. This poem forms, perhaps, the most important work in all literature, and MarathI a unique has exercised influence both upon the thought and upon the language of Maha-</p>
+<p>The fact that Jnanesvar used the people's language rastra. to convey thoughts hitherto concealed</p>
+<p>Sanskrit and reserved for the learned, was itself an indication that a</p>
+<p>What he did for MarathI new religious spirit was abroad.</p>
+<p>to what Dante has been compared did for</p>
+<p>Italian. loved the " national MarathI speech," and showed how could convey sweet sounds and " clear thoughts like moonlight," and how in verse "lotus flowers his spring</p>
+<p>" All the weight and such abundance."</p>
+<p>that distinction the Marathi language possesses," says Mr. M. G. Ranade,</p>
+<p>. To realize the depth of meaning it owes to Jnanesvar.</p>
+<p>one must contained that the the language study JndneSvari."</p>
+<p>The tradition affirms that Jnanesvar, like most the bhakti, was of Vithoba Marathi school devotee find no mention strange, therefore, to Pandharpur.</p>
+<p>this god either the Jndnesvarl, or other his philoit may have sophical poem, the Amrit Anubhav.</p>
+<p>Perhaps later poet of the same name who been another and is the author of these shorter songs or psalms, and who is linked in the legend with the next notable saint of the succession.</p>
+<p>is Namdev, the author of many simple and passionate This of an ardent lyrics that give expression varying phases</p>
+<p>The language devotion the god</p>
+<p>Pandharpur.</p>
+<p>is much more modern than Namdev's verses of the that JndneSvari, so that, though the tradition gives date his</p>
+<p>1270 from</p>
+<p>1350, the that are</p>
+<p>Sir probabilities Bhandarkar placing him a century later.</p>
+<p>right was born in a village near Karhad, in the Satara</p>
+<p>District. How it came about that Namdev's heart turned with such somewhat</p>
+<p>Vithoba adoration obscure. passionate According to one account he bore, like many other saints,</p>
+<p>The first word his infancy the marks of sainthood. from he spoke was " Sri Vitthal "</p>
+<p>; he learned nothing at school, for he cared for nothing but ktrtans</p>
+<p>(services song). That is one way in which saints are made, but another the way of conversion, and there seems to be more authority for the story that Namdev was converted from an evil life</p>
+<p>Vithoba.</p>
+<p>Several among others service abhahgs one to be wife career said his refer early to a sudden end lawlessness brought contrition his the tears shed by a woman whom had made a widow.</p>
+<p>his own he would his remorse have taken in the life temple of Nagnath, but he found comfort and forgiveness when he sought instead the presence of the more gracious day onward Vithoba, and from he gave himself with that complete devotion to the worship of this god.</p>
+<p>The in Namdev's chief interest lies religious life tracing a change or development in his thought which his</p>
+<p>At first he is the purely emotional bhakta, abhangs reveal. all tears and cries and raptures.</p>
+<p>Later in life, however, his he seems experience which have through passed greatly altered his outlook on the world.</p>
+<p>In the first stage of his experience Vithoba of Pandharl is the sole object of himself away from he can his devotion the scarcely tear later period Vithoba has his temple. precincts become for him no more a symbol of the supreme than soul that pervades the universe.</p>
+<p>a bhakta, but still is no longer visited had by the of passion that gusts</p>
+<p>An attitude of spiritual indifference once shaken his soul. is now his supreme rests upon attainment.</p>
+<p>His faith universe, which blunts of the philosophical interpretation sensations which him and the harassed formerly brings</p>
+<p>This not least him, peace, change, passivity.</p>
+<p>his abhangs, which have reflected growth, not, course, come down historical setting their the order of their composition.</p>
+<p>One of the members of Namdev's household has also a place among the Maratha poet saints.</p>
+<p>This udra woman, named Janabai, who, according to the story, became a domestic slave of the poet because her admiration</p>
+<p>She spent her whole life in service and his devotion.</p>
+<p>his</p>
+<p>The god is declared in the legend to have been Vithoba's.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">1</a></sup> constantly in her company, grinding corn for her, drawing water, helping her to wash the clothes.</p>
+<p>It is not always clear, however, whether the abhaiigs do not describe, not really of communion, but personal recognition relationship</p>
+<p>Whe of the divine immanence she all things.</p>
+<p>says that, " in of contemplation the inner shrine</p>
+<p>Pandurafig comes to meet us and clasps us to his breast,"</p>
+<p>is difficult she not believe that experience describing</p>
+<p>But when she the spiritual fellowship.</p>
+<p>says, referring household occupations, this our game,</p>
+<p>Grinding, pounding</p>
+<p>Burn we up all sin and shame, here more than of advaita there doctrine.</p>
+<p>suspicion the maya, the " She sport," of life and is reaching beyond its duties to an identity with Brahman beyond the distinc-</p>
+<p>This tion of good and unveiled another evil.</p>
+<p>fully</p>
+<p>1 which, after expressing a feeling that all the has abhaiig, that appearance comradeship being parallel daily which have with</p>
+<p>Christ</p>
+<p>Christian ever saints sought, as no more than a metaconclusion betrays itself its physical affirmation of identity with the All.</p>
+<p>The new knowledge that he attained and the changed it brought to him are expressed outlook that in his prayer</p>
+<p>" Let me see thy face with my to Vithoba:</p>
+<p>eyes every-</p>
+<p>He has all creatures be my friends." where and let not is no longer with the simpliceased to follow bhakti, but</p>
+<p>Far more to empty than city of his early difficult love.</p>
+<p>is " the bhakti of KeSav," for the sea or to measure the sky all sense of "</p>
+<p>" thou " shall utterly and it requires that</p>
+<p>" Ah, God, a single atom is huge of distinction disappear. as Mount Meru."</p>
+<p>the bhakta must that also realize God there must be no love of the flesh, all creatures is in</p>
+<p>He must pass beyond no attachment to the things of sense. good and evil, beyond love and hate, beyond all storms and is now the</p>
+<p>Vithoba tempests into the quiet of passivity. one real God to him, but not in the sense, formerly all other gods are false and that had thought, that he dare them only on but of Vithoba. not look the upon idol</p>
+<p>No. XXIV, on pp. 49f. He is the sole-existent Brahman with " thousands of worlds</p>
+<p>Namdev's denunciations of idolatry in in every hair."</p>
+<p>his abhahgs may be as much inspired the contempt of the that Muhammadanphilosopher as by the theistic temper ism was beginning at this time to introduce to India.</p>
+<p>Not denounce does however, like only, and, idolatry</p>
+<p>He brushes aside, Jnanevar, the gross, popular worships.</p>
+<p>he come in a fashion that would had hardly possible under the influence of the author the</p>
+<p>Jnanes'carl, the the sacred not authority study scriptures.</p>
+<p>" needless the Vedas,"</p>
+<p>instruction.</p>
+<p>scriptural says, Repeat the praises of the Name."</p>
+<p>Namdev obtained samadhi at the age of eighty, and of Vithoba buried the door the temple great</p>
+<p>Whoever enters look upon the Pandharpur.</p>
+<p>face the god, to whom he rendered such intense devotion, must</p>
+<p>Thus place where the the saint buried. step across lies remains stone the were, stepping still, presence of Vithoba.</p>
+<p>But</p>
+<p>Maratha bhaktas the the the all greatest popular estimation, certainly the widest in the extent</p>
+<p>He was is Tukaram.</p>
+<p>a contemporary his influence, the Maratha national hero, Sivaji, and it can scarcely be the work that questioned accomplished that, common means drawing together religious of the community, he contributed enthusiasm classes all a Maratha kingdom to the formation under that leader of resist with sufficiently strong and united success the</p>
+<p>The power the</p>
+<p>Mogul</p>
+<p>Empire.</p>
+<p>his popularity verses has continued undiminished to-day, and until they are so widely known among of Marathas that classes all many of them have almost come the vogue and have</p>
+<p>They are more familiar throughout authority of proverbs.</p>
+<p>in Scotland " the psalms of Maharastra than are (or were)</p>
+<p>Not only are they prized David or the songs of Burns." by the most illiterate worshipper of Vithoba as the "Veda"</p>
+<p>but the their furnish they portion large sect,</p>
+<p>Samaj, while some psalmody of the reforming Prarthana as M. G. Ranade of the greatest of modern Indians, such and</p>
+<p>R. G. Bhandarkar, have found in them, perhaps</p>
+<p>Sir more than the ancient nourishment for scriptures, their own religious life.</p>
+<p>Tukaram was grain-seller and was</p>
+<p>Sudra born at Dehu, 1608 a village about eighteen miles north-west</p>
+<p>Poona.</p>
+<p>had inherited interest the god, least seven generations had Vithoba, for his family for at been devout worshippers and had the god regularly</p>
+<p>One his abhangs shrine visited</p>
+<p>Pandharpur.</p>
+<p>he was drawn gives an account by which the process from occupation with the world lay hold his heart of the of Vithoba."</p>
+<p>gives us a glimpse of one of feet those periods of famine that must have been frequent and</p>
+<p>It brought him, he says, to poverty terrible in these days.</p>
+<p>One of and shame and sorrow.</p>
+<p>his two wives perished, and her dying</p>
+<p>This lets us hear cry, "Food, food."</p>
+<p>been what made have him experience appears give himself with complete devotion to the service of the god. In another abhang he tells us how a "</p>
+<p>" came king of gurus to him in a dream, and, giving him the mantra or sacred formula, " Ram, Krisna, Hari," pointed him to "the ship of Pandurang."</p>
+<p>This mysterious teacher is called Babajl, and he was of the of Raghav Caitanya and line spiritual</p>
+<p>This may possibly indicate that Tukaram Kesav Caitanya. came at some time under the influence of teachers belonging to the Vaisnavite sect founded by Caitanya in Bengal at the beginning of the sixteenth century.</p>
+<p>The a man of Tukaram shows story possessing much charm</p>
+<p>His character.</p>
+<p>unworldly occupation as in the case of Namdev, with religion a cause is, indeed, can</p>
+<p>His children bitter wife.</p>
+<p>complaint his get</p>
+<p>There nothing to eat for their father lives at the temple.</p>
+<p>how many unworldliness, such the are tales his in this respect one of the compassion of the saint kin for " his little sisters, the birds," made St. Francis of Assisi him allow them to have their will of the grain the corn the farmer who fields that he was placed in charge of by</p>
+<p>Another story tells how the birds, recognizowned them. ing him as "a friend the world," perched all fearlessly</p>
+<p>He does upon him the temple not appear court. have gone on pilgrimage, reckoning such religious practices of men for the making as of no value</p>
+<p>Jnanesvar better. also had condemned them, but said, nevertheless, as have conformed matter have the seen, to this custom. established</p>
+<p>According familiar story, Tukaram refused to travel to Benares, but gave those who would him them were and have there going join unripe gourd, bidding them dip waters of the sacred it in it would become sweet the Ganges and see if thereby taste.</p>
+<p>suffered much</p>
+<p>Tukaram have said persecution from Brahmans, who saw</p>
+<p>Sudra's this popularity teacher their infringement religious prerogative.</p>
+<p>a command Their opposition is said to have culminated in to him to cast his poems river Indrayani, on into the the</p>
+<p>Dehu of which bank obeyed, but stands.</p>
+<p>his god them and from intervened saved destruction. himself Another story, which doubtful authenappears and may have been invented the exalt poet, ticity the humble vain saint represents</p>
+<p>Sivajl inviting of Tukaram, as court, and even, under the visit his spell proposing himself to quit his kingdom and give himself up</p>
+<p>Tukaram life of contemplation.</p>
+<p>have believed to a been miraculously translated to Vaikuntha the heaven Visnu in the year 1649.</p>
+<p>Several early manuscripts of his have the statement noted poems, however, simply them that in that year on a certain day he "disappeared," or,</p>
+<p>" he set according to one of them, out for holy place."</p>
+<p>The most authoritative collection of Tukaram's abhaiigs these poems.</p>
+<p>This contains over 4,600 far short, however, of the number is credited with that having</p>
+<p>Namdev is said to have enjoined upon him composed. a dream to produce enough the realize earlier poet's hundred ambition that the world should crores possess</p>
+<p>As a matter of fact, many even of or one billion abhangs. those that are attributed to him are forall probability geries for which popularity and authority have been sought by the help of a great name.</p>
+<p>This, no doubt, has helped to make more the inconsistencies bewildering still thought that appear in Tukaram's work, as in all the work</p>
+<p>Nor of these far from or systematic thinkers.</p>
+<p>are logical</p>
+<p>Any the poems order.</p>
+<p>arranged any chronological attempt to trace a process of development the religious ideas they present must accordingly be largely conjectural. As a matter so many other Hindu teachers fact, like</p>
+<p>Upanisads, Tukaram from the days of the the risis claimed and various schools theists religious as an adherent pantheistic monists their views. explain his inconsistency, however, is perhaps sufficient to say that he was a poet and that he was a Hindu.</p>
+<p>When we turn to consider the character of the teachthat by work ing of these poet-saints and of the influence and so widely popular exerted exert, the they still first inconsistency, which difficulty that presents itself is this</p>
+<p>No doubt written upon their work.</p>
+<p>the page every they were</p>
+<p>Hindus and that fact therefore inheritors blood and the their thought their texture that is as much Hinduism which a temperament, spirit, mental their adjustment system, goes far explain what appear to life and irreconcilable explanations</p>
+<p>Advaita and bhakti not are destiny.</p>
+<p>(non-duality) much, we may say, contradictory theories of the universe as varying moods of the Hindu mind.</p>
+<p>Certainly bhakti</p>
+<p>It was measure was mood.</p>
+<p>the other half large heart which advaita, a reaction of the soul, a feast of that advaita had starved.</p>
+<p>is the deliberate choice, after long of God loneliness, of the companionship and the saints;</p>
+<p>bareness and after intellectual song after silence,</p>
+<p>And austerity, of the colours yet, berich affection. cause and reaction not the reasoned result is apt to lapse back to what it has rebelled development, is not intellectually convinced.</p>
+<p>represents against.</p>
+<p>the man part most and a part only of that the liable his emotional</p>
+<p>Advaita is equally partial, fluctuations life.</p>
+<p>that mark and hence, perhaps, the oscillations to and fro</p>
+<p>It would their thinking.</p>
+<p>labour to reduce foolish</p>
+<p>The bhakta has his their teaching to logical consistency.</p>
+<p>exaltation when of warmth and the seasons supreme fellowship with the god have his devotion bliss and conscious while other times his love, colder mood is content the follow philosophic</p>
+<p>But</p>
+<p>Nirvana and that leads path nothingness.</p>
+<p>this movement the value and lie its significance human and the claims the affirmation heart moral and from the religious consequences that follow</p>
+<p>These are the elements that affirmation.</p>
+<p>that gave it to make an appeal so far reachits power and enabled if we may say so, a splendid ing and so profound.</p>
+<p>It was, effort of the Hindu soul to break the bondage under which it had lain so long.</p>
+<p>its long sleep, and</p>
+<p>It at least stirred in its drowsy eyes towards the dawn. turned</p>
+<p>If there was in it this rebel spirit, then there was tyranny within Hinduism that would so challenge it as the dominance and caste.</p>
+<p>powerful long-established fervent spirit of devotion is inevitably democratic, just as a is a way reserved "way of knowledge"</p>
+<p>for an intellectual while ceremonial the strengthens minority religion</p>
+<p>The heart and its power and the pride of a priestly order. emotions are much the same in all men, high or low, and the road to God along which the the way affections lead is an open road.</p>
+<p>is accordingly to be expected that the bhakti movement, it was earnest and in so far as sincere, oppose Brahman would pretentions and caste contempt. We find this to have been in large measure the case.</p>
+<p>The of Caitanya admitted ranks even Sudras and sect its Muhammadans and they are said to sing of the saint him-</p>
+<p>Bengal: "Come the godman who does see not self</p>
+<p>Kablr been have himself by believe in caste."</p>
+<p>said</p>
+<p>Muhammadan who succeeded birth strategy number</p>
+<p>Ramananda's admission the obtaining</p>
+<p>The Maratha were all castes, from saints disciples.</p>
+<p>The stories that are told of them, Brahmans to out-castes.</p>
+<p>with continual reveal mingled legend they are, see the against story struggle injustice.</p>
+<p>saint's own experience and Jnanesvar's the parents and seems and that brothers his sisters. Jnanesvar may have been the centre of a struggle between the old orthodoxy, entrenched within caste its privileges to magic and and buttressed claims the powers, its new and more living and faith.</p>
+<p>see indispiritual same cations the the case conflict nearly one</p>
+<p>Jnanesvar's successors the bhakti line. every There is evidence, too, both in the traditions of Namdev's life and in his verses, that as a Sudra he had to face Brahman contempt, but was sustained by the sympathy of Vithoba.</p>
+<p>too, who lived towards</p>
+<p>Paithan the Ekanath, close the sixteenth century and was himself a Desasth Brahman, continued the struggle and opposed caste both by precept and example.</p>
+<p>As a consequence he have been said his poems out-casted and publicly thrown the into river</p>
+<p>Tukaram, as we have seen, was punished in the Godaveri. same way, according to story, and he certainly had to the endure much petty persecution because of his denunciation of caste-exclusiveness.</p>
+<p>Again, another of the saints a member Pandharpur was out-caste community the</p>
+<p>Coka</p>
+<p>Mahars.</p>
+<p>This whose samddhi man,</p>
+<p>Mela, is opposite to the entrance to the great temple (memorial) of Vithoba, once, said, crossed the threshold of the was temple and out cast for his impiety.</p>
+<p>pled excuse that he been borne had divinely created resist, and could not impulse that reproached his enemies words and harshness for their pathetic</p>
+<p>On another occasion Vithoba himself contempt.</p>
+<p>said to have helped him to carry off the a cow, that carcass being one of the out-caste this perquisites permitted</p>
+<p>These of what was, are some community.</p>
+<p>indications we may continuous throughout conjecture, struggle of Brahman this whole period between the divisive forces exclusiveness and the sense of kinship and that the unity new religion of faith and fellowship with God inspired.</p>
+<p>The message of these poets was opposed gross it frequently denounced immorality and idolatry superstiit was generally sincere and earnest and spiritual. tion doubt have be added there are that qualifications if we each of these statements misunderare avoid</p>
+<p>Most of these saints were worshippers the standing. idol, Vithoba, but they distinguished between their attitude to this god and that of the superstitious multitude.</p>
+<p>A stone with red-lead painted o'er</p>
+<p>Brats and women bow before. When Tukaram says this he implies that he and those like him looked beyond the standing on the idol</p>
+<p>Vithoba, him often describes something brick,"</p>
+<p>So Namdev greater that the idol symbolized and signified.</p>
+<p>" No guru can show me repeatedly denounces idolatry. God</p>
+<p>\: wherever are stone gods there painted red. How can a stone god speak</p>
+<p>When ever utter will</p>
+<p>' God</p>
+<p>My mind is weary of those who say, speech ?</p>
+<p>god.'</p>
+<p>' Worship Everywhere stone.'</p>
+<p>go they say, God whom Nama beholds in his heart.</p>
+<p>Nama will never will make</p>
+<p>Krisna."</p>
+<p>They forsake the feet also terms with the impure and degrading worships that they</p>
+<p>The evil cult of Khandoba, the greedy see around them.</p>
+<p>the magic mendicant, the formal and hypocritical priest, all these they deal with in much the same fashion worker, as did Luther and Erasmus with their counterparts the Christian Church of Europe.</p>
+<p>As theists the Maratha psalmists oppose what a South Indian follower of bhakti calls "the haughty Vedant creed."</p>
+<p>that the "way of knowledge" Sometimes they admit the way higher than faith, but the that heart has its reasons, to which they feel they must give heed.</p>
+<p>Sometimes their way further, and claim the they highest. Tukaram in one describes how those who his poems of Brahma knowledge and had chosen the path looked forward to deliverance from re-birth and to final absorption turn back under his guidance to the bondage of life, because it they can experience a fellowship with God of which with</p>
+<p>He does not wish to they can have conscious experience.</p>
+<p>" like the of Brahman, be merged the unconsciousness dew drop in the silent sea."</p>
+<p>This goal, that fascinates</p>
+<p>Brahman the wearied with the sorrows philosopher charm him.</p>
+<p>is an has existence, for</p>
+<p>Perhaps this new had indication that interest the for life gained people of that age, with the awakening of some sense brotherhood among men and some there was that hope love for them in the heart of God.</p>
+<p>They want to know,<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">2</a></sup> They do not desire even the joys of heaven.</p>
+<p>Best of all seems to them to be to remain on earth, in the fellowship of the saints, singing the praises of the god of their devotion. Jnanesvar in one passage describes such a bhakta and his</p>
+<p>Tukaram supreme desire.</p>
+<p>emphatic his less that means rejection of a union and unconsciousness end to the joy of serving and praising</p>
+<p>Master:</p>
+<p>divine his " Adi' a it," he says, "contents me not."</p>
+<p>as we have</p>
+<p>But in the case of every one of these poets, ambiguity when and there hesitation seen, they these</p>
+<p>"Knowledge"</p>
+<p>and compare blessednesses.</p>
+<p>rival Brahman that even Tukaram have</p>
+<p>India prestige he knows by his own experience cannot forget, though that knowledge is, as he says, lute."</p>
+<p>stringless had</p>
+<p>Christian bhakta before fact, as long declared, " like sounding brass and</p>
+<p>And a clanging cymbal."</p>
+<p>yet, Tukaram can hear what Kablr calls the "unstruck music," and sometimes yields to its subtle fascination.</p>
+<p>"There," says Kablr, who has praised the "</p>
+<p>of affection " with bliss as any Maratha saint, "the whole as rapturous a delight sky is filled with sound, and there that music is made without</p>
+<p>In fact, they all want both to fingers and without strings."'</p>
+<p>The unitive life draws them with have and have not. desire that so many spirits, East and West alike, mystical</p>
+<p>Not in the monism of Sankaracarya, nor in the have felt.</p>
+<p>remain dualism that two, but quite satisfied that transcends and includes both spiritual experience peace to be found.</p>
+<p>For only where the one is twain,</p>
+<p>And where the two are one again</p>
+<p>Will truth no more be sought vain.</p>
+<p>Hence the instability, the raptures and alternate des-</p>
+<p>Love pairs of these, as of other, mystic seekers.</p>
+<p>alone is knowledge but a love that is not a blind too rapture the the contact the solves insoluble problem. embrace," says Jnanesvar, " the two become one naturally "</p>
+<p>they must (Jn. V, 133), but remain one, not subject the vacillations of what is a mere sentiment.</p>
+<p>Sometimes<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">3</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">4</a></sup> they persuade themselves that even the the silence ultimate unity they will be able to hear what one of them, Kablr, calls " the music of the forgetting of sorrows."</p>
+<p>When one reviews the work of these poets it becomes evident that the scope of the thought and the desires they not wide, nor is there rich their express variety is not quite a symphony " on a penny whistle," music.</p>
+<p>it has much simplicity and monotony, but the well and</p>
+<p>George Meredith the freshness sincerity, that suggests when he takes that as the symbol of the love first</p>
+<p>There are of youth and the springtime.</p>
+<p>no organ notes</p>
+<p>The favourite full volume of harmonious sound. here, no form made and most characteristic use this poetic is the abhaiig, a brief utterance of usually group singers</p>
+<p>The from ten true the heart.</p>
+<p>thirty cry lines, poems of Kablr and of Sir Rabindranath Tagore appear to be of much the same character.</p>
+<p>They seem to proceed in cases from some inward most and are experience vivid</p>
+<p>Whether with emotion.</p>
+<p>are longing, or they cries love and devotion, or endeavours utterances of understand and explain life and never merely are destiny, they</p>
+<p>They decorative in their purpose.</p>
+<p>are primarily religious and only secondarily and accidentally works of</p>
+<p>They art.</p>
+<p>meant to be sung, and are psalms not said, inseparable, from doubt music.</p>
+<p>their for full appreciation, to make up the music for occasional helps poverty and but enables bareness thought language, to mount and them soar, and their message also carries more the lodgment hearer's heart.</p>
+<p>surely its They lyrics, and their melancholy music thus true are makes more the many touching simple appeal still of them, of which we might almost say that they "have</p>
+<p>Their most frequently expressed no language but a cry."</p>
+<p>rest upon is that they may reach and the desire breast means God.</p>
+<p>They express this rich longing of comparisons, of which the. most and frequent variety most touching of a child longing mother.</p>
+<p>that for his It is, perhaps, significant that this relationship is used by the Hebrew as a symbol, not of the soul's yearning for saints</p>
+<p>"Can God, but of God's yearning over His children. woman her she should not that sucking forget child, her womb have compassion the son</p>
+<p>Yea, these</p>
+<p>"As one whom may forget, yet will not</p>
+<p>I forget thee." his mother comforteth, so will I comfort you."</p>
+<p>that the Maratha singers is in these cries desire the Hebrew psalmists. come</p>
+<p>It may, perhaps, nearest be maintained with truth that their longing has not the</p>
+<p>Hebrew poetry and characterise that depth urgency depth and urgency that are due to a deeper sense of need. The Hebrew cry is "out</p>
+<p>These Hindu of the depths." saints frequently express a sense of desolation, of weariness in a world of change and sorrow, of loneliness in separation</p>
+<p>" Like the Hebrew irom God.</p>
+<p>They say, even does, for the water-brooks, so panteth my hart panteth as the soul after thee, O God,"</p>
+<p>3 but they can scarcely be said know what he experiences when he goes on say, "All have gone over me." thy waves and</p>
+<p>For billows thy the same reason, while there are fervent professions devotion and while occasional experiences affection, inward bliss in the divine fellowship are described, there not the deep note of gratitude which is often sounded the music of Hebrew psalmists.</p>
+<p>They knew little of such is described in the words, " He an experience as that which brought me up out of an horrible pit, out of the miry clay; and he set my feet upon a rock and established my goings.</p>
+<p>in my mouth. &gt;H And a new song</p>
+<p>The hath put resonant note of thankfulness which in the 103rd throbs of their knowledge.</p>
+<p>They can venture, Psalm outside</p>
+<p>" God these who on the contrary, to love God, say of</p>
+<p>Such an audacity is beyond the reach their debtor now."'</p>
+<p>the Hebrew the</p>
+<p>Christian unless penitent, his and unworthiness overlaid with conscience sin pantheistic speculation as was that of the mediaeval mystic, Eckhart, who says of God, " He can little do without me as I can do without Him."</p>
+<p>is, perhaps, on the whole true to say that the Hindu psalmists give expression to a more purely natural affection,</p>
+<p>Isaiah, XLIX, 15.</p>
+<p>Isaiah, LXVI, 12.</p>
+<p>Ps. XLI1, 1.</p>
+<p>No. LXXXVII, p. 81. one less suffused with moral meaning, than that which we find in the Hebrew psalms.</p>
+<p>They feel in fellowship with God the instinctive as they so often describe satisfaction, it, that a babe feels on his mother's</p>
+<p>Nearness breast. God as water is simply their proper element, fish.</p>
+<p>is a morbid growth in is the case that the sense of sin man's experience, there the truth ground things to justify the feeling of separation on the part sinful man from a holy God and the demand for a mediator, then these Indian saints have found a nearer and a directer way to God the Hebrew and than</p>
+<p>Christian penitents. But, on the other hand, no one can question the claim that the Hebrews, and far more, of course, the Christians, have from their experience the dark described places of God and a more and tender are far aspect gracious</p>
+<p>The</p>
+<p>Hindu more</p>
+<p>His sure love.</p>
+<p>the god aspires towards is capricious in his affection the relation of love is not based on a strong between him and his worshipper his unwavering</p>
+<p>This marks assurance of righteousness.</p>
+<p>between tone difference the profound religious experience of the saints of India and of Judea, a difference formerly was which denotes the that distinction really made between</p>
+<p>There and natural revealed religion. a strength, a depth, an assurance the one spite</p>
+<p>The many tremors that not the other.</p>
+<p>beauty, the pathos, the charm of Hindu here expressed, piety, as consists in the very earthliness and uncertainty of its eager</p>
+<p>Hebrew aspiration in darker depths, has its roots hopes.</p>
+<p>is met by a revelation but assurance, that is, that comes of God's moral the desiring heart majesty as which and</p>
+<p>His well quietness grace, gives which rises to confidence and strength.</p>
+<p>This assurance the New Testament rapture and triumph already prophets of the Old the psalmists and</p>
+<p>Testapresent ment with anything within the richness beyond far the music</p>
+<p>Indian these the compass singers.</p>
+<p>it would same time be untrue not say that there are a certain number of expressions of content and of satisfied affection in their songs, or that they have no experience of</p>
+<p>Examples of such joy and peace in the divine fellowship.</p>
+<p>be found especially among satisfaction are the psalms of Tukaram.</p>
+<p>There are those which other addition respects, have been noted, in which the deep division between the Hindu and Hebrew psalmists reveals itself, hidden as beneath the common need at one that hearts are in God.</p>
+<p>the one conceives their longing to find rest of God a moral Being, beyond everything else being other He not much while more the than still a pervading nature, without defined presence clearly moral their the ideals are characteristics, holy life</p>
+<p>"Who shall ascend into the fundamentally divergent.</p>
+<p>hill of the Lord ? "</p>
+<p>says the Hebrew, "Or who shall stand in his</p>
+<p>He that hath clean hands and a pure heart holy place ? who nor sworn hath not soul unto his lifted vanity walketh and worketh that uprightly deceitfully.</p>
+<p>and heart. ...</p>
+<p>truth speaketh righteousness his is condemned whose eyes a vile person</p>
+<p>; but he honoureth them that fear the Lord.</p>
+<p>that sweareth hurt his</p>
+<p>He that putteth not out his money to and changeth not. usury, nor taketh reward against the innocent.</p>
+<p>that doeth these things shall never be moved. "</p>
+<p>Such passages as these describe an attitude of practical philanthropy; they recognise the supremacy of moral demands and the claims</p>
+<p>The religion of the Hebrew of duty to one's neighbour.</p>
+<p>is, no doubt, predominantly personal and indivipsalmists others and dual, but the needs of others responsibility for</p>
+<p>God is for him are never far from the worshipper's thoughts. the God not merely of the individual worshipper but as the King least the nation.</p>
+<p>is also often recognised over the whole earth, the Judge who will judge the world</p>
+<p>These with and with the righteousness people equity. things belong to a conception of God and of His relations with men from</p>
+<p>Indian that the completely different is one who has reached</p>
+<p>For them the ideal man devotees. a haven of tranquillity.</p>
+<p>No wind of good or ill</p>
+<p>Shall enter there,</p>
+<p>See Nos. LXII, LXIII and LXXXII.</p>
+<p>Ps. XV.</p>
+<p>But peace, supremely still,</p>
+<p>Supremely fair. 1</p>
+<p>He looks with is his supreme quality.</p>
+<p>Equanimity</p>
+<p>" a very courteous Brahman, a dog or an equal mind upon out-caste man "</p>
+<p>His compassion</p>
+<p>(Bhagavadgita, v. 18). measured and controlled, and strong feeling never agitates the man who</p>
+<p>In Tukaram's his soul.</p>
+<p>description "God's own counterfeit " 2 we have the</p>
+<p>Indian ideal best, one but not conscious others duty its very moved it, more urgently passionately discharge concerned with the cultivation temper placid himself than with the wrongs and sorrows of other men.</p>
+<p>is much that There is singularly attractive this picture, especially to those who suffer from fever and the the fret by one who was of modern Western described life. deeply distressed by the futile agitations of our pursuits, we</p>
+<p>Glance and nod and bustle by,</p>
+<p>And never once possess our souls</p>
+<p>Before we die. The surge of all anger and passion be by the</p>
+<p>Indian is to saint most anxiously avoided.</p>
+<p>Thou pervading Brahman art,</p>
+<p>How should anger fill thy heart " Calm is life's crown,"</p>
+<p>Tukaram, contradicting says anticipation Matthew Arnold.</p>
+<p>It follows inevitably from this difference in the ideal the holy life and in the conception of the character of God that the Indian saints have no vision of a world judged</p>
+<p>Their world redeemed.</p>
+<p>narrow and horizon very is their own limited, and their god not the personal god is with them most often as nation's or the world's. mother with her child or a bridegroom with the bride never as a King ruling a people in righteousness, or as</p>
+<p>" the Most High over</p>
+<p>The choice all the earth." Judge, for the Hindu religion seems between lie provincial or village deity, on the one hand, and a Brahman, on the other, whose rule, if it can be called rule, may extend more a No. LXXX,</p>
+<p>1 No. LXXVIII.</p>
+<p>3 No. X.</p>
+<p>p. 79. widely, but extends over an empty and silent land, a "</p>
+<p>wide, grey, lampless, deep, unpeopled world."</p>
+<p>One most between noticeable difference the</p>
+<p>Indian and the Hebrew psalmists is that the former betray scarcely fierce, Hebrew the the a trace revenge, of passion spirit of vindictiveness, the cry for vengeance, that deforms so many of the Biblical psalms.</p>
+<p>There is nothing this</p>
+<p>" Pour Indian sacred poetry to correspond the prayer, not known out thy wrath upon the heathen have that thee, and upon the kingdoms called upon have not that</p>
+<p>Though about the time when these worshippers thy name."</p>
+<p>Muhammadans were</p>
+<p>Vithoba the their sang songs the and their invading breaking gods land, pieces we may many there committing, crime, sure, to God these poems upon for vengeance cry</p>
+<p>Namdev them.</p>
+<p>with these but refers things, has reached indifference anger</p>
+<p>" A god of stone," he says contemptuously, region such matters. " and a worshipper who</p>
+<p>Such gods were is deceived. broken</p>
+<p>Turks.</p>
+<p>threw them the</p>
+<p>They pieces</p>
+<p>No doubt all men know."</p>
+<p>would into the river, they holy man " say to the Muhammadan marauder, soldier who stabbed him have said said</p>
+<p>British</p>
+<p>" And thou, too, art He." in the days of the Mutiny,</p>
+<p>All feelings are diluted and differences, even the difference all and harmonised in a world wrong, are pervaded right to whom impersonal, unmoral spirit, likeness doctrine, we which</p>
+<p>This the attainment.</p>
+<p>highest must remember, is behind even the theism of these saints, whether their hearts the emptying strong passions, justice, whether the desire for vengeance or the desire for desire to punish evil-doers or to save the perishing.</p>
+<p>Occasionally Tukaram's heart, is a very tender it certainly for that human feels and need the claim heart, recognises makes upon him</p>
+<p>Can my heart unmoved be,</p>
+<p>When before my eyes</p>
+<p>I see</p>
+<p>Drowning men ?</p>
+<p>1 No. CII.</p>
+<p>is a rare mood and seldom but this very expressed his</p>
+<p>His own need and his own concerns absorb poems.</p>
+<p>him, is not his business to call down vengeance upon evil and doers or to right the world's injustices.</p>
+<p>difference between</p>
+<p>What, the the essential then, the Hebrew</p>
+<p>Hindu and religious contribution the</p>
+<p>The answer is not to be found in the greater psalmists ? intensity of the desire for God the subtler intellectual insight of the one group of saints the other. something that reaches deeper in what is beyond else a all</p>
+<p>The Hebrew saints and prophets moral universe.</p>
+<p>realised earlier and with a profounder grasp than any other people is only the pure can that heart that see</p>
+<p>God, truly strife "</p>
+<p>that He moral that alone mortal,</p>
+<p>The moral way the revealed. aright progress, purging of the eye of the soul that can see God, is not the dulled and deadened and of the conscience way the heart the emptied contrary, feeling.</p>
+<p>in man reinforcing the power love righteousness and iniquity and by drawing heart towards hate holiness his</p>
+<p>The is brought into any that he divine real fellowship. conscience of the Hebrew far from being psalmist fully his personal enemies reckoned are often enlightened: God's enemies and vendetta divine his private given</p>
+<p>But the Jew is more deeply right than any other sanction. people in building everything ultimate in his universe upon</p>
+<p>"There between and the distinction wrong.</p>
+<p>right is good except a good nothing in the world or out of it that</p>
+<p>The Hebrew saints built all their dreams and hopes will." of God and of the eternal world of " stuff o' the conscience," and for that reason they built what has endured.</p>
+<p>The make of bhakti not indeed saints infrequently moral affirmations that prove them to have had visions this highway of God.</p>
+<p>to the presence this</p>
+<p>Especially</p>
+<p>One couplet of Tukaram.</p>
+<p>has the true his acquired and must a proverb among have familiarity of</p>
+<p>Marathas, them many and lesson taught sincerity straightforwardness.</p>
+<p>He whose words and acts agree,</p>
+<p>Let his footsteps praised be.</p>
+<p>in which</p>
+<p>Still more another passage striking describes the heart to which God makes Himself known:</p>
+<p>calm</p>
+<p>God's that patience, dwelling-place." Pity, There is, no doubt, more breadth and as well exaltation, of human and sense the profounder sin alienation it brings, in the Hebrew prophet's declaration, "Thus that saith the high and lofty One that inhabiteth eternity,whose name</p>
+<p>I dwell in the high and with is Holy.</p>
+<p>holy place, him also who humble is of a contrite and revive spirit, humble and the the the spirit of revive heart the</p>
+<p>For he knows, as Tukaram scarcely does, contrite one." that " the s?crifices of God are a broken heart."</p>
+<p>is the sinful man tears of penitence, through whose veil alone discerns the face of God.</p>
+<p>Isaiah LVII, 15.</p>
+<p>NOTE</p>
+<p>THE cases due</p>
+<p><em>Scan pages 21–43 of the <a href="https://archive.org/details/psalmsofmarathas00macniala">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p26-1">
+<p>There is curious confirmation of</p>
+<p>the</p>
+<p>discovered</p>
+<p>this</p>
+<p>recently and very early book</p>
+<p>Llld Caritra, a scripture of the</p>
+<p>sect of</p>
+<p>interesting Manbhaus&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>the bliss</p>
+<p>as JnaneSvar says</p>
+<p>affection."</p>
+<p>(Jfi. VI, 113),</p>
+<p>See No. LXXXVII.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>No. LVI.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>Tagore's Hundred Poems of Kabir. p. 22.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="note.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
