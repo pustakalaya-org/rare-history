@@ -1,0 +1,671 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-gri-33125010769012-text/architecture.html">
+<link rel="prev" href="geographical-and-historical.html">
+<link rel="next" href="anahilavada-pattana-or-patan.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ARCHITECTURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-architecture" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ARCHITECTURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The architectural antiquities of northern Gujarat (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="architectural-antiquities-of-northern-gujarat.html" class="md-nav__link">
+<span class="md-ellipsis">
+ARCHITECTURAL ANTIQUITIES OF NORTHERN GUJARAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geographical-and-historical.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. GEOGRAPHICAL AND HISTORICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ARCHITECTURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="architecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ARCHITECTURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="anahilavada-pattana-or-patan.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ANAHILAVADA PATTANA OR PATAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jaina-remains-images-temples-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. JAINA REMAINS— IMAGES, TEMPLES, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muhammadan-buildings-at-patan.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MUHAMMADAN BUILDINGS AT PATAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="siddhapur.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIDDHAPUR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modhera.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MODHERA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vadnagar.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VADNAGAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="delmal-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DELMAL, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kambon-solanki-yaghel-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. KAMBON-SOLANKI, YAGHEL, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="munjapur-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MUNJAPUR, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhesvara-and-panchasar.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SANKHESVARA AND PANCHASAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chandravati.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHANDRAVATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sarotra-and-roho.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SAROTRA AND ROHO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sunak.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SUNAK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sunak-kasara.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SUNAK-KASARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kasara-bhiladi-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. KASARA, BHILADI, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sandera-manod.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. SANDERA, MANOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kanoda-motab-gorad-and-virta.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. KANODA, MOTAB, GORAD, AND VIRTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vayad-and-mandwa.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. VAYAD AND MANDWA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="taringa.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TARINGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unsurveyed-remains.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. UNSURVEYED REMAINS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-architecture">Chapter 2: ARCHITECTURE<a class="headerlink" href="#chapter-2-architecture" title="Permanent link">&para;</a></h1>
+<h2 id="21-architecture">2.1 ARCHITECTURE<a class="headerlink" href="#21-architecture" title="Permanent link">&para;</a></h2>
+<p>CHAPTER II. HE style of architecture that prevailed generally in Gujarat, in early times, and J- more especially in . northern Gujar&amp;t and Rajputana was that familiarised to Europeans by the name of the Jain a style, since it has been so largely used by the Jaina sect in both provinces. But, as has been said elsewhere,1 the Jaina architecture, always singularly chaste and elegant, was essentially Hindh; it was that, probably, of the Brahmans first, or rather of the native race and age, hut, in its evolution, it was hound to be modified in details by Jaina tastes and requirements. And the Hindtis, in turn, naturally accepted and copied the stylistic advances of their dissenting countrymen. Hence we might, with almost equal accuracy, designate it either as the Jaina or North-Western Hindu style of architecture. And of the old temples that have come down to us in Gujarat in even ruinous fragments, a large proportion are Brahmanic, — such, for example, as the remains of the Rudra- Mahalaya at Siddhapur, the large temple at Modhera, and others at Kasara, Sunak, &amp;c. to be described further on.</p>
+<p>The Salats or builders appear to have wrought always, as they still do, equally for all sects of Hindus; hut the Jainas, by their habits and occupations must, at all times, have held much of the wealth of the country in their hands ; and from the special merit they believe to be connected with the building of a temple and the dedication of images of their Jinas, Tirtliakaras or Tirthankaras, they were much more given to temple-building than the Hindus. With the &#36;aiva or Vaishnava Hindu, one great shrine wdth its accessories for the clii minor es of the sect was generally sufficient at one place, and the devout gratified their aspirations by gifts and legacies for its upkeep and that of its ritual. With the Jaina, the aim is to found a temple, large or small, at one or other of the great Tirthas or holy places; or, if unable to do this, to dedicate an image or repair a shrine. Besides the Tirthas at Satrunjaya and Girnar in Kathiawad, at Parsvan&amp;tha or Sameta Sikhara in Bengal, at Son agar h or Sonagir near Datia in Central India, at Muklitagiri in the Betui district of the Central Provinces, Sravana Belgola in Maisur, Abb and Sachor in Rajputana,2 &amp; c., they have temples for worship in most of the towns wdiere there are any considerable numbers of their sect. Becoming the greatest temple builders in Western India, they had also, in their keeping at least, the old works on civil and religious architecture, such as the Prdsada-manclala , Rdja-vallabha , &amp; c., wdiich they have preserved in their temple libraries, where they are jealously locked up in huge chests. The modern Salats owe their knowdedge indirectly to these, of which they possess rough Gujarati<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">1</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">2</a></sup> abstracts, for their guidance; but they have also the teaching of certain Jaina professors and the traditions handed down from father to son. They are said to be, as a rule, however, somewhat jealous of the secrets of their guild.</p>
+<p>The architectural style of Gujarat is largely identical with that of the Hema dpanti temples of the Dekhan, and, as indicated long ago by Mr. Fergusson, has a close connection with that of the shrines erected by the Chalukyan kings m the Kanarese districts.2 Gujarat is now the only district in Western India where the architecture of the past is still, to some extent, a living art, and where the early traditions of the craft have been handed down to the present day. In the Dekhan and Kanarese districts this is not so ; there the art has died entirely out, and in its place has been substituted a style of work in brick and plaster— a mixture chiefly of Muhammadan and Hindu elements — perhaps not altogether wanting in the picturesque, but wholly deficient in that decision and refinement of design that characterises the older work.</p>
+<p>But even in Gujarat, where the men have the Slip a Sastra treatises, the style has become debased and compares unfavourably with the purer style of earlier and better days. How far this may be due to the fact that the Salats are ignorant of Sanskrit, and possess only rough and untrustworthy abstracts or versions of the original works, would be difficult to estimate. Some of the X ati professors of the art may read and understand the original works, but they content themselves with instructing a few pupils in the technicalities and canons of the science ; and, not being builders themselves, they take no more concern in the matter, whilst in practice their rules are apathetically set aside. A further cause for this is the loss of interest in the old mechanical and artificial rules, which are really at variance with the progress of a living and growing art. Like the analogous rules of the mediaeval architects of Europe, they had their use in preventing ignorant builders from violating all ideals of proportion, whether in plan or profile, but the man of genius and taste did not trammel himself much with their conventional details. In modern India, however, the old rules have not led up to development in art. Muslim oppression suppressed the building of fine temples among Hindus, and induced a loss of architectural taste and a consequent degradation of the art, which now concerns itself little, if at all, with canons of relative proportions. The most paltry structures decked out with paint and tinsel satisfy the tastes of the people. Some recent structures are, however, to be met with, on which great labour and expense have been lavished, which, but for some glaring inconsistency or bad taste displayed somewhere, might bear comparison with the structures of early times.</p>
+<p>Some may think that a return to the old lines might still be attainable in Gujarat by means of schools superintended by some of the best Yati professors, who should adhere to the rules and principles laid down in their treatises, insisting on their being carried out as far as possible in practice, exemplifying their use from the ancient monuments, and excluding all Western ideas. But, in attempting to resuscitate an antiquated style, if such were practicable, what would be the</p>
+<p>Personally I found them very ready to communicate their information and methods of design. — J. B.</p>
+<p>On the Study of Indian Architecture , 1867. ultimate gain ? To revive the dead past is not in the true line of progress any more than servilely to copy what is most recent. The old SSilpa Sastrcis are well worth study in order that we may intelligently and correctly understand the old methods and the structural remains of ancient works.1 They have a place in the history of Indian architecture, as Vitruvius has in Western art, but they would be poor guides for modern structures. Yet the intelligent study of these works would be. of immense service to a Hindu builder who was able to assimilate improved methods and principles of design.</p>
+<p>These architectural Sastras are somewhat difficult to understand because the descriptions are couched in condensed metrical verses, and technical terms for parts of a structure carry meanings so different from their signification in usual parlance: thus jahgh (Sans., janghd , “the shank”) usually means “the thigh,” but is applied to a broad band of sculpture above the basement — pitha or upastambha.</p>
+<p>These works commence with the directions for the selection and preparation of the ground and the foundation of the structure, and then pass on to the base¬ ment or pitha , the mandovara or walls, and finally to the spire or sikhara , giving the proportions or measurements for each part in succession. And as vernacular or Sanskrit terms2 are used, for want of exactly synonymous English ones, in describing the details of temples, it may be necessary to define those in most frequent use.</p>
+<p>The gaj or hasta is the standard of measurement employed, and is about 23 J English inches (59 centimetres),3 and is divided into 24 ahgula or inches.</p>
+<p>Prdsada though generally meaning a four-sided building, such as a palace, mansion, temple, a tower or a terrace, is applied — at least in one sense — to the shrine of a temple when that is taken as a unit in the classification of temples by dimensions. Thus temples whose shrines measure outside from corner to corner, 3, 4, 10 gaj, &amp;c. are styled three gaj, four gaj, ten gaj temples, &amp;c. In plan, as may be seen in the plates of this volume, there are several varieties of these shrines or prdsadas , the most elaborate being generally what are called ashtabhadra or eight-faced. They approach very much to the star-shaped plans of the Chalukyan temples, formed by laying two squares over each other at angles of 45 degrees to form a plan with eight points, and four at half that angle to produce one of sixteen angles.4 The faces of the vimdna or shrine on the back and sides (Plate LXXXII) are each called a bhadra or ornament-panel. Between the bhadra at the back and each<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">3</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">4</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">5</a></sup><sup id="fnref:p41-4"><a class="footnote-ref" href="#fn:p41-4">6</a></sup><sup id="fnref:p41-5"><a class="footnote-ref" href="#fn:p41-5">7</a></sup> pratiratha. In the recesses between these corners are sometimes smaller projections, each of which is called a nandi, but in place of these we have often narrow slits or channels called pdnithara (Guj.) or jalantliara. These appear in the plan of the Kasara temple (Plate LXXXVIII, 1). The presence of the extra corners -pratiratha and uparatha — depends on the size of the shrine and the elaborateness of its plan; but when employed they are to be constructed in strict accordance with the rules.</p>
+<p>Generally the lesser shrines have only a small porch or mandapam in front, whilst the larger ones have halls attached— either closed in or open at the sides. A. hall that is closed in, connected with the shrine ( garbhagfiha ), but standing out in then becomes a sort of antechamber to the shrine.</p>
+<p>In some of the largest temples, like that at Modhera, there is a detached open hall variously called the Sabhd-mandapa or assembly hall, the Ranga-mandapa, painted hall or theatre, and Nritya said or dancing hall, wherein assemblies were held for discussion, shows, dancing, &amp;c. which could not properly take place in the smaller gudha-manclapa.</p>
+<p>The roofs of the mandapas are supported by the walls, and when larger by these and the pillars inside, which are usually so arranged as to uphold a central dome. The bays between the pillars are known as chaukis — a term applied also to the entrance porches of the manclapas. The parts of a column — stambha (or Guj., tekana) — correspond with the mould¬ ings of the outer walls of a temple. The upper mouldings of the shaft form the bharani or supporting member, upon which rests the Siras or capital ; and on this dha-mandapa.1 2 and its superimposed brackets rest the lintels supporting the roof. The base of a pillar is called kumbhi , and corresponds to the kurnbha of the walls. In plan front of it, is called a the kumbhi follows that of the shrine with its recessed corners, and above it are</p>
+<p>The porch, in the previous examples, faces, and known as grasapatti (see Plate XIII). The shaft from the kumbhi to the bharani is called the stambha or pillar, on the lower section of which — in highly sculptured temples — are carved niches on each face, often containing standing figures of the dikpdlas or demigods who are guardians of the points of the compass, whilst above them are figures of seated denis of the class to which the temple is dedicated. The corbels over these are called hira-grihas and are intended to hold the lower tenons of bracket figures — usually gandliarvas or divine musicians — held in position above by the larger projecting brackets of the siras. They also support the toranas as in Plate XLI.</p>
+<p>When there is a sur-capital, the neck or section of the shaft supporting it is called the uchchalakaf and is employed to meet the extra height of the roof of the central dome where the side bays are lower — that is, only reaching the level of the lower brackets. Over the upper brackets are placed the lintels or beams (pdta).<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">8</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">9</a></sup><sup id="fnref:p42-3"><a class="footnote-ref" href="#fn:p42-3">10</a></sup><sup id="fnref:p42-4"><a class="footnote-ref" href="#fn:p42-4">11</a></sup> of the Rani’s well at Pattan, it is probable that the upper brackets upheld the end of a torana , whilst between it and the corbels below, bracket figures were inserted. In this pillar there are two capitals {sir as). Pillars with a square base and octagonal shaft are styled sridhara pillars ; those with the water-pot and foliage ornament such as the old pillars in the outlet sluice of the Khan Sarovar at Pattan (Plate XXXII) and of the temples at Sunak and Kasara (Plate XIII, figs. 2 and 3, and Plate LXXXVIII, fig. 3) are called ghatapallaoa ; pillars upon which Kubera, the regent of the north, is represented, are called Kubera pillars, and so of others. The width of the base of the pillar is derived from the size of the prdsdda or vimdna , one tenth of its side being generally taken for the square of the pillar. The height is determined by the outside wall, the pdta or lintel being on a level with the chdjd ; and the whole height is divided into parts for the heights of the several sections of the pillar.1 The outer walls are divided vertically into the pitha , upapitha or basement, and the mandovara or wall-face up to the entablature. In building a temple, a paved platform (kharasild) is first laid upon a well-rammed bedding of concrete, or, in older temples, upon a solid mass of brickwork. On this is raised the pitha , a solid substructure the upper surface of which forms the floor of the building. The outer face of this basement is carved with a series of horizontal mouldings which follow the same order, though some of them may be omitted at will. The grasapatti is a string-course or moulding sculptured with grinning faces; with horns — called also kirttimukha and kirttwaktra — which is a decorative form of great antiquity, being found in the cave-temples as well as in structural buildings.2 Elephants are represented in line, with their heads and forelegs projecting from the basement as if supporting the building ; and where such a member appears, the base is called gajapitha .3 The asvathara or row of horses, when employed, occupy a similar position ; the narathara or band of men forms a sort of frieze on which to represent mythological scenes and incidents.4 To explain or account for the origin of the kirttimukha or grdsamukha the following account is given in the Padma-purdna : — Jalandhara the Asura or demon, produced by the contact of a flash from Siva’s eye with the ocean, on hearing the praises of Parvati, sends to Siva and demands her from him. Siva enraged, produces a terrible being from his third eye whose mouth was like a lion’s, whose tongue hung out, and whose eyes were like lightning, whose hair stood on end,<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">12</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">13</a></sup><sup id="fnref:p43-3"><a class="footnote-ref" href="#fn:p43-3">14</a></sup><sup id="fnref:p43-4"><a class="footnote-ref" href="#fn:p43-4">15</a></sup> and whose body was white. He looked like another Narasimha, and as soon as created he rushed at Kahn (the demon with only a head and arms) who had brought Jalandhara’s message ; hut Mahadeva interposed, telling him that Kahn was only a servant — the messenger. Then the god tells him to devour himself and this he does, leaving only his head. This so pleased Mahadeva that he said he should be called henceforth Kirttimukha— “face of fame or renown,” and should be represented at the doors of his shrines, to be first worshipped on entering.1 Hence the face is always found on the front of the threshold of the shrine, and worshippers sprinkle it on entering and are careful not to step on, it is an elaborate and as festoons of heads and flowing arabesque, accompanying effective an ornament as is found in these old works. The Gujarati salats regard it as the face of some fabulous sea-monster, which they call grdsf and account for it quite differently from the myth.</p>
+<p>Bases or pit has are divided by the 8ilpa Sastrcis into three classes : — (1) Those whose projection is half their height ; (2) those in which it is one third ; and (3) those in which it is only one fourth the height. A base of the first class,, with the larger projection, is termed a Idiina pitha, and one of the third is called savandhdra .4</p>
+<p>The walls of temples are broken up by vertical lines as well as by horizontal mouldings, and are thus divided into panels or facets. These lines run up from the lowest member of the base to the summit of the temple and often to that of the sikhara or spire. t.2 3</p>
+<p>The Sikhara is one of the most characteristic features of a Hindu temple,, hut over and when it exists, it indicates at once the order or style to which the building</p>
+<p>The myth here has arisen from the representation. With its belongs. We may distinguish three distinct styles of spires : — the Dravidian, which the Aryan Hindu or northern type — employed in upper and central India, Kajputana, and Orissa — which tapers upwards, with or without smaller forms of sikharas clustered against the central spire ; and, thirdly, the Chalukyan style, a sort of hybrid evolved from the two previous and confined chiefly to the Kanarese-speaking districts. The temples of Gujarat belong to the northern type. In Plates XCIV, XCV, representing old temples at Sander 4, the sikhara as well as the plan of the smaller shrine is practically identical with those of the older shrines of Orissa. Though the origin of the form of the sikhara is obscure and a subject of archaeological discussion,0 its object over a shrine is obvious enough ; like the towers<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">16</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">17</a></sup><sup id="fnref:p44-3"><a class="footnote-ref" href="#fn:p44-3">18</a></sup><sup id="fnref:p44-4"><a class="footnote-ref" href="#fn:p44-4">19</a></sup><sup id="fnref:p44-5"><a class="footnote-ref" href="#fn:p44-5">20</a></sup><sup id="fnref:p44-6"><a class="footnote-ref" href="#fn:p44-6">21</a></sup><sup id="fnref:p44-7"><a class="footnote-ref" href="#fn:p44-7">22</a></sup><sup id="fnref:p44-8"><a class="footnote-ref" href="#fn:p44-8">23</a></sup> on western churches and the minars of mosques, it is a landmark to guide the worshipper to the sacred centre ; so also is the flagstaff, with its flag and bells added over it, which can only be planted in the finial or kalasa when the image has been installed and the shrine consecrated for worship.</p>
+<p>In the Gujarat works on architecture there are said to he no less than twenty-four varieties of sik haras , which are built either hollow or with brick cores. In the earlier examples the line of curve ( rekhd ) of the spire rises at first almost vertically and curves more rapidly inwards as it approaches the summit.1 On the top of the sikhara is the large round flat cushion-shaped stone with corrugated circumference, called the dmalasara , and which is often surmounted by a second and smaller one termed dmalasari. On this stands the vase-like finial known as the kalasa .2 The corner lines of the sikhara should, when produced, meet at the vertex of the kalasa.</p>
+<p>In later temples the spire tapers about equally all the way up. The small half and quarter sik haras applied to the sides of the main or central spire are termed respectively urusringa and sfinga (cusp or “turret”). The number and disposition of these depend chiefly on the number and arrangement of the divisions on the faces of the prdsada (conf. Plate LXXXII). Above the sanctum rises the central spire, and over each bhadra or separate face are applied urusringas , one above another, lying close against the tower ; and over the kona, uparatha and pratiratha corners are placed the sfingas. The small niche in the lowest urusringa, flanked by little pilasters and containing figures, is called a gavdksha (window — Guj., gokhal) ; and the square blocks between the sruigas and urusringas are termed kulas.</p>
+<p>The doorways are designed with much care : — The usual proportion of height to width of opening is as 2 to 1. -The jambs are carved into antepagments or vertical mouldings, some projecting and others recessed. Each of the fascke thus according to the number of these fasciae or corvae. The inner one is usually decorated with a creeper and leaves, running round the door, or with a lozenge¬ shaped ornament, or a square and circle, and is called the pattra. The moulding decorated writh dancing figures is st}ded gandharva- sakha ; one with a series of small niches is called rupa ; one with lions, a simha-sdkha ; and the sharp knifeedge or wedge-shaped moulding the kalva.</p>
+<p>The door threshold is called udumbara , from the front of which projects a semi-circular drum, and on each side of this is a projecting kirttimukha face. The whole step is called manddraka , whilst the low semi-circular step — in the place of a door mat — and which is often very elaborately carved, is termed the half moon or ardha-chandrad On the centre of the lintel is a small projecting<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">24</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">25</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">26</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">27</a></sup> block on which is carved the Deva to whom the temple is dedicated, his devi, vehicle, or other sectarial emblem — usually Ganesa for a Saiva temple. The roofs of mandapas are often very ornamental. They rest on lintels supported by the columns usually arranged as corners of an octagon b rom these the dome is raised in successive diminishing rings or courses, laid flat upon one another and corbelling inwards. Hindu domes are never constructed with radiating voussoirs : this form of dome appears, indeed, to have been unknown in India. The interiors were richly ornamented with carved mouldings upon each layer of the structure, which completely masked the joints of the masonry, and gave to the whole the appearance of one sculptured mass. T he smaller bays in the side aisles were generally covered with flat slabs laid side by side and sometimes carved. Attached to many of the more notable temples were Kirttistambhas or ornamental arches.1 These imposing structures are formed of two lofty pillars richly carved, upon which rests a highly decorated entablature, the arch being in the form of a beautiful tovana or garland arch supported at the ends by the lower capitals of the pillars and rising to the architrave. I hey usually stood out in front of the main entrance of the temple, as may be seen at Modhera, where only the shafts of the pillars now remain. At Vadnagar there are two very fine ones, at the Rudramahalaya at Siddhapur, there were probably three, and others are found at Kapadvanj and elsewhere (see Plates VII, XLIV, LVII, LIX). Connected with temples elsewhere there are also gateways or arches that appear to be analogous to these Kirttistambhas ; thus, in front of an old temple at Galiganatha, close to Aihole in the Bijapur district, is the remains of a gateway that seems to have been used for swinging the image in the temple on festival occasions; the “ swinging gateway5' at Rewa, and the Kirttistambha at Orangal were, in all likelihood, for the same purpose ; and at Baroli in Me war, one pillar and the base of another belonging to such an arch still remain;2 at Pat liar i also there is (or was) the remains of a tine one of the same class. These may suggest that many of these arches were used for the same purpose. In the seventeenth century marble embankment at Raj an agar or Kankrauli in Raj pu tana are three (originally six) such arches, which may possibly have been employed for swinging festive From what has already been said, it naturally follows that the oldest shrines in Gujarat are most in accord with the rules of the Silpa SAstras , and these latter are consequently much better illustrated by such buildings than by temples of later date. In the earlier remains we find the style at its best. It is more than probable that the earliest masonry was of brick, for building stone is not found in the northern plain of Gujarat, and when used it has to be brought from<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">28</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">29</a></sup> Dhrangadhra in Kathiawad, Ahmadnagar in Idar, or from the Aravalli hills to the north. Large bricks, of the very old type, are frequently dug up round villages like Punch asar ; and over a large area about the Moclliera temple the ground to a considerable depth is full of very old brickwork. The two old temples at Sarotra and Sank lies vara also are partly of brickwork. The cores too of the massive embankments round old tanks such as the Sahasara-linga tal&amp;v at Pa tan, and the tank at Siinak are of solid brickwork, the outer facing only being of stone. The site of the ancient city of Chandravati abounds in brick mounds — the remains of many temples that were destroyed by the Muhammadans in the fourteenth and fifteenth centuries and obliterated by railway contractors late in the nineteenth. Except in the Ru dr am ah &amp;lay a at Siddhapur such huge blocks of stone as we meet with in the temples of the sixth and seventh centuries at A i hole in the Bijapur district and elsewhere, are not found in the Gujarat temples ; but, like them, they are constructed without mortar. The stones are carefully dressed and retain their positions by the mere weight of the superincumbent masses. Hence, whenever the foundation subsided or pillars gave way, the loosened stones slid off one another and the whole structure fell to pieces.</p>
+<p>In the Kanarese districts and Dakhan, as evidenced by unfinished work, it seems to have been usual, in some cases if not generally, to carve the details upon the stones after the blocks were placed in situ ; but in Gujarat and Rajputana it appears to have been the rule, and is so still, to finish the whole of the work and piece it together before placing the stone in its position.</p>
+<p>The material chiefly used is the sandstone quarried in the north of K&amp;thiaw&d; but in the northern parts of the province many of the temples were built of white marble. Most of what once existed at Chandravati, Bhiladi, Mudetha, and many at Anahilapattana appear to have been constructed of this material; and the remains at Sarotra and Roho are entirely of white marble. This was obtainable, and is still so, in the neighbourhood of Chandravati.</p>
+<p>But marble shrines have now almost disappeared, their material having been carried off to break up for lime : nor is this vandalism of remote date, but has been continued till the present time. The temples were desecrated or overthrown by the Muslim invaders, and in most cases they were left thenceforth to fall into ruin, and ultimately became a quarry for materials to the Muhammadans and builders of later date. Thus we find fragments built into all sorts of erections constructed during the last two centuries. Notable instances of this are seen in the walls of Pat an and at the Khan Sarovar outside the walls (see Plates XIII, 4-6; XVIII, 2-7 ; XXVI, 4; XXXI, 4; XXXIII, and XXXV, 1-3). In the former, built by one of the Gaik wads, are found very large quantities of material so applied, among which are pillars, door architraves, parts of ceiling slabs, fio’ures &amp;c. built in anyhow ; in fact, the greater part of the stone used in the walls is from old temples.</p>
+<p>But the greatest destruction of these shrines took place when the Muhammadans first settled in Gujarat. They dismantled the temples wholesale and appropriated the material in constructing their first mosques. The Adinah Masjid, said to have been formed by Ulugh KMn at Pa tan in 1297 A.D.,1 was perhaps the largest in the province — if we may judge by the site showing its extent. And the blocks that remain of it, lying about on that site, are all fragments from Hindu temples. Many of the old mosques have, in turn, now disappeared, and the materials have again been utilised in other buildings.</p>
+<p>On studying the plans of these Hindu temples it will be noticed that the walls are of very unequal thickness in different parts. This arises when the outer faces of the cella are practically at an angle of 45° with the inner — the sides of the outer square running past the corners of the cella.2 This leaves the walls very thick at the back and sides, but thin at the corners of the shrine.3 This is illus¬ trated in the quarter plan of the shrine of the Sunak temple on Plate L XXXII, 2. But many temples, especially of later date, such as those at Delmal (Plate LYI), have the walls of more uniform thickness, the offsets on their exteriors being shallow. The inner lines of the walls of the cella, when produced, should usually coincide with the faces of the pratirathas on each side of the kona or middle corner ; or, conversely, the edges of the pratirathas , joined across the plan, give the inner faces of the shrine walls (see Plate LXXXII, 1).</p>
+<p>The walls are generally built in two shells — the outer carrving all the mouldings and the inner dressed smooth on the face. These are seldom well bonded ; and the outer, not unfrequently, has fallen completely away, whilst the inner may be still intact. The beds of the blocks are dressed in the usual way with the edges so carefully finished as to give a fine joint. Between the shells it hardly seems as if filling in was a general practice ; often it was but imperfectly attended to. The roof of the garbhagriha or shrine was formed either by laying long slabs across, or, in the larger examples, by laying large slabs over the corners and so forming a smaller square which could again be contracted by slabs cutting off the corners until the central opening could be covered by a single stone. The Sikhara or spire was carried up on the walls of the shrine, or of an outer wall, in cases where there was a bhrama or pradahsliina — a circumambulatory the dmalasira (or amalasild )° and kalasa or finial serving to lock the heads of the walls together. The most prominent characteristic of these temples is the profuse decoration with sculptures that covers them, and which is distributed on a definite plan. The sculptures were to a certain extent limited to certain sets of patterns which were used over and over again ; and variety was produced by occasional omissions<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">30</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">31</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">32</a></sup> or by rearrangements provided for in the sdstras. At first sight one is almost bewildered by the superabundance of detail on one of the finer temples ; but closer inspection and comparison of different examples lead to the conclusion that the builders largely followed stereotyped plans and designs from which they all worked in common.</p>
+<p>TV liilst their florid and arabesque designs are executed with an amount of skill and invention that is simply astonishing, their figure sculpture is of very mediocre value. In the representations of the human form the head and trunk are often passable, but the legs and arms are generally weak and wanting in muscle. This defect has been commented on by different authors and variously ascii bed to the physical characteristics of the race and to the overlaying of the limbs with richly carved ornaments. To them we may refer and need not here discuss the question at length1 : art for itself was not a pursuit that attracted the mind of the Hindu, and his sculpture was too conventional2 to be true to ideal types in nature.</p>
+<p>In the representation of their superhuman beings, drapery is scarcely expected, and in the temple sculptures, where it is intended, it is usually indicated by a few lines drawn across the figure and a fold or two on the legs and in front of them. This was the convention in the earlier cave sculptures and paintings, where a single line indicated the edge of Buddha’s robe across the breast from the left shoulder. The figure of the Tirthakara on Plate XIX, at first glance, appears to be nude, but the lines of the loin-cloth appear just over the hands, and the ends of it are seen below the crossed ankles. On Plate LVI, figs. 5 and 6, we have figures of Surya, the sun-god — the favourite divinity of the early K&amp;this — who wears a jacket with richly embroidered neck and front, yet the breasts are carefully represented. Still his person is fully “ clad in the dress of the Northerners so as to be covered from the feet upwards to the bosom.”3 In the figures on the pillar on Plate LIV, fig. 1, the drapery is distinctly shown in folds upon the legs only, which lose none of their outline by this skin-tight clothing. On Plate LVI, fig. 7, and LVIII, fig. 1, the denis have no sign of clothing ; and in the cave temples, and later works in the Dekhan, we have the same treatment in the statuaries. Indian sculpture is properly a rilievo ; detached statues rarely occur _ they are always meant to have a slab attached or wall behind them.4 The pose in the earlier figures is calm and quiescent, but poor and inartistic in later times. Ornament is chiselled with the utmost care and minuteness of finish on necklaces bracelets, and chains. These details may help to afford some idea of the general features of the construction of Hindu shrines in Gujarat ; further information will be found in the descriptions which follow.<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">33</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">34</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">35</a></sup><sup id="fnref:p49-4"><a class="footnote-ref" href="#fn:p49-4">36</a></sup> This chapter may he appropriately closed by a quotation from F orbes s Rds Mala \: — “It is a curious fact, and one which strongly brings out to view the passive vitality of their institutions, that after each succeeding storm has swept over the land, while the clouds are as yet undispersed, and the reappearing sun discloses little but fissures that have been rent by tempestuous torrents, the Hindus are observed at once, without an effort, and, as it were, instinctively, proceeding in the old ways, apparently as little sensible of sorrow for the past as they are for the future. Mahmud of Gfliazni had hardly accomplished his disastrous homeward retreat, leaving behind him Anhilawada despoiled, and Somanath a heap of ruins, when the sound of the hammer and the chisel was heard upon Arasur and Abu, and stately fanes began to arise at Kumbhariya and Delwacla, in which an elaboration almost incredible, and a finish worthy of the hand of a Cellini, seem to express the founder’s steadfast refusal to believe in Mlechh invaders, or iconoclastic destroyers, as other than the horrid phantoms of a disturbing dream. And now, as the second Blum a closes his troubled career — as the sun of Anhilawada sinks with him, never again to rise in unclouded brightness, while the crescent, perhaps, still waves over the capital, while the roar of battle has not well died away, and the cry of alarm and pain still resounds through the land — at Abu and Satrunjaya the work is again resumed, and shrines, surpassing even the magnificence of former days, arise as dwelling-places for those silent, ever-brooding, unmoved Tirthankaras.”<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">37</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">38</a></sup></p>
+<p><em>Scan pages 39–50 of the <a href="https://archive.org/details/gri_33125010769012">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p39-1">
+<p>Arch. Sur. W. India , vol. VII, p. 11 ; conf. Fergusson, Hist. Ind. and Eastn. Archit. p. 226.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>Mrs. Graham, Journal , p. 67, mentions also Kollapur in Amaravati district of Berar ; Dekli ; Pennakonda (lat. 14° 5' N., long. 77° 38' N.) in Anantapur district, Madras ; and Kanchipuram. Sirpur in Basim district of Berar is also a noted place of pilgrimage for Digambara Jainas.&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>of those on the sides are one or more recessed angles ; the central projecting angle is the kona or corner, the next on either side is called uparatha , and the next again&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>It is a pity that Ram Raz’s Essay on the Architecture of the Hindus , published by the Royal Asiatic Society in 1834, has never been followed up by versions of some of the northern Silpa Sdstras. Tenth Annual Report of the R. As. Soc. p. xxix. The 53rd chapter of the Brihat Sahhita is on Architecture, and the 56th on Temples ; translated by Dr. H. Kern in Jour. R. As. Soc., N.S., vol. [Skt.] pp. 279-300, 316-21.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>Our Sanskrit lexicons are singularly defective in architectural terms. The following definitions are from the notes supplied by Mr. Cousens.&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-4">
+<p>The gaj varies considerably in different districts.&#160;<a class="footnote-backref" href="#fnref:p41-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-5">
+<p>See Arch. Sur. Westn. India. , vol. Ill, pp. 20, 21, and pi. xviii. In the case of the pillar, Plate XIII, fig. 1, being the forward one at the entrance&#160;<a class="footnote-backref" href="#fnref:p41-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Connected with gadh.ita , “ enclosed,” gudhyati, “ to envelop,” or gudha “ hidden.”&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>This is the antarala. Oonf. Biihler’s Arisimha , p, 30 ; Tawney’s Prabandha-chintdmani , p. 142.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-3">
+<p>Query, hevata, “ hollowed,” a sunk member ?&#160;<a class="footnote-backref" href="#fnref:p42-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-4">
+<p>Or virahantha. the mouldings&#160;<a class="footnote-backref" href="#fnref:p42-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>For these proportions as laid down in the Manasara , see Ram Raz, Architecture of the Hindus, pp. 28-40.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>This ornament is very prominent on old temples in Java; conf. Ijzerman, Beschrijving der Oudheden nabij de Soerakarta en Djodjakarta , pi. i, and atlas, pi. ii, 2 ; Groneman, Tjandi Paramhanan , pll. viii, ix; Leemaus and Wilsen, Boro Boedoer, pll. v, vi, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-3">
+<p>The elephant in this position appears on the JDagabas of Ceylon : conf. Smither, Architectural Remains Anuradhapura , pll. 17-30, 34, 40, 44, 48, 50.&#160;<a class="footnote-backref" href="#fnref:p43-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-4">
+<p>For illustration compare the wall of the Halabid temple represented in Fergusson’s Ind. and Eastn. Archit. p. 402.&#160;<a class="footnote-backref" href="#fnref:p43-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Col. Vans Kennedy, in his Researches into Ancient and Hindu Mythology (pp. 456 ff.), gives the legend of Jalandhara at considerable length from the Uttara-khanda of the Padmapurana , but there is no reference there to this legend. See also Wilkins, Hindu Mythology , pp. 367-72.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>Conf. 1 Samuel v. 5. The head having fallen on the threshold, it was fateful to step on the stone.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-3">
+<p>This again may be connected with grasa “ a mouthful,” or with grahas “ one who seizes ” and “ a planet.”&#160;<a class="footnote-backref" href="#fnref:p44-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-4">
+<p>Measurements obtained by rule may be varied in two ways ; thus : — the dimension obtained by rule is termed madhyama or “ mean ” ; but when one fifth is added to this it is termed jyeshtha or vriddha , that is,.&#160;<a class="footnote-backref" href="#fnref:p44-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-5">
+<p>augmented ” construction ; and when the standard dimensions are diminished by a fifth it is kanishtha , or&#160;<a class="footnote-backref" href="#fnref:p44-5" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-6">
+<p>smallest ” construction.&#160;<a class="footnote-backref" href="#fnref:p44-6" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-7">
+<p>Fergusson, Hist. Ind.and East. Arch. pp. 319, 340 ff. ; Architecture of Dharwar and Mysore , p. 43.&#160;<a class="footnote-backref" href="#fnref:p44-7" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-8">
+<p>Fergusson, Hist. Ind. and East. Arch. pp. 221—225. ia,5 6 prevails almost&#160;<a class="footnote-backref" href="#fnref:p44-8" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Conf. Fergusson, Ind. and East. Archit. p. 222.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>This is the “ sweet dew jar ” or “ vessel of immortality ” (</p>
+<p>amarakaraka ) of the Chinese ; see Beal’s Si-yu-ki, vol. II, pp. 118, 136 u., 205 n. ; and conf. infra., p. 30 ; and J. R. As. Soc. vol. XXI, p. 690.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>“A door Avith three, five, seven, or nine-fold frames is much approved.” Yaraha Mihira, Brihat Sahhita , lvi, 14.&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>Roughly translated “moon stone.” See Fergusson’s Ind. and East. Archit. pp. 196, 197. Merutun°-a speaks of the lotus-slab ( padmasilam ) of the antechamber or mandapa ; Prabandha-ch. p. 57.&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Kirtti and kirtana means a “ monument,” temple, or any work calculated to make famous its constructor. Fleet, Corp. Inscr. vol. Ill, p. 2 12 n. ; Ind. Ant. vol. IX, p. 36 n.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>See Arch. Sur. IV. Ind. vol. I, p. 43 ; Sir L. Griffin’s Famous Monts, of Central India, pi. lxxxvii; Tod’s Annals of Rajasthan, vol. II, p. 712 ; Burgess, Architecture and Scenery in Gujarat and Rajputana ,. p. 36 and pi. xxii ; Fergusson, Ind. and East, Archit. pp. 392, 451 ; and Picturesque Illustrations , p. 36. \:l Burgess, Archit. and Seen, in Gujarat, &amp;c. p. 26 and pi. xiii.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Bayley, Gujarat , p. 38 ; inf. p. 60. It was apparently still standing about 1760. Van Twist says it was a Hindu temple turned into a mosque ; and this is quite probable.</p>
+<p>Tliis is not necessarily often the case ; conf. plan of Rajarani temple at Bhuvanesvara, in Rajendralal Mitra’s Antiquities of Orissa, vol. II, pi. xlix ; or Fergusson’s Archeology in India, p. 48.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>For explanation see Fergusson, Ind. and Eastti. Archit. p. 412 f.</p>
+<p>This is the sense in which bhrama is to be understood in Prabandha-chintamani, Tawney’s tr., p. 135.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>Conf. ante, p. 27, note 2.&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>See Griinwedel, Buddhist Art in India , Eng. ed., p. 32 f. ; Rajendralal Mitra, Indo-Aryans , vol. I, p. 121&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Conf. Brihat Sahhita, in J. R. As. S ., N.S., vol. VI, pp. 322-30.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>Arch. Sur. W. Ind. vol II, p. 215, and p. lxv ; Brihat Sahhita , lviii, 46.&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-4">
+<p>Griinwedel, Buddhist Art in India , Eng. ed., p. 30.&#160;<a class="footnote-backref" href="#fnref:p49-4" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Vol. I, p. 262, 263 ; 2nd ed. p. 202.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>The accomplished author had forgotten that the crescent only became the symbol of the Saracens after the capture of Constantinople.&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="geographical-and-historical.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. GEOGRAPHICAL AND HISTORICAL">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. GEOGRAPHICAL AND HISTORICAL
+</div>
+</div>
+</a>
+<a href="anahilavada-pattana-or-patan.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. ANAHILAVADA PATTANA OR PATAN">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. ANAHILAVADA PATTANA OR PATAN
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
