@@ -1,0 +1,809 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-noblequeenchandb0000mead-text/the-trial.html">
+<link rel="prev" href="pardon.html">
+<link rel="next" href="freedom.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>38. THE TRIAL - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#381-the-trial" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+38. THE TRIAL
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Noble Queen (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="noble-queen.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOBLE QUEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-night-s-vigil.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. A NIGHT'S VIGIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-priests-of-moodgul.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE PRIESTS OF MOODGUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-insult-and-its-consequences.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. AN INSULT AND ITS CONSEQUENCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-new-arrival.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. A NEW ARRIVAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-storm-and-the-flood.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE STORM AND THE FLOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="confidences-and-farewells.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CONFIDENCES AND FAREWELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mama-luteefa-prophesies.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAMA LUTEEFA PROPHESIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="treachery.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TREACHERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-the-night-passed.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. HOW THE NIGHT PASSED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saved.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SAVED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. BOOK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beejapoor.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. BEEJAPOOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-retrospect.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. A RETROSPECT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-events-of-a-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE EVENTS OF A DAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ordeal.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE ORDEAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-combat.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE COMBAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="friends-in-council.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. FRIENDS IN COUNCIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-night-council.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE NIGHT COUNCIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-day-in-the-palace.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. A DAY IN THE PALACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. BOOK III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-rapid-march.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. A RAPID MARCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-successful-surprise.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. A SUCCESSFUL SURPRISE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zuffoora-bee.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. ZUFFOORA-BEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-new-home.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. A NEW HOME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. AMONG FRIENDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-daring-attack.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. A DARING ATTACK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-first-alms.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE FIRST ALMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="casting-out-devils.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CASTING OUT DEVILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-towards-the-turreequt.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. PROGRESS TOWARDS THE TURREEQUT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="by-the-way.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. BY THE WAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saintly-honours.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. SAINTLY HONOURS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="danger.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. DANGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="deliverance.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. DELIVERANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. BOOK IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-s-entry.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE KING'S ENTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pardon.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. PARDON
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+38. THE TRIAL
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-trial.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+38. THE TRIAL
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#381-the-trial" class="md-nav__link">
+<span class="md-ellipsis">
+38.1 THE TRIAL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="changes-in-some-positions.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. CHANGES IN SOME POSITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-at-goa.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. PROCEEDINGS AT GOA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-inquisition.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE INQUISITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-death-marriage-and-departure.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. A DEATH, MARRIAGE, AND DEPARTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. BOOK V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-sketch-of-local-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. A SKETCH OF LOCAL HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-pleasant-journey.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. A PLEASANT JOURNEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-progress-of-the-siege.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. THE PROGRESS OF THE SIEGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-assault.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. THE ASSAULT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diego-s-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. DIEGO'S DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="peace-for-awhile.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. PEACE FOR AWHILE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-second-siege-opens.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. THE SECOND SIEGE OPENS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-last-tragedy.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. THE LAST TRAGEDY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. CONCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#381-the-trial" class="md-nav__link">
+<span class="md-ellipsis">
+38.1 THE TRIAL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-38-the-trial">Chapter 38: THE TRIAL<a class="headerlink" href="#chapter-38-the-trial" title="Permanent link">&para;</a></h1>
+<h2 id="381-the-trial">38.1 THE TRIAL<a class="headerlink" href="#381-the-trial" title="Permanent link">&para;</a></h2>
+<p>Ameen! ” with, as she thought, Maria’s blending with them, and sobbing too. While she led her grandfather back towards their apartments, Z&lt;5ra hitherto had been able to repress her emotion, but finding Maria already there, she fell on her neck and wept passionately. She felt not only thankful for the honour accorded to Abba, but for what spoke to her heart more deeply and fondly, that Abbas Khan, and a noble old officer, whom she sup¬ posed to be his uncle, had been looking at her all the time. Nay, had she not heatd their cries of joy and congratulations rising high above all others ! And, late in the day, Meeah brought his uncle, and they kissed the old man’s feet, and delivered the King’s com¬ mand that he should attend the great aurbar on the morrow at noon. But Zora had retired ; she dared not look on them.</p>
+<p>CHAPTER III. Somewhat before noon on the following day the tall, burly figure of a man, who wore a dress of red cotton cloth, advanced slowly over the short turfy sward which lay beneath some huge adansonia trees in the fort. They were situated at some little distance from the gate of the citadel, by themselves, with no buildings near them, for the spot was considered impure and unholy, being, in fact, the usual place of execution in Beejapoor. A few persons were following him, and as he stopped and seated himself in the shade of one of the trees, some of those who had gathered round him began to question him as to what was to happen, for the executioner rarely made his appearance in his official costume unless some event were to follow.</p>
+<p>“ Who is it to-day, Khan Sahib ? ” asked one of the bystanders, with an expressive jerk of his head. “ Who is to be sent to Para¬ dise or to Hell? Nothing has happened for a long time past, but now the King has come again, thy hands will be full of work.”</p>
+<p>“Yes, brothers,” returned the grim functionary; “while Queen Chand was in authority, there was no business. She is a great deal too kind and compassionate, and she cheated me out of one fellow who was bigger than I, and the greatest bully and villain in Beejapoor, by letting that brisk young fellow, Abbas Khan, kill him. Now I should like to have slain that devil, because he was too mean for the young Khan to meddle with, and he was always mocking me and scoffing at my sword, which, he said, was nothing in comparison to his ‘ kussab,' as he called it, which I ought to have had also, but the Kotwal has taken it. Now look, friends, can anything be more beautiful than this?” and, rising, he drew from its scabbard a broad-bladed sword, rather broader at the point than at the hilt, with a point nearly square, with some, to him, strange-looking letters upon it, which he believed to be a charm. The motto, indeed, was—</p>
+<p>“Inter arma silent leges,” and the sword had been forged in Germany. “ All I know is, friends, that the blade is a true ‘Allemagne ;’ and though it is as sharp as any razor, and I got Daood Sahib, the King’s armourer, to retouch the edge to-day, there will not be even a notch in it when I have done my work, and not a cloud on its fair polish. Ah, sirs, that ‘kussab’ of the Abyssinian’s is a brutal weapon, to be used but by main strength ; whereas this, my Allemagne, requires only skill, and when any great person is made over to me, I use it and no other.”</p>
+<p>“Then it is some great person, Khan Sahib, who will goto judgment to-day ?”</p>
+<p>“Nay, friends, I know not,” returned the executioner. “Some one belonging to the Prince Ismail’s affair was brought from the south in a palanquin which was fastened up ; and I know pretty well, when Hyat Khan sends me word to go to the trees and remain there, what that means. Now, go away, all of ye, for no one must see this put into its scabbard, lest an evil glance fall on it. My art is vain, unless the edge be keen and firm. Away with ye all, I would be left to my prayers and meditations. When ye see the palanquin come out of the gate yonder, ye can return if ye will, and see what 1 do.” And when all around him had gone, the man put the blade of his sword to his forehead and chest reverently, made a salaaru to it, and slowly and carefully replaced it in its richly em¬ broidered velvet scabbard ; and as the muezzins of the neighbour¬ ing mosques sang the mid-day call to prayer, spread his waist-beit on the green sward, and performed his devotions, for the executioner was a devout man, careful in the stated observances of his faith.</p>
+<p>The citadel was now a busier scene than when Queen Chand acted as Regent in the absence of the King. There were so many more dignitaries to be received, so much relating to the army to be arranged, so many rewards and dresses of honour to be distri¬ buted, that the approaches to the palace were always crowded. This did not affect our friends in the least, as they were not only pleasantly secluded, but at such a distance from the exciting crowds and turmoil, that they saw none of it, and heard only a little. At the council of the night before, all the public accounts for the period of Queen Chand’s administration, which had been prepared beforehand, were read to the King, and duly audited. Many new' patents of nobility as rewards for service, and grants of estates were ordered to be drafted, Syud Luteef Shah Wallees amon£ the number. And we are glad to record also, that not only Abbas Khan, now created Khan Bahadoor, and commander of five thousand, but Runga Naik was received into the lower grade of nobility, and created lord of twenty villages near his own ancestral estate of Korikul, and was to receive a dress of honour in full Court. Assuredly his service had not been in vain, while other rewards, in proportion to their merits, were allotted to his brave followers. But all these were minor points ; the business assigned to the morrow was of a much more important nature, for as they sat in the council hall, Hyat Khan, the Kotwal, announced to the King that Osman Beg, the Governor of Juldroog, had arrived as a prisoner, and asked how he should be disposed of. The Queen Chand, who was sitting beside her nephew, said, “Son, I claim thy attention to this case first, for it is of grave importance to many that the truth should be made manifest to all, and justice be done. We would have seen to it ourselves when you were absent, but we thought thou shouldst decide upon it. It is a painful case, but justice must be done.”</p>
+<p>“ Certainly, and without favour, aunt. Yet why not by thee ? Is there any power thou dost not share with me? Is there any order of thine to which I do not bow ? Yet”—for the Queen was waving her hand in deprecation of his expressions—“yet, if thou wilt, I will be present with thee, and we will share the task together. Let the prisoner be well lodged and cared for, Khan Sahib,” he continued to Hyat Khan ; “ let his arrival be an¬ nounced to his father, who may visit him. and l^t him be present to-morrow at the afternoon durbar, when we shall be at leisure.”</p>
+<p>And now the time had come. The King as he rose had re¬ ceived many persons of rank, and transacted his usual business with the Ministers. He then retired for awhile ; but, after the noon-day prayer, had entered the great hall of audience, and, due proclamation having been made within and without, he took his seat on the Royal throne, which had now been properly arranged. This was, in fact, a broad, low, wooden stool, with cushions of rich velvet, with a back also of wood, both being covered with thin plates of gold, inlaid, especially the back and canopy, with very rare and valuable precious stones, arranged in ingenious patterns. Queen Chand sat by her nephew, on her usual seat or cushion of velvet, and dressed in her usual simple fashion; but the King, though he wore white muslin only, had a precious jewel in his turban, and a necklace of large diamonds and emeralds, which flashed brightly whenever he moved. Before him lay a light Court sword, in a purple velvet sheath. He looked younger, as indeed he was by three years, than Abbas Khan, who, with other officers of the private Court, stood rather behind and to one side of the Royal dais, but he was of slighter make, while his features, though delicate, were of darker colour than those of Abbas Khan, whose complexion was almost ruddy.</p>
+<p>A little lower, on the first broad step or platform of the dais, sat the old Syud, Luteef Shah Wallee, in the place of honour nearest to the King and Queen ; and just behind him, indeed touching him, the slight form of Zdra, dressed in her ordinary coarse garb, was seen covering her face as well as she could from the earnest and curious glances of those who were won¬ dering, as before, at her presence among so large a company of men. Behind her was the priest, Francis d’Almeida, who cheered her every now and then ; but his sister, for whom Zdra was longing, sat above in the Queen’s balcony with the other ladies-in-waiting and servants. The hall itself appeared the same as on the first day we saw it, except that the dresses of the courtiers were not of a military character, but of simple white muslin, crossed by a baldrick of gold lace or tissue, which was intended to hold a sword ; but such weapons were carried in the hand, while a knife or dagger with jewelled hilt was stuck into the muslin girdle.</p>
+<p>When all the presentations had concluded, the King, having had silence proclaimed, spoke with a firm voice, and said, “ Listen, O ye nobles and Ministers of the State ! Sundry accu¬ sations have been made against Osman Beg, son of the brave Sooltan Beg, and we have caused him to be present here, before us, before the law officers of the State, and before his eo^als and superiors in rank. Let no one, therefore, say that this investiga¬ tion was held secretly, or otherwise than in the sight of the Lord on high, and the day-beams of justice. Let, therefore, Osman Beg be brought hither, and let him reply to these accusations.”</p>
+<p>The old Syud could not see him, we know, but he stood directly in front of Zora as he entered, accompanied by a party of the Kotwal’s guards, and proclamation was made by the Mohur that Osman Beg, Turcoman, stood before the throne. The prisoner then made a deep obeisance to the King and Queen, which was not returned by either, but to those assembled he made no gesture of salute. He looked round defiantly as he crossed his arms, and then, letting them drop to his sides, again saluted the King slightly, and said with a firm voice, “ I am present, O King, to hear any accusation.”</p>
+<p>At the sound of his well-remembered tones Z&lt;5ra shuddered, for the events of the last night she had seen him were too fresh in her memory to be forgotten. But it was not a shudder of fear, it was rather a repellent action as against a foul reptile, and her cheeks flushed, and her tiny white teeth were set as if in resolution.</p>
+<p>Then the chief Kazee spoke from his seat, and said, “ This is a case of treachery, O King, against thee, and thy person, king¬ dom, and security. These letters were found on the person of the Abyssinian slain in the combat of ordeal, and are addressed to Elias Khan, who died in battle. Osman Beg, in the name of the King, I ask thee if these are truly thine own ; look at them.”</p>
+<p>Osman Beg was not allowed to touch them, but they were held near his face and turned in every possible direction. There were many of them, the date and purport of each being read aloud by a scribe present.</p>
+<p>What could he do or say? the writing was sometimes his own, sometimes that of his confidential scribe. All the seals were his, and corresponded exactly with that he wore on his finger as a ring. He appeared to become weary of these documents being read, and handed about to receive the criticisms of others ; and, with an impatient exclamation, for which he was reproved by the ushers, and admonished to be more respectful, he said, “ Do not trouble yourself, Kazee Sahib, the letters are all mine; I deny them not.”</p>
+<p>“ Then I will read one, only one, for His Majesty to hear,” was the reply ; and, standing up, the Kazee selected one and read it so that all could hear. It was to Elias Khan, stating that the Padr£ at Moodgul, Dom Diego, had agreed to all conditions; that three thousand Europeans were ready at Goa ; and that when Eyn-ool-Moolk was prepared he should deliver over the fort to any officers they might send, when he would join them ; and, having overpowered Abbas Khan's detachment, they would march rapidly upon Beejapoor, put Chand Beebee to death, and take possession of the treasury and the capital ; while another party, led by himself or Elias Khan, should pursue the King and bring him to Beejapoor, or execute him in camp, as might be most expedient.</p>
+<p>The Kazee could read no more, for there arose a shout in the assembly of “ Let the traitor die ! Send for the executioner! Away with him! ”</p>
+<p>But Osman Beg turned in defiance to them all. “ Dogs! ” he cried, “all this would have been, and more, had Eyn-ool- Moolk not been slain, as Elias Khan was, by treachery. Ay ! and ye know it, one and all of this assembly. What I have done, I have done ; and what has happened is my fate. Yes, if ye wish to know what the Padr£ at Moodgul did, and wanted to do, get some one to read his letters. He was a brave fellow that, and would have struck in for us. Very different from the other, who, I hear, is in Beejapoor ; he was too great a coward to be a traitor."</p>
+<p>“ He confesses before the King, and before God and men, that he was prepared to do all that is written in these letters by his own hand ; and the law is that the punishment is death,” cried the Kazee.</p>
+<p>“ My lord ! my King ! ” cried Abbas Khan, as he saw the King was about to speak ; and had he declared judgment, there would have been no delay in execution, “ I cry for mercy and pardon. When I was ill and near to death in Juldroog he was kind to me; he not only gave me protection, but attended me as a brother. My King, he is my cousin, and we have played together when we were children ; nor was my King absent. For the sake of his noble father, spare his life ! ”</p>
+<p>Osman Beg answered not a word. He stood, as he had done hitherto, with his arms crossed defiantly, looking now to the Kazee, now to the King, and now to his cousin, apparently defying aiL</p>
+<p>" Of a truth thou deservest death, Osman Beg. Thou wouldst have, by thine own writing, put my venerable aunt, beloved of all ” —and the people cried “ Ameen ! Ameen ! ”—“ to a cruel death. Thou wouldst have slain me and thy cousin, Abbas Khan ; and thou wouldst have prolonged war and misery in our kingdom. But it pleased Alla, the just and merciful, to frustrate all thy plots, and to bring them to naught; and for the sake of thine aged father, who fought beside Humeed Khan in the last desperate fight, and, when others fled, refused to fly with them, and still rallied men round his standard, we, in the name of the Most High, whose Regent we are over this people, give thee thy life; for He hath spared His servant through fields of carnage ; and we would not, on the first day of taking our seat on the throne of our ancestors, stain it with blood. But thou art disgraced ; thy rank and thy estates are confiscated ; and thou canst stay here no longer. If thou, Osman Beg, returnest under any pretence, remember, the Kazee’s just sentence shall at once be carried out. Hyat Khan, see that he be removed and banished, conducted ten coss beyond the frontier, and let to go whither he will.” Osman Beg did not move. He glared around him with defiance still, and, looking at the King, cried out, “ I go, as thou wilt have it, King Ibrahim ; nor will I return to disgrace and dishonour. But, before I depart, I claim justice at thy hands, justice which thy meanest subjects may claim from thee. Give me my wife. Take honour, rank, estates, what thou wilt, but give me my wife whom I see sitting there with the Dervish of Juldroog. There ! ” he shouted, as he pointed his finger at Z&lt;5ra ; “ there! she is mine by the law, and I claim her under the law. Give her to me and I depart, and leave only my curse behind me.”</p>
+<p>Then arose another shout, more fierce, more prolonged than the first. “ He has forfeited clemency ; he has insulted the holy saint. Let him die ! ”</p>
+<p>“ Is it so, Huzrut?” said the King, addressing himself to the old Syud, as soon as silence had been proclaimed ; “ is it so ? Speak, or let the child speak. Fear not, maiden,” he continued, in a soothing voice to Z&lt;5ra ; “ thou art in God’s presence', and the King’s; speak as thou wouldst do, and wilt do, in the day of judgment.”</p>
+<p>“ I have no complaint against him, my lord,” replied the Syud. "For what he did to my child when we were under him at Jul¬ droog, he will answer to God, who mercifully protected and de¬ livered my child and me from cruelty and insults. All that is past now, and we are here in safety ; and, for my own part, h' is now forgiven. I say, then, leave him to the Lord’s will. Ask her, she will not be ashamed to say the truth, even in the midst of thou¬ sands of men. Rise, then, Z&lt;5ra, and the Lord will give thee strength, my child. Thou art a Syud, and a Syud’s honour trembles not before righteous judges. Men will not so much as look at thee, child ; for a Syud’s honour is as precious to them as it is to me and thyself.”</p>
+<p>“Fear not, Zora-bee,” said the King, gently, “we are all thy grandfather’s friends and thine ; but Osman Beg hath demanded thee as his wife, and should have his reply from thyself, for thy honour’s sake. Speak, and fear not.”</p>
+<p>Zora had trembled with shame and indignation as Osman Beg made his demand, at once so appalling and disgraceful to her. Her breast heaved with sobs, her eyes grew hot, and scalding tears fell from them over her burning cheeks. She felt as though she would have choked and died. But the girl’s undaunted courage did not fail her even in that dire extremity, and the solemn adjuration of her grandfather and the gentle words of the King stimulated her and assured her ; and hastily brushing away the tears which still glistened on her cheeks, and murmuring a silent prayer, she rose to her feet with a calmness she had little ex¬ pected, and a kind of dread silence fell on the assembly at a scene so novel and so strange. Above, in the Queen’s balcony, she heard a low clapping of hands, which gave her courage ; and the Queen Dowager’s encouragement of “ Fear not, daughter, no harm can come to thee,” was timidly acknowledged by a grateful look and reverence.</p>
+<p>As she cast her eyes around, she saw that men’s faces were averted from her, and many heads bowed down ; but opposite to her stood Abbas Khan, his features quivering with ex¬ citement, and his eyes as if striving to catch hers and give her strength; while near the centre of the hall stood Osman Beg, glaring on her defiantly, with a horrible expression of anticipated triumph, which thrilled through her, but from which she did not blench.</p>
+<p>Those who saw her remembered for years afterwards the simple, modest figure, dressed in clothes hardly better than those of a peasant, and the beautiful but excited face of the maiden. And those who did not dare to look on her, heard only the tones of her soft musical voice, which penetrated to every ear, and, indeed, to every heart of the many who heard it.</p>
+<p>“ Before the Lord God, and ye who hear me,” she said, slowly, 411 am not his wife ; and I have witnesses that I am not. I see the Moolla of Juldroog, who has known me from my birth, sitting yonder. Let him speak, if he be allowed.” And as the King assented and signed to him, the old man rose.</p>
+<p>“ It is the truth, O King and brethren. I was summoned before the Nawab one evening to perform a nika between him and Z&lt;5ra-bee, which I thought strange. But I found the whole affair a mockery, and a shameful violation of all law and custom. Zdra was im¬ prisoned under charge of two women from Moodgul, and I called for her in vain. Osman Beg dare not produce her. There was no one to represent her. And to expect me, a humble priest of God, to perform a mock marriage to cover his violence, was an insult to me ; and I rose and left the assembly, every respectable person in it accompanying me| and guarding me. Next day messengers were sent in every direction to obtain a Moolla, but none arrived until Z&lt;5ra-bee and the old Syud had escaped. There was no marriage, O King and brethren ; and he lies before God who says there was.”</p>
+<p>“ He lies ! ” cried Osman Beg, furiously ; “ he lies. She, standing there shamelessly, had come to me before, and what I did was to save her shame—the shame of a holy Syud, whom I respected.”</p>
+<p>This pitiless speech affected the assembly deeply. The Moolla’s evidence had carried conviction to every heart ; but was this terrible accusation true ? Some even seemed to lose faith in the girl, but her faculties were now strung to the highest tension, and her spirit seemed to rise with the increasing danger of her situation, as she cried,—</p>
+<p>“He says I am shameless, and that I came to him of my own will. Let his slave Jooma, who stands yonder, say what happened.”</p>
+<p>Jooma, who with other witnesses had been brought from Juldroog, being now called by the usher, stepped forward and made a humble prostration ; then rose, and joining his hands, said,—</p>
+<p>“ Let my master do me no harm, O King, and I will speak the ' truth.”</p>
+<p>“No one can harm thee,” replied the Kazee for the King. “ Speak truly, and without fear.”</p>
+<p>“ He,” and he pointed to Osman Eeg, “had often asked me to bring Zdra-bee to him ; but I had played with the child, and gathered flowers for her, and I always refused ; and he threatened me. One day he ordered two other slaves like me to bring her, and when they refused, he drew his sword and slew one, and a eunuch, who has run away, killed the other ; and their bodies were flung into a hole in the rocks, and are there still. Their blood was wet on the rocks when he sent for me, and he had his bloody sword in his hand. ‘ Go, and bring Zdra,’he said,‘else thou shalt die ! And I was afraid j God forgive me for being afraid, and I bowed my head, and said, ‘ On my head and eyes be it. And I took another slave with me, who knew nothing about it; and we went to watch for the girl, and saw her come to the bastion she loved, with Ahmed. Then we went down to them, and I sent Ahmed away on a false message. Zora was never afraid of me. When Ahmed was gone, I seized her, and she screamed ; and I tied her up with my waist-band, and we took her to the palace in a black blanket; and I carried her in my arms, and laid her dowm on a bed where the Mdmas were. Oh, my lord King, I did wrong,” continued the man, blubbering, as he cast himself on the ground ; “and if Z&lt;5ra is to die, kill me also, for it was I that did all the mischief. Not anyone else but me, because he said he would slay me as he had slain the others. Their bones are in the hole, and the new Killadar tried to get them out, but he could not. Ask him.”</p>
+<p>“As if a master could not slay an insolent slave whom he had bought with his own money,” cried Osman Beg, scornfully. “ And can such as he be believed against a true Moslem's word ? I say he lies, there was no force; and she came when I sent him to call her.”</p>
+<p>It was well for Zc5ra, then, that Osman Beg’s cook, who, we may remember, had also been brought. She now stepped forward, and said, simply, “ Jooma speaks the truth ; Zora-bce was brought into the harem tied up in a blanket, and I saw Mima Luteefa and her servant untying her. I went from the kitchen to look, as every one was saying the Nawab had had Zdra carried off, and was going to marry her ; and I was ordered to cook pilao for the company. And, for the matter of that, continued the old woman, as she looked round confidently, as many cries of “ Shahbash ! well done ! ” fell on her ears, “ every one in the palace knew it; every one in the fort. W by, I could name a score, yea, a hundred, who knew' it too. Why don’t they speak out like me? His wife, indeed ! She was as much married to him as I was ; and she is as pure now as when she was born. Does the Nawab think any one could have come to him without my knowledge ? Shookr ! he should be beaten on the mouth with a shoe for all he is a Nawab. Ask Goolab-bee, the pin woman; she was with Z6ra and the two Mdmas of Moodgul all the night Z&lt;5ra was carried off by Runga Naik, and kept her safely as her own child.”</p>
+<p>“ We need hear no more, my friends,” said the King. “ For my own part I am satisfied. Yet I ask her once more if she hath aught to adduce ? ”</p>
+<p>“ Only these papers,” she said, timidly, “ which my grandfather told me to preserve. This is the letter he wrote, and sent by M&amp;ma Luteefa to Korikul. It bears his seal, and is in his own hand; and he says he will come to us and have the marriage done. The second is the deed he gave to the robber who had instructions to carry me off from Kukeyra, and who was killed; and with it is also the letter he wrote to the Kazee of Kembavee, asking him to come and marry me to him. Oh, my King and my lord, why should he have selected me, a poor orphan and a Fakeer, for this persecution, from which the Lord saved me many times? Even at Kokutnoor I had not escaped from the robbers but for the heavy rain that the Lord sent. If I had been guilty and shameless, as he declares I was, would the Lord have helped me? If I had been married to him, as he declares, why ask for me again ? Why ask the good Kazee of Kembavee to marry him to me ? I am ashamed to speak so much,” she continued, timidly, “ but her honour is dearer to a Syud’s child than her life. I had not thought to complain, and I make no complaint. I have forgiven him freely, as I forgive him now; and I would have been silent, but when he said I was shameless, could I be silent ? I have no father, no mother, my lord, but you and the Queen. I am but a poor orphan crying to you both for justice before the Lord.”</p>
+<p>The reading of the several papers produced had, to all appear¬ ance, silenced Osman Beg, and his head drooped on his chest despairingly ; yet still, beaten back on every point, he made one more last effort.</p>
+<p>“ If I produce the Moolla who married me,” he said, scornfully, “ will ye be content ? Stand forth, Moolla Aboo Bukr, and speak for me.”</p>
+<p>“ I, your slave, will speak the truth, master,” he said, removing the false beard he wore ; and then prostrating himself before the King, cried, “ May I be your sacrifice, O King, but I am not even one of the faithful; I am only a Hindoo, a poor buffoon, who frequents marriages and festivals, and tries to amuse people. The night Z&lt;5ra-bee was to be married, and when thy servant found the Moolla walked away in a huff, and we sat looking at each other like owls, I clapped on my beard and wagged it, and said, * Good people, let me marry them;’ and, God pardon me, I tried to recite-”</p>
+<p>“ Enough ! enough ! this is no time or place for thy buf¬ foonery,” cried the King, who, however grave the occasion, could hardly keep his countenance. “Away from the presence. Is the Khan mad, mother, that he tried this last resource ?”</p>
+<p>“ I know not,” said the Queen ; “ but I long to embrace that brave child, who shall be as a daughter to me henceforth.” The Queen had been sobbing as she sat, and her face was wet with tears. “ Come to me, Z&lt;5ra,” she said gently to her, “ and I will acknowledge thee before them ;” and the girl, who had sat down weeping tears which soothed and relieved her, whispered to her grandfather that the Queen needed her, and rising, passed behind the throne to the Queen Dowager’s seat ; and the Royal lady, placing her hands on the girl’s head, rose up, and said to all pre¬ sent, as Z&lt;5ra stood beside her, “This child the Lord hath preserved from danger and ruin, and she is pure, and a holy Syudanee. She is an orphan, moreover, and her revered grandfather, Syud Luteef Shah Wallee, is old and infirm. Therefore, we, our lord the King and myself, adopt her as our daughter, and will marry her honourably in her own rank. As for that man,” and she pointed to Osman Beg, “ my lord the King will deal with him as he deserves.” And then once more the great hall rung with cries'of “ Justice is done! May Chand Beebee live a hundred years ! ” “ Hear the gracious words she speaks! ” and the like ; till, at a signal from the King, the usher again enforced silence. But before he could speak, an aged man, whose figure was still firm and erect, rose, and advanced to the foot of the throne, where, after pros¬ trating himself and kissing the King’s feet, he took the sword he had carried in his hand, and laying it in his muslin handkerchief, offered it to the King. It was Adam Khan, Turcoman, the father of Osman, who thus spoke in broken accents,—</p>
+<p>“ Say no nore, my lord and my King. Spare me, the aged ser¬ vant of thy house, one who was serving Ibrahim Adil Shah when the venerable Syud suffered. Say no more, for my honour’s sake, for I have fought and bled for thee. I speak not for him, my unworthy son ; but I admit his guilt against you, my lord, and my Queen, and against that poor orphan, whose father served under me, and died in battle. Yea, my lord, and my Queen, I admit the guilt freely, and ye have been witness to its proof. So justice has been done before the Lord, and though I suffer, I rejoice. Now, therefore, my King, if thou hast given this wretch his life, let us go. I havq no tie to life, nor children, nor wife, nor any one. Let us go, then, to Mecca, where he may pray for pardon to the Messenger, who will accept his penitence. The ship from Choule is about to sail, and we will depart, and our shame and dishonour may be forgiven. But take this poor memorial of the service of one who hath been faithful, whom thy Royal mother knoweth to be faithful. I leave to thee the estates I hold, but, with permission, all my command with the horses and men 1 give to Abbas Khan, nephew of the brave Humeed Khan.”</p>
+<p>“ Peace, father! ” said his son; “humble thyself no more. One more chance of justice is open to all. Hath this girl any champion to undertake her defence ? Men’s tongues are swayed by a breath of opinion, but sharp steel is the true arbiter. Again, therefore, I claim her as my wife, let who will be her champion.”</p>
+<p>Then a number of fiery young men started up; but among them all Abbas Khan was the calmest, stateliest, and most remark¬ able. “ I owe my life to that poor orphan,” he said, “ and I should be unworthy if I refused her aid in her need. Listen, Osman Beg ; though I have partaken of thy hospitality, thou must accept me in the ordeal if thou persist in claiming her.”</p>
+<p>«I accept! ” cried Osman Beg. “ On foot or horseback, with armour or without, I claim thee, and thee only. The day is yet young, the field where the Abyssinian died is open. Come ! thou art welcome ; and if thou refuse, thou art a coward and a liar ! ”</p>
+<p>“Silence ! ” cried the King, angrily ; “an honourable man can only fight with one of equal honour. Thou, Osman Beg, art one whose life hath been far-famed for treachery ; whose honour hath yielded before falsehood, and become a thing for honest men to spit on. Away! go to the holy Kibleh with thine honoured father ; haply the Lord may give thee grace to repent. Cham¬ pion ! nay, she needeth none ; hath r.ot the Lord been her chain¬ pion in preserving her from thee? Hyat Khan, remove him;<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">1</a></sup><sup id="fnref:p365-2"><a class="footnote-ref" href="#fn:p365-2">2</a></sup><sup id="fnref:p365-3"><a class="footnote-ref" href="#fn:p365-3">3</a></sup><sup id="fnref:p365-4"><a class="footnote-ref" href="#fn:p365-4">4</a></sup> also, that He hath manifested His justice in the protection of an orphan child.”</p>
+<p>Till the Queen rose, Zdra' had been sitting beside her, but her mind was in a strange condition. What she had said, how the people had clapped their hands and shouted for her ; how she had escaped from the deadly danger, worse than death, which had threatened her ; what the King and Queen Chand had said to her, of all this she knew very little ; but when Meeah, as she loved to think of him, rose up, and before all the assembled people declared he was her champion, her heart swelled almost to bursting, and she could only look at him with wistful eyes, while her cheeks burned painfully and her breath came in gasps. Meeah ! he was true; he had not forgotten the night watch. Meeah ! he would have risked his life for her honour. Oh that she could throw herself at his feet and clasp his knees, and say- Ah ! what could she have said, but that she loved him, that she would die for him, if needs be.</p>
+<p>She was anxious to be alone, to pray and thank God in her own simple fashion, to send Fatehas to all the saints’ shrines ; and pleading her duty to her grandfather, the good Queen, perceiving the girl was well nigh distraught, bid her go, and she would send for her presently. And Z&lt;5ra, leading the old man forth, regained their apartments quietly. And when he was seated in his old place, and had drunk some cool sherbet, he drew her to him, and said, “ Child, remember this day ; ’tis the end of my Turreequt, except the last when the angel calls me; but it is the beginning of thine in honour and joy. When that youth spoke, my heart leaped towards him ; and, if the Lord will, he may lead thee to eternal peace."’</p>
+<p>Zdra could not reply, her heart was too full; and how could she mention Meeah ? Maria came in soon after, with her brother ; and while the good Padre stayed with his old friend, Zdra and Maria withdrew to Zdra’s apartment, and in a burst of softening tears, the girl’s overcharged spirit was relieved. Never before had Maria heard the history of Zdra’s abduction and escape, and she was amazed at the girl’s endurance and bravery. Then Maria took her to the Oucen Chand, who laid her head on her own bosom, and comforted her.</p>
+<p>“Thou art my daughter, now,” she said, “for thou art brave and true; and I will be to thee a mother, grateful that God hath sent me such a child to love, and to be beloved by. Nay, I will not take thee from thy Abba, for without thee he cannot</p>
+<p><em>Scan pages 353–366 of the <a href="https://archive.org/details/noblequeenchandb0000mead">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p365-1">
+<p>see that he is guarded and escorted with his father to the ship for Mecca.”&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-2">
+<p>It is my destiny,” murmured Osman Beg, as he retreated.&#160;<a class="footnote-backref" href="#fnref:p365-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-3">
+<p>Must I go ? But I will not cease to pursue her while I have life; and my revenge will only sleep, only sleep.”&#160;<a class="footnote-backref" href="#fnref:p365-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-4">
+<p>And now, sirs, we have detained you long,” said the King; “but we dismiss ye with our thanks, and grateful to the Lord,&#160;<a class="footnote-backref" href="#fnref:p365-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="pardon.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 37. PARDON">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+37. PARDON
+</div>
+</div>
+</a>
+<a href="freedom.html" class="md-footer__link md-footer__link--next" aria-label="Next: 39. FREEDOM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+39. FREEDOM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
