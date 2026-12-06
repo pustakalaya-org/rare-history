@@ -1,0 +1,879 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-empirebuilderofs00willrich-text/introduction.html">
+<link rel="prev" href="list-of-illustrations.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An empire builder of the sixteenth century (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-empire-builder-of-the-sixteenth-century.html" class="md-nav__link">
+<span class="md-ellipsis">
+AN EMPIRE BUILDER OF THE SIXTEENTH CENTURY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-maps-and-plans.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF MAPS AND PLANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>BABUR's place in INDIAN HISTORY ; BEING A BRIEF ACCOUNT</p>
+<p>OP THE POLITICS OP HINDUSTAN IMMEDIATELY PRIOR TO</p>
+<p>THE MUGHAL INVASION Perhaps in the whole course of mediaeval history there is no period which shocks our modern sense of political decorum so hundred violently the years constituting the fifteenth</p>
+<p>The fourteenth century, in East century of the Christian era. and We-st alike, had been a period of promising, if premature, had grown</p>
+<p>There everywhere development.</p>
+<p>compact, all outward monarchies, strong appearance centralised prepared, as it would seem, to play a great part in the amelioration of social and political conditions.</p>
+<p>In the civilisation of the West, the middle classes had begun to demand and to receive in the East, strong monarchs had arisen, a share of power who had encouraged trade, extended their dominions on all sides, maintained the peace, and suppressed disorder with a</p>
+<p>But to this sudden and precocious developruthless hand. ment there succeeded a period of decay still more startlingly</p>
+<p>The political units which had seemed so stable prove rapid. to be lacking all the essentials of unity the centralised monarchies which had seemed so strong fall apart into a help-</p>
+<p>The elements of disorder, less congeries of jarring fragments. which had apparently been banished, make their appearance in forces more formidable than ever.</p>
+<p>In East and West alike, the fifteenth century is a time of unparalleled confusion, an in the elements formless epoch, lacking alike irrational, coherence and stability.</p>
+<p>Political society seems to be in the melting pot history at first sight takes on the guise of ignoble</p>
+<p>': and the casual observer despairs scuffling o{ kites and 6rowS of discovering any clue to the bewildering confusion of parties, factions and polities.</p>
+<p>And yet a more careful examination reveals at length the</p>
+<p>The confusion, bewildering as falsity of such an impression. it may seem, is a mere ruffling of the surface of things, which lower depths where the almost unaffected the leaves vital</p>
+<p>Beneath all the apparent constituents of society lie concealed. chaos, the elements from which in the future modern political society will be constructed, are slowly taking shape, until the moment comes when they rise into view, dominant and controvertible.</p>
+<p>It is the peculiarity of the sixteenth century of the Christian era that in East and West alike it witnessed the commencement of this process of reconstruction.</p>
+<p>The change was not</p>
+<p>The fifteenth century, for an unmixed blessing.</p>
+<p>its conall fusion and pettiness, had been an epoch when the arts of life had the the courts flourished.</p>
+<p>princes, little little whether of India or of Europe, building and the fine arts had in certain directions been cultivated to a pitch of perfection which in its own way has never been equalled, far less surpassed,</p>
+<p>The sixteenth century, a period of by any subsequent epoch.</p>
+<p>and schemes comprehensive far-reaching enterprises,</p>
+<p>Drawn on a bolder many respects harder and less humane.</p>
+<p>at once the delicacy and the minuteness which scale, it lacks distinguish the more and elaborate obvious design less the period immediately preceding.</p>
+<p>The beginning of the sixteenth century in India as elsewhere is thus a period of transition, and in order that it may become intelligible, it must be looked at in the light of the conditions out of which it has taken shape.</p>
+<p>In the first half of the fourteenth century, the armies of the Khiljis and the Tughlaqs had carried the banners of the kingdom</p>
+<p>From the Sindh to the Bay of of Delhi far and wide. Bengal, from the Himalayas to the Krishna, the dynasty of</p>
+<p>That this sway was at all times effectual Delhi held sway.</p>
+<p>The cannot be maintained in the face of authenticated facts.</p>
+<p>INDIA in the /'r'f?y WAS</p>
+<p>I5T':' CENTURY Ghazni</p>
+<p>English</p>
+<p>Miles yil-l^^ ^/r</p>
+<p>200</p>
+<p>300</p>
+<p>400 too bala R^^^^toi</p>
+<p>DELHtlAX o A J PUT/fVX'^</p>
+<p>&gt;^VyChamp)aran ^ ^jmei</p>
+<p>O^atna</p>
+<p>/alior</p>
+<p>Benares ^ -Chitor'</p>
+<p>e^^Gauf"- al.i b'e nS^A "^ dabkl^u.</p>
+<p>gon/dwaXa^ LAHMAD&gt;&lt;sftGAR</p>
+<p>BAH</p>
+<p>^Vija^anagar</p>
+<p>N A^A R</p>
+<p>Greenwich</p>
+<p>Longitude</p>
+<p>East districts, which too frequently occurring revolts in outlying often make a king's reign assume the guise of one protracted military expedition, show that these monarchs were not comin their own</p>
+<p>Yet there can be no masters house. pletely question that Ala-ud-din Khilji and Muhammad bin Tughlak exercised over their dominions an authority that was, broadly speaking, effective.</p>
+<p>In the second half of the fourteenth century, the picture</p>
+<p>As the central authority grows weak in gradually changes.</p>
+<p>strain thrown upon it by the burden proportion to the empire, one by one the outlying provinces become troublesome.</p>
+<p>follow the same In most events course.</p>
+<p>trusted cases, is sent to put down the reigning king servant disorder. He finds himself master of a compact province, in touch with of touch out with the court interests,</p>
+<p>Delhi. local sensibly he becomes an independent monarch, sometimes after has been made reduce him an unsuccessful attempt obedience, more often after death or intrigue has removed his old master and set up on the throne of Delhi a Pharaoh who</p>
+<p>And in this way knows not Joseph.</p>
+<p>it came about that the of Delhi was reduced to a shadow of empire its former self, of Timur until the invasion in 1398 brought the tottering structure to the ground, and invested its end, all undeservedly, with the dignity of a tragedy.</p>
+<p>Thus, during the fifteenth century, there is no history of Hindustan for Hindustan has</p>
+<p>Yet the history of these become a mass of separate states. states is well worthy of attention, since they were the embodiment of the materials with which the constructional work of the next century was to be carried on.</p>
+<p>Taking our stand in the middle decade of the fifteenth century, we observe that these petty realms four into fall is what may be called the well-defined groups.</p>
+<p>First, there of Muhammadan powers, which sweeps Northern in a belt great semicircle from the mouth of the Sindh to the Bay of</p>
+<p>At the southern extremity, we have the kingdom of Bengal.</p>
+<p>Multan Sindh further north, that next, the Panjab, nominally a vice-royalty of Delhi, but in practice the preserve of three powerful Afghan families.</p>
+<p>Then comes Delhi itself, with its immediate neighbourhood, the rulers of which still claim to be Emperors of Hindustan, despite the ridicule excited far and</p>
+<p>To the south and east lies Jaunpur, wide by their pretensions.^ the capital of the Sharqi dynasty, which rules the bulk of the of Agra and Oudh land constituting the modern provinces is the kingdom of while further eastward</p>
+<p>Bengal, living still life apart, and taking but small share in the ephemeral its</p>
+<p>The second group may be termed the politics of Hindustan. Southern Muhammadan belt.</p>
+<p>is Gujarat on the west,</p>
+<p>First</p>
+<p>Farther east is Malwa, with a well-defined geographical unit. Mandu as its capital.</p>
+<p>South of Malwa is the little kingdom</p>
+<p>And south of Khandesh is the great realm of the of Khandesh.</p>
+<p>Wedged in between Deccan, ruled by its Bahmanid dynasty. the Northern and the Southern band of Muhammadan states lies Rajputana, deathless and indomitable centuries after exterminating warfare, fast regaining some measure of its old strength through the divisions which have overtaken the politics its principalities the more notable are Marwar,</p>
+<p>Islam.</p>
+<p>all, Mewar, now rapidly rising into a power of the and, above</p>
+<p>To the south of the Southern Muhammadan belt first rank.</p>
+<p>lies another great Hindu powder, the empire of Vijayathere nagar, whose wars with its northern neighbours make up much of the history of Southern India during the fifteenth century while to the east lies the Hindu kingdom of Orissa, politically barrier, more importance, but as a acting little less</p>
+<p>With the effectual, to the southerly expansion of</p>
+<p>Bengal. kingdoms of the Far South we are not concerned.</p>
+<p>They are too remote from Hindustan proper to be of any account in our</p>
+<p>To sum up, estimate of the political situation of that region. then, the distribution of political forces in the middle of the</p>
+<p>There are two great groups of Muhammadan fifteenth century.</p>
+<p>^ There was a contemporary Persian saying</p>
+<p>Badshahi Shah Alam,</p>
+<p>Az Delhi ta Palam.<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup> powers, each group menaced on the south by a formidable Hindu</p>
+<p>I propose to in the outline briefest possible polity. manner, the development of each of these kingdoms, so that, at the end of our survey, we may be in a position to form some estimate of the political forces which have to be reckoned with in Hindustan at the opening of the sixteenth century. shall find it, I think, most convenient to start from the south, and work upwards, finally concentrating the knowledge we have acquired upon a single central point—^the Afghan Kingdom of Delhi.</p>
+<p>The origin of the great Hindu empire of Vijayanagar is very rise from the confusion into certainly took obscure.</p>
+<p>its of Muhammad bin Tughlak plunged which the terrible raids the somewhat decadent Hindu states of the south.</p>
+<p>Suddenly awakened to the necessity of opposing to the forces of Islam some fresh political combination, two Kanarese feudatories of the recently extinguished Hoysala power, Bakka and Harihara, erected a new empire upon the ruins of many old ones.</p>
+<p>Little is known of the personality of the first two rulers both must have been strong men, possessed of political insight, for their</p>
+<p>Bakka is said to have kingdom grew with amazing rapidity. reigned from 1334 to 1367, and his brother from 1367 to 1391.</p>
+<p>kingdom Half century</p>
+<p>Harihara's the was after death, ambassador named visited by an</p>
+<p>Arabian</p>
+<p>Abd-ur-razzak, who has left in his book Matla-us-Sadain, a striking descrip-</p>
+<p>From this description the tion of its power and prosperity. following extracts are taken<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">2</a></sup> the whole of Hindustan there is no rai more absolute.</p>
+<p>Rai is the title by which the kings of that country are designated.</p>
+<p>" The city of Vijayanagar is such that eye has not seen nor ear heard of any place resembling it upon the whole earth.</p>
+<p>It is so built</p>
+<p>Beyond the that it has seven fortified walls, one within the other.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">3</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">4</a></sup> ornaments in their ears and around their necks, arms, wrists, and it may be asked, can have been the</p>
+<p>But what, political importance to Hindustan in the fifteenth century of a kingdom</p>
+<p>The Rayas of so remote</p>
+<p>Briefly the answer is as follows. Vijayanagar were engaged struggle with the in a constant states constituting what I have called the Southern Muhammadan belt, weakening their resources, disturbing their comand thus binations, threatening their effectually safety, preventing any one of them from acquiring such an ascendance over the others as would have exposed Rajputana to a combined attack from its enemies on the south.</p>
+<p>Such is the political influence of Vijayanagar during the fifteenth century and, in smaller degree, the same may be said of its much less important sister state Orissa.</p>
+<p>of Muhammadan</p>
+<p>Southern</p>
+<p>This brings the belt all, to the great Bahmanid kingdom of the powers, and first of</p>
+<p>Like all the Muhammadan kingdoms Deccan.</p>
+<p>of the day,</p>
+<p>The Deccan found its origin in a successful revolt from Delhi. provinces having become troublesome, a court favourite named Zafar Khan, surnamed Bahmani, was despatched to reduce them to</p>
+<p>Finding his task to liking, he declared order.</p>
+<p>his</p>
+<p>Ala-ud din. himself independent</p>
+<p>1347, under the title Until his death in 1358, he reigned prosperously over a vast dominion, stretching from Berar on the north to the River Krishna on the south, and from the ocean the west</p>
+<p>His son Muhammad, who succeeded Indore on the east.'*<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">5</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">6</a></sup> him, was a mighty man of valour, who found ample scope for in struggles with his powerful neighhis fighting proclivities</p>
+<p>The kingdoms were for some time equally hour, Vijayanagar. matched, is no doubt, but there despite the partialities Muhammadan historians, that the expansion of the Bahmanid kingdom was effectually checked, so that later monarchs were fain to devote themselves more particularly to the arts of peace. Of these rulers the most notable was Firoz Shah (1397-1422), who may be called the Akbar of the South.</p>
+<p>Talented and eccenreligion, a great builder, as the ruins tric,^ eclectic in his his capital Gulbarga yet witness, he presided beneficently over</p>
+<p>But perhaps the most notable the golden age of his people. thing about the Bahmanid empire is the disproportion which resources, and existed between size and small its vast its</p>
+<p>The been importance.</p>
+<p>explanation has already political</p>
+<p>But for the restraining influence of Vijayanagar, furnished. the Bahmanid kingdom might well have proved the centre of a fresh Muhammadan polity, embracing all Hindustan.</p>
+<p>As it its power rapidly declined.</p>
+<p>The dynasty became decawas,</p>
+<p>From 1450 onwards the extensive territory was only held dent.</p>
+<p>of the famous Mahmud together by the ability and energy Gawan, whose courage, honesty and enlightenment have passed into a bye-word.</p>
+<p>After his unjust execution</p>
+<p>1481,2 the kingdom split up gradually into a number independent states, of which the most important were Berar (1484-1527), Ahmadnagar (1489-1633), Bijapur (1489-1686), and Golconda</p>
+<p>^ Firoz Shah is said to have had an extremely cultivated taste in wine and women—particularly the</p>
+<p>His haram was popularly latter. supposed to contain ladies of every known nationality. Occidental as well</p>
+<p>It was the king's proudest boast that he could converse as Oriental. with every fair one in her own tongue.<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">7</a></sup></p>
+<p>From (1612-1687).</p>
+<p>of kingdoms there this multiplication resulted, of course, a grave diminution of Muhammadan power in Central India at the opening of the sixteenth century.</p>
+<p>North of the Bahmanid realm, lay the small and relatively insignificant kingdom of Khandesh, which derived its origin from the day when Firoz bin Tughlak appointed one Malik Raja Farrukhi ^ governor of the country between the Satpura- Vindhia range and the Deccan plateau.</p>
+<p>Malik Raja shortly declared his independence, and ruled his small realm wisely and well until his death in 1399.</p>
+<p>His successor, Malik Nasir, attempted to interfere in the Deccan wars, but, as might be expected from the meagreness of his resources, with indifferent</p>
+<p>Under the last notable monarch, Adil Khan Farrukhi success. (1457-1503), great progress was made in the civilisation of the</p>
+<p>The manufacture of gold and silver cloth, as well country. as the making of fine muslins, which still remain the staple industries, were then introduced under state encouragement. For some time the little kingdom lingered on as a political entity, protected very insignificance, until last its Akbar's reign saw its close.</p>
+<p>Like the small states of fifteenthcentury Italy, it was the home of much quiet prosperity.</p>
+<p>Its political importance is slender but it affords a good example of the manner in which the amenities of life may flourish under conditions which prohibit the exercise of the arts of politics.</p>
+<p>North again of Khandesh, lay the kingdom of Malwa. first governed by a local Rajput dynasty, the land had been annexed</p>
+<p>1304 by independence</p>
+<p>Ala-ud-din</p>
+<p>Its</p>
+<p>Kliilji. dates from the appointment of Dilawar Khan Ghori, a Delhi nobleman, viceroy</p>
+<p>Quickly consolidating his</p>
+<ol>
+<li>position, in 1401 he declared himself king, founding a state</li>
+</ol>
+<p>^ The story of this man's rise to favour, as told in the popular legend, of contemporary manneis.</p>
+<p>Sultan is, whether true typical false, Firoz, when on a hunting expedition, found himself separated from his fire of a solitary hunter, who</p>
+<p>He came upon the retinue as night fell. invited him to share the meal which was being prepared.</p>
+<p>So excellent was the camp-cooking that the Sultan, revealing his identity, promptly</p>
+<p>From this day onwards, MaUk's rise took the stranger into his service. was so rapid that the surname Farrukhi (fortunate) was bestowed upon him, and by him was transmitted to the dynasty he founded.</p>
+<p>On the subsequent history which lasted until of the</p>
+<ol>
+<li>kingdom we cannot dwell it to say that throughout suffice the whole of its short career, Malwa suffered by its proximity to the rising Rajput power of Mewar, which was far too strong</li>
+</ol>
+<p>Hoshang Shah (1405-1435), the greatest of its kings, for succeeded in holding his own for some time but towards the end of his reign, the great Rana Kumbha of Mewar proved ambitious Mahmud Khan</p>
+<p>1440 the</p>
+<p>Khilji, irresistible. who, as Wazir, had seized the throne in 1435, was ignominiously defeated and captured by the Rajputs under Rana Kumbha. By the end of the fifteenth century the affairs of the kingdom are completely dominated by Rajputs.</p>
+<p>Hindus occupy the</p>
+<p>\: and the famous Rajput chieftain leading positions in the state</p>
+<p>When Medni Rao plays the part of kingmaker.</p>
+<p>the puppet king Mahmud</p>
+<p>II., wearied of Hindu domination, invokes the aid of the King of Gujarat, Medni Rao calls in Rana Singram Singh of Mewar, who not only hales Mahmud captive to Chitor in 1519, but carries war into the sphere of Gujarat by storming and capturing Ahmadnagar in 1520.</p>
+<p>is in the internal politics of Malwa that we see most clearly the working of that growing Rajput predominance which is the leading factor in the political situation at the beginning of the sixteenth century.</p>
+<p>Last of the Muhammadan kingdoms of the South, comes</p>
+<p>This province had been conquered by the forces of Gujarat. Islam in 1196, and continued to be subject to the Kings Delhi, at any rate in name, until the time of Timur's invasion. For the whole of the previous decade signs of disorder had been an administrator of marked apparent and Muzaffar Khan, ability, had been despatched from Delhi to restore good govern-</p>
+<p>Throwing off the yoke of the Sultan, he set up in 1396 ment. an independent kingdom which</p>
+<p>In 1410 lasted until</p>
+<ol>
+<li>Muzaffar was poisoned by his grandson, Ahmad Shah, who, despite the unpromising beginning of his reign, proved an able</li>
+</ol>
+<p>He made head against the great Sultan and successful ruler. Hoshang of Malwa, regulated the army, he placed the finances upon a sound footing, and he laid the foundation for the future greatness of Gujarat under Sultan Mahmud Bigarha ruler, whose reign still remembered as (1459-1511).</p>
+<p>This a golden age, was singularly fortunate both in home and foreign</p>
+<p>Not only did he maintain good peace, and encourage politics. trade he succeeded, in addition, in opposing the formidable Rajput confederacy, extending his dominions by the conquest of Junahgarh and Champanir.</p>
+<p>His successor, MuzafEar less favoured by was, however,</p>
+<p>In attempting to fortune. prevent Malwa from falling entirely under Hindu domination, he became involved in a disastrous war with Mewar.</p>
+<p>At hie and when Babur there was death, a disputed succession entered India on his fifth expedition, he found Gujarat distracted by internal troubles.</p>
+<p>We now come to Rajputana, which at the the close fifteenth century has begun once more to loom large on the</p>
+<p>Mewar, premier horizon.</p>
+<p>long recognised the political confederacy, had been of the Rajput state raised to great able Kumbha, whose power under the reign years fifty witnessed the thirty-two out the (1419-69)</p>
+<p>erection eighty-four fortresses by which his realm was defended.</p>
+<p>his Muhammadan the attempts successfully resisted all neighbours to check his rising power, and in 1440, at the head</p>
+<p>100,000 horse and foot of forces estimated at the figure and 1400 elephants, he inflicted a crushing defeat upon the combined forces of Malwa and Gujarat.</p>
+<p>After his murder in 1469, his work was carried on by his successor Rai ^lal, whose reign was, however, disturbed by the far-famed feuds of three knightly sons, Singram Singh, Prithwi Raj, and Jai Mai. length in 1509, Singram Singh succeeded. to the throne by the</p>
+<p>In his reign, Mewar reached the zenith death of his brothers.</p>
+<p>" Eighty thousand horse, seven the of her glory.</p>
+<p>rajas highest rank, one hundred and four chieftains with five hundred</p>
+<p>He controlled, war elephants, followed him into the field,"</p>
+<p>the resources</p>
+<p>Rajasthan. directly indirectly, entire Eighteen pitched battles did he gain against the Kings of Delhi and Malwa no force in Hindustan could face him in the field.</p>
+<p>*' There was not a single As Shaikh Zain afterwards wrote ruler of the first rank in all these great countries like Delhi, Gujarat, and Mandu, who was able to make head against him.</p>
+<p>infidel flaunted over two hundred cities The banners of the inhabited by people of the Faith."</p>
+<p>Such was the power of the Hindu confederacy, and such the decline of the resources of Islam, when the balance was once more turned against the Rajputs by the coming of Babux and his Turkish warriors from the north.</p>
+<p>The Muhammadan states of the Northern Circle need not occupy much of our time.</p>
+<p>The little province of Sindh, the of Islam</p>
+<p>India, was too earliest advance scene of the into remote from Delhi to be effectually controlled from the capital.</p>
+<p>local Rajput the century the the course thirteenth dynasty, the Sumeras, had been subdued</p>
+<p>\: but in 1336 another Rajput dynasty, the Jams of the Sumana tribe, re-established</p>
+<p>They ruled the kingdom until 1520, when their independence. it was conquered by Shah Beg Arghun, the governor of Qandahar, who was seeking a realm which would remove him from</p>
+<p>Shah Beg's son, Shah Husain, the sphere of Babur's activities. consolidated his conquest by annexing Multan and extinguishlocal Lunga dynasty.</p>
+<p>The province was ing the finally united to Delhi in 1590, and throughout the whole of its history exercised but little influence upon the politics of Hindustan.</p>
+<p>From the earliest days of its</p>
+<p>Bengal now demands a word. conquest by the Muhammadans, it had manifested a self-sufficiency which had tended to isolate it from the main stream nominal continued subjection</p>
+<p>Delhi politics. throughout the thirteenth century, but in the reign of Muhammad bin Tughlak it revolted.</p>
+<p>After a brief period of complete seized by Shams -ud-din, who ruled anarchy, the power was from 1344 to 1357.</p>
+<p>The dynasty he founded lasted until 1386, when after another period of anarchy, the throne came into the possession of a Hindu zamindar named Raja Kans, whose</p>
+<p>During most family reigned</p>
+<p>1426.</p>
+<p>the until fifteenth century, power continued in the hands the</p>
+<p>Abyssinian mercenaries, who royal bodyguard and in constituted the</p>
+<p>Malik Andil, ascended the throne with 1461 slave, their</p>
+<p>He ruled in great splendour for more than thirty support.</p>
+<p>and maintaining encouraging years, excellent order, trade, building lavishly, but taking little share in external politics.</p>
+<p>no dynasty, and founded before the beginning of the had sixteenth century successful revolution placed the Wazir, Saiyid Sharif, on the throne with the title of Ala-ud-din. He reigned until 1523, when he was succeeded by Nasib, his</p>
+<p>As may be gathered from this brief survey, Bengal was son. of small importance as a factor in the politics of Hindustan.</p>
+<p>it was commercial, It interfered very little with its neighbours literary, and artistic.</p>
+<p>The same may well be said of Jaunpur, at any rate, in the heyday of an independent kingdom, its prosperity. dates from 1394, the time when Mahmud bin Tughlak raised minister, the eunuch Khwaja Jahan, to the governorship his of the country which constitutes the bulk of the United Provinces of modern India.</p>
+<p>The governor soon declared himself</p>
+<p>Under with the</p>
+<p>Malik-us-sharq} independent, title his son, Ibrahim</p>
+<p>Shah</p>
+<p>(1401-1440), the power adopted of the kingdom ruled from Jaunpur grew</p>
+<p>That monarch apace. maintained independence, consolidated dominions, his his politics, and devoted kept himself the clear foreign and encouragement architecture, industry, agriculture.</p>
+<p>kingdom grew compact and Under rule the peaceful his strong—so successor, Mahmud much indeed, that his felt himself encouraged to make a bid Shah for</p>
+<p>(1440-57), empire on the extinction of the Saiyid dynasty.</p>
+<p>But Bahlol Lodi, the Viceroy of the Panjab, proved at once too quick and too powerful, so that Mahmud was forced to an ignominious</p>
+<p>His death in 1457 was followed by a period of intrigue retreat. and murder, from which emerged triumphant the last of the Sharqi kings, Husain Shah.</p>
+<p>Vain, ambitious, but able withal,</p>
+<p>Orissa from ancient Hindu dynasty conquered its attacked Gwalior, and forced the Raja to pay tribute.</p>
+<p>But unfortunately for himself, in 1473 he was led to make an unprovoked attack upon Bahlol Lodi.</p>
+<p>The Delhi monarch, like the honest man he was, attempted to make terms but all<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">8</a></sup> accommodation having proved impossible, he marched out, defeated the aggressor in three pitched battles, and seized his enemy's</p>
+<p>Jaunpur.</p>
+<p>Five the years eastern capital, later, realm was formally re-annexed to Delhi.</p>
+<p>We now come to the Kingdom of Delhi itself, of which the hisk)ry is too well known to detain us long.</p>
+<p>In 1451, the so-called Saiyid dynasty came to an end by the abdication of the feeble Shah Alam, and the powerful Afghan families who ruled the Panjab in his name put forward their own most prominent</p>
+<p>He was a man, Bahlol of the Sahu Khail, of the Lodi tribe. good fighter, a simple-natured man who hated display, but above all things, a far-sighted politician, who based his power upon the allegiance of men of his own blood, and realised to the full the manner in which this allegiance was to be won and retained.</p>
+<p>The following extract from the Tarilch-i-Daudi illustrates the impression he made upon contemporaries ^</p>
+<p>" In his social meetings he never sat on a throne, and would not</p>
+<p>; and even during public audiences, he did not allow his nobles to stand occupy the throne, but seated himself upon a carpet.</p>
+<p>Whenever he wrote a firman to his nobles, he addressed them as Masnad 'Ali; and if at any time they were displeased with him, he tried so hard to pacify them that he would himself go to their houses, ungird his sword from bis waist, and place it before the offended party nay, he would sometimes even take off his turban from his head, and</p>
+<p>' If you think me unworthy forgiveness, saying: solicit the station I occupy, choose some one else, and bestow on me some other</p>
+<p>He maintained a brotherly intercourse with all his chiefs and office.'</p>
+<p>If any one was ill, he would himself go and attend on him." soldiers.</p>
+<p>Being blessed vith a disposition of this kind, Bahlol was able as King of Delhi to confirm the allegiance of the tribesmen with whose help he had formerly ruled the Panjab.</p>
+<p>Delhi and its surroundings were quickly reduced to order by his strong hand, and towards the end of his reign he was able, as we have already seen, to re-annex the kingdom of Jaunpur, which had been independent for three-quarters of a century.</p>
+<p>His power was, however, personal rather than official, resting as it did<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">9</a></sup> upon the swords his tribesmen, who lent him their support, not because he was king, but because he was a popular</p>
+<p>The Tarikh-i-Sher ShaM hereditary chieftain.</p>
+<p>full of passages which throw a vivid light upon his peculiar position. The following is an example</p>
+<p>" Sultan Bahlol was at Dipalpur when he heard the distressing intelligence of the siege of Delhi, and he said to his nobles and</p>
+<p>' The countries of Hind are broad and rich, and their ministers</p>
+<p>In my own land</p>
+<p>I have many kings are of Indian extraction. kinsmen renowned for their valour and strength, who are pressed for</p>
+<p>Were they here they would be relieved from the cona livelihood. tempt of poverty, and I could grasp Hind and destroy my enemies.*</p>
+<p>" His chiefs replied</p>
+<p>It is expedient under present circumstances that His Majesty the Sultan should send letters to the chiefs</p>
+<p>" God in His goodness of the tribes in the Roh country to this effect has granted the kingdom of Delhi to the Afghans, but the other kings of Hind wish to expel them from the country.</p>
+<p>The honour of our women is concerned the lands of Hind are broad and rich, and can afford maintenance to many.</p>
+<p>Come, then, to this country</p>
+<p>; the name indeed of sovereignty shall remain with me, but whatever countries we may conquer shall be shared between us as brothers. Sultan Mahmud is now besieging Delhi, where the families of the Afghans are.</p>
+<p>If you feel disposed to assist me, you must do so now, and with a large force." '</p>
+<p>. The king, approving of this advice,</p>
+<p>On receipt issued firmans to the chiefs of the various Afghan tribes. of the finnans, the Afghans of Roh came, as is their wont, like ants and locusts, to enter the king's service." ^</p>
+<p>That the new monarchy he founded was largely personal is proved by the history of his son and successor, Nizam Khan,</p>
+<p>He ascended who ruled as Sultan Sikandar from 1489 to 1517.</p>
+<p>opposition, but found that the throne without serious his father's place was one not easy to fill.</p>
+<p>Although he was nomiruler over the Panjab, Delhi and Jaunpur, the country nal was actually in the hands of vassals upon whose allegiance his power depended. As the author of the Waqi'at-i-Mushtaki s&amp;ys<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">10</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">11</a></sup> time the Lohanis and Farmulis predominated.</p>
+<p>The districts</p>
+<p>Oudh, Ambala Saran and Champaran were held by Mian Husain and Hodhna by Mian Muhammad Kala Pahar</p>
+<p>Kanauj by Mian</p>
+<p>Thanesar, and Shahabad by Mian 'Imad Gadai</p>
+<p>Shamsabad,</p>
+<p>Muhammad:</p>
+<p>Khan,</p>
+<p>Mian and Marahra</p>
+<p>Tatar brother Hariana, Desua, and other detached parganas by Khwajagi Shaikh Said.</p>
+<p>'* The chief of the Sarwanis was Azam Humayun, and the prin-</p>
+<p>\:—Mahmud Khan, who had cipal chieftains of the Lodis were four</p>
+<p>Mian 'Alam, to whom Etawah and Chandwa were Kalpi in jagir</p>
+<p>Mubarak Khan whose jagir was Lucknow</p>
+<p>\: and Daulat assigned</p>
+<p>Among the Sahu-Khails, the chiefs were Khan who held Lahore. Husain Khan and Khan Jahan, both from the same ancestor as</p>
+<p>Husain Khan, son of Firoz Khan, and Qutb Khan Sultan Bahlol Lodi Sahu-Khail.</p>
+<p>" Some kept great establishments.</p>
+<p>Azam Humayun, Jagirdar of Karra, used to buy 2000 copies of the Qoran every year, had</p>
+<p>Among his command, and under</p>
+<p>700 45,000 horse elephants.</p>
+<p>note, were Daulat Khan, who had 4000 cavalry those lesser</p>
+<p>Firoz Khan Ali Khan Ushe, who had 4000</p>
+<p>Sarwani, who also</p>
+<p>Among had more other were</p>
+<p>6000.</p>
+<p>nobles, there</p>
+<p>26,000 dis-</p>
+<p>Ahmad Khan also, the son of Jumal Khan Lodi Sarang tributed. Khani, when he was appointed to Jaunpur, had 20,000 cavalry under him."</p>
+<p>This period of openhanded rule was subsequently regretted</p>
+<p>The the Afghan a Golden</p>
+<p>Age.</p>
+<p>historians dynasty, of the Mughal emperors, are never tired of writing in the time describing the good old days of Sultan Sikandar.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">12</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">13</a></sup></p>
+<p>A new sort of peaceful, honest, straightforward way.</p>
+<p>life obtained, for people high and low were polite, and seK-respect, integrity and devotion to religion prevailed, like as had never been the case in</p>
+<p>The study of belles lettres was not neglected. former reigns. Factory establishments were so encouraged that all the young nobles and soldiers were engaged in useful works.</p>
+<p>All the nobles and soldiers of Sikandar were satisfied each of his chiefs was appointed to the government of a district, and it was his especial desire to gain the good-will and affections of the body of the people.</p>
+<p>For the sake of his officers and troops, he put an end to war and disputes with other monarchs and period, and the closed the nobles the contention and with the road contented himself strife. territory bequeathed him by his father, and passed the whole of his life in the greatest safety and enjoyment, and gained the hearts of high and low."</p>
+<p>It may well be imagined that a tactless or unpopular ruler could involve strange confusion.</p>
+<p>this polity inextricable Sikandar's son, Ibrahim, though brave, was haughty, morose, and suspicious.</p>
+<p>The result was disastrous.</p>
+<p>Not only did he alienate the nobles upon whose support his power rested not only did he drive into active opposition the very men he ought</p>
+<p>\: but, to make matters worse, to have conciliated at all hazards he attempted to play the tyrant.</p>
+<p>cruelties and crimes</p>
+<p>His all the good work father and grandfather. destroyed his The kingdom of Delhi was the Panjab and Jaundistracted pur were in open revolt twice had Ibrahim been defeated by theRajputs.i</p>
+<p>Such, then, was the political situation in Hindustan at the</p>
+<p>The Muhammadan powers opening of the sixteenth century.</p>
+<p>their own distracted by the Rajput were weak, divisions led by Mewar, was ready almost seize the confederacy,</p>
+<p>But empire which within</p>
+<p>Fates lay grasp.</p>
+<p>the willed its</p>
+<p>That Singram Singh was cheated of his prize, that otherwise. the forces of Islam were re-established, that the Rajputs were doomed to endure rather than enjoy, was the result achieved</p>
+<p>&gt; Tod, Annals of MewcWt chapter is</p>
+<p>Zahir-ud-din Muhammad, by a single remarkable individual, surnamed Babur, the Tiger.'-</p>
+<p>It is with his life-story, perhaps the most romantic in the whole course of Oriental history, that the following pages are concerned.<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">14</a></sup></p>
+<p>CHAPTER Authorities.—Babur - nama</p>
+<p>Tarikh - i - Rashidi</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0023.jpg" alt="Page 23 of the scan: a picture, a plate or a page with little text." loading="lazy" width="495" height="778">
+<figcaption><strong>Scan page 23.</strong> Page 23 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0040.jpg" alt="Page 40 of the scan: a picture, a plate or a page with little text." loading="lazy" width="495" height="778">
+<figcaption><strong>Scan page 40.</strong> Page 40 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 21–40 of the <a href="https://archive.org/details/empirebuilderofs00willrich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>The empire of Shah Alam stretches from Delhi to Palam."</p>
+<p>Palam is a village quite close at hand.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>From our former relation, and well-adjusted narrative, well-informed readers will have ascertained that the writer Abd-ur-razzak had arrived at the city of Vijayanagar.</p>
+<p>There he saw a city exceedingly large and populous, and a king of great power and dominion, whose kingdom extended from the borders of Sarandip to those of Gulbarga, and from Bengal to Malabar, a space of more than 1000</p>
+<p>The country</p>
+<p>is for the most part well cultivated and parasangs. fertile, and about three hundred good seaports belong to it.</p>
+<p>There</p>
+<p>hills and are more than 1000</p>
+<p>elephants, lofty as the</p>
+<p>gigantic as</p>
+<p>The army consists of eleven lacs of men (1,100,000). demons. circuit of the outer wall there is an esplanade extending for about fifty yards, in which stones are fixed near one another to the height of a man ; one half is buried firmly in the earth, and the other half it, so that neither foot nor horse, however bold, can rises above advance with facility near the outer wall.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>The fortress is in the form of a circle, situated on the summit of hill, and is made of stone and mortar, with strong gates, where guards are always posted, who are very diligent in the collection of taxes (jizyat).</p>
+<p>"The seventh fortress</p>
+<p>is placed in the centre of the others, and occupies ground ten times greater than the chief market of Hirat.</p>
+<p>From the northern gate In that is situated the palace of the king.</p>
+<p>is a distance of two statute of the outer fortress to the southern parasangs, and the same with respect to the distance between the eastern and western gates.</p>
+<p>first, second, and third</p>
+<p>Between the</p>
+<p>From the</p>
+<p>fields, gardens, and houses. walls, there are cultivated third to the seventh fortress, shops and bazars are closely crowded</p>
+<p>By the palace of the king there are four bazars, situated together. opposite to one another.</p>
+<p>That which lies to the north</p>
+<p>is the imperial palace or abode of the Rai.</p>
+<p>At the head of each bazar, there is a lofty arcade and magnificent gallery, but the palace of the king</p>
+<p>The bazars are very broad and long, so is loftier than all of them.</p>
+<p>flowers, notwithstanding that they place high that the</p>
+<p>sellers stands before their shops, are yet able to sell flowers from both sides. Sweet-scented flowers are always procurable fresh in that city, and they are considered as necessary sustenance, seeing that without them</p>
+<p>The tradesmen of each separate the people could not even</p>
+<p>exist.</p>
+<p>The guild or craft have their shops close to one another.</p>
+<p>jewellers sell their rubies and pearls and diamonds and emeralds openly in the bazar.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>This country is so well populated that it is impossible in a reasonable space to convey an idea of it.</p>
+<p>In the king's treasury there are chambers, with excavations in them, filled with molten gold, forming one mass.</p>
+<p>All the inhabitants of the country, whether high or low, even down to the artificers of the bazar, wear jewels and gilt&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Elliot and Dowson, iv. 106-107.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Zafar Khan seems to have made a great impression upon the men of his day, to judge from the number of legends which deal with his rise from obscurity to eminence.</p>
+<p>The favourite story is this</p>
+<p>In his youth he was the servant of a Brahman, named Ganga.</p>
+<p>While ploughing his master's field, the young man turned up a pot of gold coins, which he promptly delivered to his master.</p>
+<p>Ganga, struck by the honesty of the servant, east his horoscope, and, discovering that he was destined for</p>
+<p>When a suitgreat things, had him educated along with his own sons. able opportunity offered, the young man was taken to Delhi, where he quickly rose to favour and eminence.</p>
+<p>It was in gratitude to his old master, the legend runs, that Zafar Khan assumed the surname Bahmani.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>The</p>
+<p>false accusation and</p>
+<p>violent death of this upright minister constitute one of the tragedies of mediaeval India.</p>
+<p>His enemies forged a letter under his seal, which purported to invite the Raja of Orissa to</p>
+<p>The date of his judicial murder is commemorated invade the kingdom. in the two popular tarikhs</p>
+<p>(" The unjust slaying.")</p>
+<p>Qutl-i-na haqq.</p>
+<p>Bi gonah, Mahmud Oawan shahid shud. {" Guiltless, Mahmud</p>
+<p>Gawan became a martyr.")&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>King or Prince of the East&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Elliot and Dowson, iv. 436-437.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>One half of</p>
+<p>the whole country was assigned in ja^ir to the</p>
+<p>At this Farmulis, and the other half to the other Afghan tribes.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Elliot and Dowson. iv. 306-307. The following is a typical extract&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Every business had</p>
+<p>its appointed time, and</p>
+<p>an established</p>
+<p>. He always behaved to the nobles custom was never changed. and great men of his time in the way he did on the first day of the</p>
+<p>. Every chief had his appointed post in his presence, interview.</p>
+<p>The Sultan daily received an account of the where he always stood.</p>
+<p>all things, and an account of what had happened in the prices of</p>
+<p>the Empire.</p>
+<p>perceived</p>
+<p>the</p>
+<p>slightest different</p>
+<p>districts</p>
+<p>of anything wrong, he caused instant inquiries to be appearance made about</p>
+<p>business was</p>
+<p>carried on</p>
+<p>in a</p>
+<p>his</p>
+<p>reign,&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Elliot and Dawson, iv. 448-449.&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>As Mr. Vincent Smith has pointed out {Akhar, 9, note 2), the Turki word Babur (tigris regalis) has no connection with the Arabic Babar, " a</p>
+<p>Cf. Redhouse, Turkish Lexicon, and Steingass,</p>
+<p>Persian- English lion." Dictionaryy s.n.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="list-of-illustrations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: LIST OF ILLUSTRATIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

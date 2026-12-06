@@ -1,0 +1,941 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-fatawa-alamgiri-english-translation-compress-text/slavery.html">
+<link rel="prev" href="fosterage.html">
+<link rel="next" href="parentage.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. SLAVERY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-slavery" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. SLAVERY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Fatawa Alamgiri (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="digest-of-moohummudan-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+DIGEST OF MOOHUMMUDAN LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fosterage.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOSTERAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. SLAVERY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="slavery.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. SLAVERY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-slavery" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 SLAVERY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="parentage.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PARENTAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maintenance.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MAINTENANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pre-emption.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PRE-EMPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gift.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. GIFT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appropriation.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. APPROPRIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wills.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. WILLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="furaiz-or-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. FURAIZ, OR INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="claims-and-judicial-proceedings.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CLAIMS AND JUDICIAL PROCEEDINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sale.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SALE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-technical-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF TECHNICAL WORDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-slavery" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 SLAVERY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-slavery">Chapter 5: SLAVERY<a class="headerlink" href="#chapter-5-slavery" title="Permanent link">&para;</a></h1>
+<h2 id="51-slavery">5.1 SLAVERY<a class="headerlink" href="#51-slavery" title="Permanent link">&para;</a></h2>
+<p>THE original condition of the race of Adam is freedom.!</p>
+<p>Man is by nature But for their security in this condition, one of two things free. is necessary ; religion (by which is meant the Mussulman faith), and the protection of the Mussulman territory,? which is essentially free?</p>
+<p>This protection can be obtained by unbelievers only on the condition of submission.</p>
+<p>Moreover, it is supposed to be the duty of all men to embrace the Mussulman religion, or to submit to the dominion of the true believers ; and until they adopt one or other of these alternatives they are Hurbees, or enemies, and deemed to be moobah, or optional,‘ as a consequence or punishment of their fault.°</p>
+<p>They are even classed with inanimate things, so that all unbelievers who are not zummees, or the subjects of some Mussulman state, are thus liable to be reduced to a state of property,® like things which were originally common by nature.</p>
+<p>When the Imam or head of the Mussulman community</p>
+<p>Infidels conquered<sup id="fnref:p421-1"><a class="footnote-ref" href="#fn:p421-1">1</a></sup><sup id="fnref:p421-2"><a class="footnote-ref" href="#fn:p421-2">2</a></sup><sup id="fnref:p421-3"><a class="footnote-ref" href="#fn:p421-3">3</a></sup><sup id="fnref:p421-4"><a class="footnote-ref" href="#fn:p421-4">4</a></sup><sup id="fnref:p421-5"><a class="footnote-ref" href="#fn:p421-5">5</a></sup><sup id="fnref:p421-6"><a class="footnote-ref" href="#fn:p421-6">6</a></sup></p>
+<p>has subdued a country by force of arms, prisoners, or such by Mussulmans may of the inhabitants as have fallen into his hands, are at his be reduced to slavery.</p>
+<p>absolute disposal, and may be lawfully reduced to slavery, oreven put todeath.'</p>
+<p>Before commencing war, it is proper to invite the inhabitants of the country about to be invaded to embrace the true faith; but, as they are without the pale of the law, no penalty is incurred by the neglect of this precaution.?</p>
+<p>In like manner, if two or more Mussulmans, or persons subject to Mussulmans, should enter into a foreign country without the permission of the Imam, and merely for the purpose of pillage, and should seize some of the property of the inhabitants, and secure it within the Mooslim territory, the property would be theirs.*</p>
+<p>The same principle seems equally applicable to the foreigners themselves, whose persons as well as property are moobah, as already mentioned.</p>
+<p>When Turks have subdued Room,‘ and have made cap- Infidels conquered tives of the inhabitants, or seized their effects, they beby infidels come the proprietors of them ; and if the Turks should be may be purchased conquered by the Mussulmans, the latter may lawfully as slaves appropriate whatever of Room they may find in the posby Mussulmans.</p>
+<p>session of the former, even though there should have been a treaty of peace between the people of Room and the</p>
+<p>Mussulman community.®</p>
+<p>Or if a Mussulman should enter the Turkish territory under a safe conduct, he may lawfully purchase from the inhabitants the persons or property of the people of Room.®</p>
+<p>So, also, when a Mussulman enters a foreign country under protection, and purchases from one of the people his son, and brings him against his will within the Mooslim territory, he becomes his proprietor ; though, according to the majority of doctors</p>
+<p>(whose opinion is held to be correct), he would not be so<sup id="fnref:p422-1"><a class="footnote-ref" href="#fn:p422-1">7</a></sup><sup id="fnref:p422-2"><a class="footnote-ref" href="#fn:p422-2">8</a></sup><sup id="fnref:p422-3"><a class="footnote-ref" href="#fn:p422-3">9</a></sup><sup id="fnref:p422-4"><a class="footnote-ref" href="#fn:p422-4">10</a></sup><sup id="fnref:p422-5"><a class="footnote-ref" href="#fn:p422-5">11</a></sup><sup id="fnref:p422-6"><a class="footnote-ref" href="#fn:p422-6">12</a></sup></p>
+<p>Legal qualities established in a woman pass from her</p>
+<p>A child in respect of to her offspring.</p>
+<p>Hence, the child of a free woman is free, slavery and the child of a slave mother is in all cases a slave, follows the condition except only when acknowledged by her master as his own of its offspring, which makes it free.'</p>
+<p>mother.</p>
+<p>From what has been stated, it may, I think, be inferred,</p>
+<p>Who are lawful that the following persons are recognized by the Moohumslaves acmudan law as slaves :—First, persons who, being neither cording to</p>
+<p>Moohum- Mussulmans nor the subjects of any Mussulman state, mudan have been captured in public or private warfare, or bought law. from their captors, or foreign and unbelieving parents, and brought against their own will and secured within the Mussulman territory. Secondly, the descendants, through females, of females so circumstanced.?</p>
+<p>In an extract from the Mooheet, cited in the ‘ Principles and Precedents of Moohummudan Law’ (App. p. 65), it is stated that the sale of a freeman is unlawful, except when he is unable to pay property for which he is liable, or is nearly dead of hunger, and sees no means of preserving his life otherwise than by the sale of himself, or is reduced by famine to such an extremity that it is lawful for him to eat a dead body, but rather than do so he prefers to sell himself.</p>
+<p>From which it would seem that the sale of a freeman by himself in the excepted cases is lawful. freeman, however, if a Mussulman, or subject to Mussul-<sup id="fnref:p423-1"><a class="footnote-ref" href="#fn:p423-1">13</a></sup><sup id="fnref:p423-2"><a class="footnote-ref" href="#fn:p423-2">14</a></sup> mans, is not moobah under any circumstances; and it is not certain that the author of the Mooheet had any such in his view.</p>
+<p>It is also worthy of remark that, though it has been by no means an uncommon practice in India for parents in a famine to sell their children to save them from starving, this extract from the Mooheet does not appear to have been introduced by the compilers of the Futawa Alumgeeree into that digest. There is no doubt, however, that a freeman may let himself to hire, and that the hiring may be effected by the word sale when a time is limited.' But it has been said that he cannot hire himself for any great length of time, such as seventy years, as that would be a mere pretext; and whatever the term may be, it would be cancelled by the death of either party.?<sup id="fnref:p424-1"><a class="footnote-ref" href="#fn:p424-1">15</a></sup><sup id="fnref:p424-2"><a class="footnote-ref" href="#fn:p424-2">16</a></sup></p>
+<p>CHAPTER II. OF THE GENERAL CONDITION OF SLAVES, AND OF SLAVES</p>
+<p>AS INHIBITED AND LICENSED. A save is the property of his master, and is therefore a</p>
+<p>Condition fit subject for inheritance and all kinds of lawful contracts.</p>
+<p>of a slave He is also subject to his master’s power; insomuch that spect to his if a master should kill his slave he is not liable to retaliamaster, tion.! With female slaves a master has the milk-i-mootdt, or right of enjoyment, as already frequently observed; and his children by them, when acknowledged, have the same rights and privileges as his children by his wives.</p>
+<p>A slave’s power over himself is necessarily suspended</p>
+<p>His genewhile he is subject to that of another.</p>
+<p>He is accordingly ral disabilities. incompetent to anything that implies the exercise of authority over others.</p>
+<p>Hence, a slave cannot be a witness,? or a judge,’ or an executor or guardian to any but his master and his children ;‘ neither can he inherit from anyone, and a bequest to him is a bequest to his master.®</p>
+<p>A slave is inhibited or prevented from engaging in any</p>
+<p>Inhibited and manner of business, lest he should impair his master’s licensed rights over him; but the inhibition can be removed by a slaves. licence.</p>
+<p>A slave who is not licensed is termed muhjoor, from hur, inhibition.</p>
+<p>A slave who is licensed is termed mazoon, from izn, permission.<sup id="fnref:p425-1"><a class="footnote-ref" href="#fn:p425-1">17</a></sup><sup id="fnref:p425-2"><a class="footnote-ref" href="#fn:p425-2">18</a></sup><sup id="fnref:p425-3"><a class="footnote-ref" href="#fn:p425-3">19</a></sup><sup id="fnref:p425-4"><a class="footnote-ref" href="#fn:p425-4">20</a></sup><sup id="fnref:p425-5"><a class="footnote-ref" href="#fn:p425-5">21</a></sup><sup id="fnref:p425-6"><a class="footnote-ref" href="#fn:p425-6">22</a></sup> is a remission or abatement of right, without any limitation in respect of time, place, or kind of business. It is constituted by the master saying to his slave, ‘I have licensed thee to trade.’ Though the licence be for a day, or a month, it continues until the slave is again inhibited.</p>
+<p>As it is established by express words, so also it may be inferred from the master’s conduct.</p>
+<p>Thus, when a master has seen his slave buying or selling, and has remained silent, the slave becomes licensed generally, though the particular act of disposal requires a special sanction in words to render it lawful ; and it is only for what may take place subsequently that the slave is licensed.</p>
+<p>Though the licence were for one particular kind of business to the exclusion of all others, the slave would still be licensed for all; and it makes no difference whether the master expressly forbids all others, or is merely silent with regard to them.</p>
+<p>A licensed slave may buy or sell, even at a great made- What a licensed quacy of price, according to Aboo Huneefa; but the two slave may disciples held that if the inadequacy be very glaring, the and may not do. sale is not lawful.</p>
+<p>The slave may also appoint an agent for purchase or sale, and give and accept a pledge. So also -he may take land in lease, or give or hold it in moozaraitt,! and give and take property in moozarubut.?</p>
+<p>But he cannot marry without the permission of his master, nor give a slave in marriage, nor make a gift, nor bestow a dirhem in charity, though he may do so with fooloos, or even silver under the value of a dirhem.</p>
+<p>He may, however, acknowledge a business debt, and his acknowledgment is valid, whether assented to or denied by his master.</p>
+<p>He may also be sued for matters relating to trade or business, and testimony may be received against him without requiring the presence of his master.</p>
+<p>The debts which a licensed slave may contract are of Debts of a licensed three kinds: First, debts that attach to his person, without slave are of any difference of opinion, and these are debts incurred by different kinds.<sup id="fnref:p426-1"><a class="footnote-ref" href="#fn:p426-1">23</a></sup> the destruction of property.</p>
+<p>Second, debts which, by general agreement, do not attach to his person, such as the ookr for consummation of a marriage entered into without his master’s permission. Third, debts with regard to which there is some difference of opinion; and these are debts contracted in the usual course of business and dealing.</p>
+<p>When creditors bring a licensed slave before the judge</p>
+<p>Debts for which he on account of debts contracted in the course of trade and may be business, and the master is present, the slave may be sold sold; if his gains and available property are not sufficient for their payment; but be cannot be sold in his master’s absence.</p>
+<p>When a judge has sold a slave in the presence of his master, the proceeds are to be divided among his creditors, and if there be any surplus it is to be paid to the master.</p>
+<p>If the proceeds are insufficient to pay all the debts, the creditors are to be paid rateably as far as the proceeds will go.</p>
+<p>For the difference they have no remedy unless the slave be emancipated, when they can proceed against him; but they have no recourse against his master, even though he should become the purchaser of the slave.</p>
+<p>The debts contracted in business by a licensed slave and which attach to attach to his gains and acquisitions by gift or alms, whether his gains acquired before or after the debts were contracted.</p>
+<p>But and acquisitions. the debts do not attach to the capital stock given to him by his master to begin business with, if the articles comprising it can be distinguished from the other property in his possession.</p>
+<p>Nor can his master be called upon to refund any part of the zureeba (or stipulated allowance which he was to have received out of the slave’s gains) that may have actually been paid to him.</p>
+<p>It was a question between Aboo Huneefa and his dis-</p>
+<p>Question as to the ciples whether the master of a licensed slave has aright to master’s his gains when he isindebt.</p>
+<p>According to the former, he right to his gains has no such right if the gains are wholly absorbed by the when he is debts, but otherwise he has; while according to the disin debt. ciples, the existence of debt does not prevent the master’s right of property in the gains, though it prevents him from disposing of them when the fact of the slave’s being in debt is established.</p>
+<p>A licence may be cancelled by inhibition at any time. How the licence is But the inhibition must be made known in the same way cancelled. ag the licence was made known.</p>
+<p>That is, if the licence was intimated generally in the market-place, the inhibition must be intimated in the same public manner ; while if the licence were granted in the presence of one, two, or three persons, the inhibition may be imposed in their presence also. A licence is also cancelled by the death, or continued madness, or apostasy and flight toa foreign country of either master or slave.''</p>
+<p>So also by the sale of the slave; and if he is not in debt, inhibition takes place on the instant of the sale.</p>
+<p>But if he be in debt, it does not take effect till the purchaser has taken possession of the slave. When the licensed slave is a female, inhibition is incurred by her bearing a child to her master; who thereupon becomes responsible for her debts if there are any.<sup id="fnref:p428-1"><a class="footnote-ref" href="#fn:p428-1">24</a></sup></p>
+<p>CHAPTER III.</p>
+<p>OF QUALIFIED SLAVERY. SLAVERY may be permanently modified in three different</p>
+<p>How slavery ways.</p>
+<p>Ist, by Kitabut, or an agreement for emancipamay be tion in lieu of a ransom; 2nd, by Tudbeer, or gratuitous qualified. emancipation, to take effect at the master’s death; and 3rd, by Isteelad, which is a slave’s bearing a child to her master; and it has the same effect of emancipating at his death.</p>
+<p>Slavery may thus be said to be of two kinds, absolute and qualified.</p>
+<p>The absolute slave is termed kinn and rukeek.</p>
+<p>The qualified slave is either a mookatub, a Three kinds of moodubbur, or an oom-i-wulud, terms corresponding to the qualified modified conditions before mentioned.</p>
+<p>These conditions, slaves. however, affect the disabilities of slaves only in so far as the master is concerned.</p>
+<p>Hence the testimony of all slaves is alike inadmissible, whether they be absolute, mookatub, moodubbur, or oom-i-wulud.'!</p>
+<p>So, also, they are all alike incapable of inheriting,?and of marrying without the consent of their masters;*® while a bequest to them by any other than their own master is a bequest to him.‘</p>
+<p>Buta man may lawfully make a bequest to his own mookatub, moodubbur, or.com~i-wulud.®<sup id="fnref:p429-1"><a class="footnote-ref" href="#fn:p429-1">25</a></sup><sup id="fnref:p429-2"><a class="footnote-ref" href="#fn:p429-2">26</a></sup><sup id="fnref:p429-3"><a class="footnote-ref" href="#fn:p429-3">27</a></sup><sup id="fnref:p429-4"><a class="footnote-ref" href="#fn:p429-4">28</a></sup><sup id="fnref:p429-5"><a class="footnote-ref" href="#fn:p429-5">29</a></sup></p>
+<p>SECTION First.</p>
+<p>Of Kitabut and the Mookatub.'</p>
+<p>Kitabut is a contract between a master and his slave, Definition. the object of which is to make the latter free immediately as to his hand (or powers of action), and eventually as to his person.</p>
+<p>Its pillars are declaration on the part of the master and acceptance on the part of the slave.</p>
+<p>It isthe declaration that manifests the nature of the transaction, as a master’s saying to his slave, ‘ I have entered into kitabut with thee for so much,’ or, ‘ Thou art free for a thousand, which thou art to pay me by instalments, every month so much,’ or words to the like effect.</p>
+<p>With regard to acceptance, it is the slave’s saying, ‘I have accepted,’ or ‘am content.’</p>
+<p>The effect of kitabut on the part of the slave is to take Effects. off the inhibition under which he labours, to establish the freedom of his hand (or power of action) immediately, so as to give the slave a peculiar right in his own person and acquisitions, and to establish against the master responsibility for any injuries which he may inflict on his person or property, with an eventual right to compel emancipation on payment of the ransom, while it forbids his sale in the meantime.</p>
+<p>On the side of the master it empowers him to demand the ransom when it is due, and re-affirms his right of property in the slave in the event of non-payment. But he has no right to the gains of the slave, nor to exact service from him; and if he should have connection with his mookatubah he is liable for the ookr, because she has acquired a peculiar right in her own person by the kitabut. He is also liable if he trespass against her or her child or property.</p>
+<p>With regard to marriage and iddut the same rules are applicable to her as to an absolute slave.</p>
+<p>While a dirhem of the ransom remains unpaid the<sup id="fnref:p430-1"><a class="footnote-ref" href="#fn:p430-1">30</a></sup></p>
+<p>QUALIFIED——THE MOOKATUB.</p>
+<p>373 mookatub is a slave,' but on full payment he becomes imme-</p>
+<p>On payment of diately free, as by the mere force of the contract,*? though the ransom the master should not have said, ‘If thou payest it thou the slave is free. art free,’ or, in other words, should not have suspended the emancipation on the condition.</p>
+<p>And ifa pledge were taken for the ransom and it should perish, the slave would become immediately free.?</p>
+<p>Kitabut is of two kinds, one limited to the person, and</p>
+<p>Two kinds of kitabut. the other extending to person and property.</p>
+<p>Under the first, whatever may be in the possession of the slave before the kitabut belongs to his master, but his after gains are his own; and if there should be any surplus of them after payment of his ransom it must be delivered to himself. Under the second, whatever may be in the slave's possession at the time of the kitabut or may subsequently be acquired by him is his own, whether it be more or less than his ransom.</p>
+<p>By the slave’s property is to be understood whatever may come to him by gain, trade, free gift, or charity; and if any dispute should arise between the master and his mookatub with respect to his gains, the preference is to be given to the word of the latter.</p>
+<p>When a mookatub is unable to complete his ransom, and relapses into a state of absolute slavery, all the property in his hands belongs to his master.</p>
+<p>A mookatub is under the same restrictions as to buy-</p>
+<p>What a mookatub ing and selling, marrying, and gratuitously disposing of may and property as a mazoon.</p>
+<p>Nor can he give his son, or may not daughter, or male slave in marriage, but he may his female slave, whether absolute or mookatubah, because there is some advantage in that, from the dower which he is entitled to.‘</p>
+<p>When a mookatub has purchased his father or son they</p>
+<p>The parent and child enter into the kitabut and are emancipated, or fall back into of a mookaslavery with him, and he cannot sell them.</p>
+<p>The rule is tub purchased by the same with regard to any other relatives, between whom him enter into his kitabut.<sup id="fnref:p431-1"><a class="footnote-ref" href="#fn:p431-1">31</a></sup><sup id="fnref:p431-2"><a class="footnote-ref" href="#fn:p431-2">32</a></sup><sup id="fnref:p431-3"><a class="footnote-ref" href="#fn:p431-3">33</a></sup><sup id="fnref:p431-4"><a class="footnote-ref" href="#fn:p431-4">34</a></sup> and himself there is the relation of paternity, of whom he may become the proprietor, as grandfathers and grandmothers and children’s children.</p>
+<p>If a mookatub should purchase his brother, or sister, or But not his other other relative within the prohibited degrees (not being a relatives. lineal ascendant or descendant), as a paternal uncle and aunt, or the like, they would not on a favourable construction take part in his own kitabut, so that he might lawfully sell them, according to Aboo Huneefa; and all are agreed that if he should purchase a cousin (or uncle’s son) he would not enter into the kitabut, yet if when he pays his ransom they are still his property they become emancipated without having to work out their freedom.</p>
+<p>When a mookatub has purchased his wife he may law- Nor his wife, unfully sell her unless she has borne a childto him.</p>
+<p>In that less purcase, if he should become the proprietor of both the wife. chased with his and the child, he cannot sell the wife, but if he should child by become possessed of the wife alone he is not prevented her. from selling her, according to Aboo Huneefa ; and this is correct.</p>
+<p>When he has purchased both, the child enters into his kntabut, and the mother.into that of the child; and if he should die neither mother nor child would be required to perform emancipatory labour, but both be free on paying up what was due of the ransom at the time of his death.</p>
+<p>When a mookatub has purchased his wife he may law- Conjugal interfully have conjugal intercourse with her, and the child, if course any should be the fruit of the intercourse, would enter into between them is the kitabut of the father, and the mother into that of the lawful; child.</p>
+<p>Ifthen in these circumstances the father should die without paying up his ransom, the child would come into his place, and, on paying up the instalments, both he and his mother would be emancipated by the payment.</p>
+<p>Ifthe child should die in the father’s lifetime, and the mookatub himself should then die, the mother would be free if able to pay up the ransom at his death ; if not she must return to slavery.</p>
+<p>When a mookatubah has purchased her husband, the aalso tween a marriage is not cancelled, and he may lawfully have conmooka-</p>
+<p>QUALIFIED—THE MOOKATUB.</p>
+<p>375 jugal intercourse with her, for she does not in truth become the proprietor of him by the purchase.</p>
+<p>When a mookatubah has borne a child to her master, which he has acknowledged, the paternity of the child is established without the necessity of any assent on her part, for she is still a slave as to her person, and she becomes an oom-i-wulud to her master.</p>
+<p>She may, however, abide by her kitabut, and in that case is entitled to ookr.</p>
+<p>If her - master should die, she becomes free by virtue of the asteelad (or bearing a child), and the ransom falls to the ground.</p>
+<p>While, if she should die leaving property, the ransom would be paid out of it, and the surplus pass as heritage to her child, by reason of the establishment of her freedom in the last moments of her life; and if she should not leave any property, the child would be free without any obligation to emancipatory labour.</p>
+<p>A man may lawfully and vice vers. enter into kitabut with his oom-i-wulud ; but if he should .die she would be free by virtue of the zsteelad, the ransom falling to the ground; while if she should pay the ransom during his life, she would become free by virtue of the kitabut.</p>
+<p>A man may also enter into kitabut with his moodub-</p>
+<p>So also a moodubburah; and if he should die leaving no other property burah. _ besides her, she would have to work for two-thirds of her value, or pay the whole ransom of the kitabut; while if he should die leaving property, she would be entitled to her freedom to the extent of one-third of his property, without any necessity for emancipatory labour.</p>
+<p>So, also, a man may enter into tudbeer with his mookatubah, and she may either abide by the kitabut, or declare her inability. she should adopt the latter alternative, and her master should die without leaving any other property besides her, she has an option, and may either work for two-thirds of her ransom under the kitabut, or two-thirds of her value under the tudbeer.</p>
+<p>When a mookatub has failed to pay an instalment of</p>
+<p>On failure of an inhis ransom, and it appears, after waiting for two or three stalment days at the most, that he has no means, and the master of the ransom, presses for a decree of inability, the judge is to pronounce the kitabut it and cancel the kitabut.</p>
+<p>It may also be cancelled by</p>
+<p>Ikalah, or a mutual dissolution, or by the slave alone without the consent of his master, whether the contract be invalid or valid.</p>
+<p>But is it cancelled by death?</p>
+<p>Not by the death of the master, according to general agreement;</p>
+<p>for if the slave be able to pay his ransom he can pay it to the heir and be emancipated, or otherwise fall back into nor by slavery.</p>
+<p>Nor by that of the mookatub himself, according that of the to ‘our’ sect, if he die leaving means sufficient for his ranslave when he has left som; but if he die without leaving sufficient means there enough to is a cancellation by general agreement.</p>
+<p>The kitabut is pay his ransom.</p>
+<p>not: cancelled by the master’s apostasy, for as it is not cancelled by his natural death, so neither is it by his civil death.</p>
+<p>When a mookatub has died without leaving property A child born in enough to pay his ransom, but is survived by a child born kitahut is to him during his kitabut, the child is allowed to work out allowed to work it out the kitabut of the parent according to its instalments by its in-</p>
+<p>When he has done so, decree is pronounced for the father’s stalments, emancipation as having taken place before his death, and the child is free; but if the mookatub be survived by a Difference as toa child purchased during his kitabut, the child may be called upon to pay up the ransom immediately, or be remanded back to slavery.</p>
+<p>When a mookatubah has borne one child and purchased another, and then died, the child born in the kitabut is allowed to work out the ransom by instalments, and whatever the purchased child may acquire his brother may seize and pay the ransom out of it, the surplus of his acquisitions, if any, being divisible equally among them both.</p>
+<p>The born child may also, under the directions of the judge, let out the purchased child to hire.</p>
+<p>When a mookatub has died, leaving a sufficiency of Application of property for the payment of his ransom, but in debt, and mookatub’s having bequeathed legacies, being also survived by a son estate when he who is a free man, and by another who was born to him has died in debt.</p>
+<p>during his kitabut by a bondswoman,—the debts to strangers are to be paid first out of his estate, then any debts which he may owe to his master besides the ransom, next the ransom ; and when all these have been discharged, he is to be declared free, and the surplus, if there be any of his estate, is to be divided among his heirs, without any regard to the legacies, which being gratuitous acts are void.</p>
+<p>But if the mookatub should die leaving a thousand, and a debt of as much to his master, besides the ransom, the latter is to be paid first on a favourable construction, though according to analogy preference should be given to the debt.</p>
+<p>When a mookatub has died in debt, having also committed trespasses, and being liable for the dower of a wife whom he has married with the permission of his master, commencement is to be made with the debt; after which what is due on account of the trespasses is to be paid, then the ransom, and last the dower.</p>
+<p>In like manner, if, instead of leaving property, he should have left children born to him during his kitabut, they are to work, as has been described, because leaving a child to pay, is like leaving property to pay.</p>
+<p>SECTION SECOND.</p>
+<p>Of Tudbeer' and the Moodubbur.</p>
+<p>Tudbeer is the suspending of emancipation, or making</p>
+<p>Definition. it dependent, upon death ;* and it is not susceptible of revocation?</p>
+<p>It is of two kinds; Mootluk, or absolute, and Mookuyyud, or restricted.</p>
+<p>The former is emancipation</p>
+<p>First kind of tudbeer. suspended simply on the master’s death, without any further addition; for which the appropriate expressions are either swreeh or plain, as § Thou art a moodubbur, or ‘I have made thee a moodubbur,’ or such as are employed for freeing and emancipating, as, ‘Thou art free after my death,’ or,</p>
+<p>‘I have emancipated thee after my death,’ or, for a ywmeen (or suspending on a condition), as ‘If I die, then thou art free,’ or ‘ When I die then thou art free,’ or, ‘If anything should happen to me,’ or,</p>
+<p>‘When anything<sup id="fnref:p435-1"><a class="footnote-ref" href="#fn:p435-1">35</a></sup><sup id="fnref:p435-2"><a class="footnote-ref" href="#fn:p435-2">36</a></sup><sup id="fnref:p435-3"><a class="footnote-ref" href="#fn:p435-3">37</a></sup> has happened to me.’</p>
+<p>The tudbeer may also be in the language of bequest, as by the master’s saying, ‘I have bequeathed thyself, or ‘thy person,’ or ‘thy neck to thee,’ or any part that implies the whole body, or, ‘I have bequeathed a third of my property to thee.’</p>
+<p>So, also, if he should bequeath to the slave a suwhum, or share of his property, the slave would be emancipated at his death ;' though bequest of a part of it would not have that effect.</p>
+<p>The effect of the Mootluk, or absolute kind of tudbeer, Its effect. is that the master cannot sell, or make a gift of, the slave, or marry him against his will, or dispose of him in charity, though he may emancipate or enter into kitabut with him. But if he should sell the slave, and the judge decree for the lawfulness of the sale, the decree would be operative, and a cancellation of the tudbeer; so that if the slave should at any time thereafter come by any means into his master’s possession, and the master should then die, the slave would not be emancipated.</p>
+<p>The master may also require service of the slave, or let him out to hire; and if the slave be a female, the master may lawfully have sexual intercourse with her, and her dower, if she be married, belongs to him.</p>
+<p>He is also entitled to her gains, as well as those of the male slave.</p>
+<p>Upon the death of the master, the moodubbur is entitled to freedom out of a third of the master’s property ; but if his master have left no other property, the slave must work for two-thirds of his value; while if his debts absorb the whole of the property, the slave must work for the whole of his value.</p>
+<p>Tudbeer Mookuyyud, or restricted tudbeer, is emanci- Second kind of pation suspended on a particular kind of death, or on death tadbeer. with the addition of some condition; as when a master says to his slave, ‘If I die of this disease,’ or, ‘If I die on this journey, then thou art free ;’ and so of any other death that may or may not happen in the manner described, or ef any other condition annexed to death, that is suscep-<sup id="fnref:p436-1"><a class="footnote-ref" href="#fn:p436-1">38</a></sup> tible of happening or not happening.</p>
+<p>In all such cases the slave is a restricted moodubbur.</p>
+<p>So, also, the tudbeer is restricted when a man says to his slave, ‘If I die at a year or twenty years hence ;’ but if atime be mentioned beyond the usual period of human life, as when he says, ‘If I die at a hundred years, thou art free,’ the twdbeer is absolute. The effect, if the death take place in the manner or with the condition described, is the same as in the case of the absolute moodubbur; but in the meantime the master retains his full power of disposal, by sale, gift, or otherwise, and consequently may require service of the moodubbur and let him to hire; and in the case of a female, may lawfully have connection with her.</p>
+<p>The child of an absolute moodubburah isa moodubbur;</p>
+<p>Incidents of both but the child of a restricted moodubburah does not follow kinds. the condition of its mother.'</p>
+<p>If a moodubburah should bear a child to her master, she would become his oom-i-wulud, and the tudbeer be cancelled ; because the tudbeer would entitle her to freedom only to the extent of a third of his property, while the isteelad would entitle her to it to the extent of the whole.?</p>
+<p>The value of an absolute moodubbur is two-thirds of his value if he were a kinn, or absolute slave.</p>
+<p>The restricted moodubbur is valued as a kinn.*</p>
+<p>SEcTION THIRD.</p>
+<p>Of Isteelad and the Oom-i-wulud.‘</p>
+<p>Isteelad means literally to claim a child.6</p>
+<p>When a</p>
+<p>Definition, slave has borne a child to her master, she becomes his and how a oom-i-wulud, or mother of a child, whether the child be alive or dead, or be a mere abortion ; for if actually formed, though only in part, yet if acknowledged by the master, it wulud to is accounted the same as a perfect child, for the making of her master.<sup id="fnref:p437-1"><a class="footnote-ref" href="#fn:p437-1">39</a></sup><sup id="fnref:p437-2"><a class="footnote-ref" href="#fn:p437-2">40</a></sup><sup id="fnref:p437-3"><a class="footnote-ref" href="#fn:p437-3">41</a></sup> its mother an oom-i-wulud.</p>
+<p>But if there be no appearance of formation, as if it has come away in pieces, the mother does not become an oom-i-wulud.</p>
+<p>Itis necessary, in all cases, that there should be an acknowledgment or claim of the child on the part of the master; for otherwise its descent from him, on which the status of its mother depends, is not established.!</p>
+<p>When the master dies, the oom-i-wulud is emancipated as out of the whole of his property, according to a tradition that the Prophet ordered the mothers of children to be emancipated ; and that they should not be sold for debt, nor taken out of the third of the property.</p>
+<p>Hence, their emancipation, like funeral expenses, takes precedence of debts and the rights of heirs.® Hence, also, the sale of an oom-i-wulud by her master, and every other disposal of her, such as gift or bequest, that is incompatible with her inherent right to freedom at his death, is unlawful.</p>
+<p>But what is not incompatible with such right, as letting her to hire, requiring service from her, and taking her gains, is not unlawful.</p>
+<p>If she should again bear a child, that is, after her master has once acknowledged a child borne by her, his paternity of the second is established without any fresh acknowledgment, because by the first acknowledgment he has set her apart for family purposes, and she has become his firash, vr concubine.‘</p>
+<p>But there is still this difference between her and a wife, that her offspring may be rejected by a simple denial, whereas that of a wife cannot be rejected except by /¢dn orimprecation.</p>
+<p>If an oom-i-wulud should become perpetually forbidden to her master, by his father or son having had connection with her, and she should subsequently be delivered of a child at more than six months from the fact, the paternity of the child so borne by her, after the incurring of the illegality, is not established in her master, without a claim on his part.</p>
+<p>But such a claim removes the objection, for his right in her is not impaired.<sup id="fnref:p438-1"><a class="footnote-ref" href="#fn:p438-1">42</a></sup><sup id="fnref:p438-2"><a class="footnote-ref" href="#fn:p438-2">43</a></sup><sup id="fnref:p438-3"><a class="footnote-ref" href="#fn:p438-3">44</a></sup></p>
+<p>Though a man may give his oom-i-wulud in marriage,</p>
+<p>She may be given he should not do so till after the purification of her womb in marby the return of her courses.</p>
+<p>If he should neglect this riage with certain precaution, and she is delivered of a child within six months precauthe child is his, and the marriage is rendered invalid.</p>
+<p>tions. But if the birth does not take place till after six months from the marriage, the paternity is established in her husband.</p>
+<p>Yet if the master should claim the child as his, it would be emancipated by reason of his acknowledgment, without affecting the paternity of the husband.</p>
+<p>The child</p>
+<p>Condition of child by of a married oom-i-wulud by her husband is in the same her huscondition as its mother.</p>
+<p>Her master can neither sell, nor band. give, nor pledge it, and at his death it is emancipated out of the whole of his property.</p>
+<p>He may, however, exact service from the child, and let it to hire for that purpose. But if the child be a female, he cannot lawfully have connection with her.</p>
+<p>Al] these effects follow, though the marriage should be invalid.</p>
+<p>When a man has married his female slave to his male slave, and she is delivered of a child, which is claimed by her master, the paternity of the child is established in the husband ; but it is emancipated by the master’s acknowledgment of its freedom involved in his claiming it as his own, and the mother becomes his oom-t-wulud, and is emancipated at his death.</p>
+<p>It is the same thing whether the death be the natural termination of life, or only a civil death through apostasy and joining the enemy.</p>
+<p>In like manner, when an alien living as a moostamm, or under protection in the Mooslim territory, has purchased a bondmaid, and got a child by her, and then returns to his own country, wishing to reduce her to absolute slavery, she is emancipated.</p>
+<p>When an oom-i-wulud is emancipated by the death of</p>
+<p>The property of an her master, whatever happens to be in her hands at the oom-ttime is his property, unless in so far as it has been bewulud belongs to queathed to her by him.</p>
+<p>her</p>
+<p>When a man has had connection with the bondmaid of master.</p>
+<p>A slave another, either by virtue of marriage, or under a semblance who has of right, and she is delivered of a child, and afterwards lawfully becomes his property, the paternity of the child is established in him, and she becomes his oom-i-wulud, from the date of her so becoming his property, but not as from \~ the time of the original connection.</p>
+<p>If the child were the fruit of illicit intercourse, and the mother should subsequently become the man’s property, she would not be his oom~i-wulud according to all ‘our’ doctors.</p>
+<p>The child, however, would be free, though the mother might be sold.</p>
+<p>A female slave being pregnant, her master acknowledges that her burden is from him ;—she thereupon becomes his oom-i-wulud.</p>
+<p>In like manner, if he should say to her, ‘If thou art pregnant it is by me, and she should afterwards be delivered of a child within six months, she slave is pregnant would become his oom-i-wulud.</p>
+<p>But if the delivery were makes her not till after the expiration of six months or more, the his oom-i-wulud. acknowledgment of the child would not be obligatory on him, and the woman would not become his oom-i-wulud.</p>
+<p>When a man has secluded his female slave, and has Circumhad intercourse with her without izl, and she is subsestances which quently delivered of a child, he ought to acknowledge it; render it incumbent and as between himself and his conscience it is not lawful on a man for him to sell the mother.</p>
+<p>But if he has not secluded to acknowledge the her, or has practised iz! in his intercourse with her, he offspring of may lawfully deny the child, according to. Aboo Huneefa. his female slave. If a man should say to a boy too old to be his son, ‘ This is my son, the boy would be emancipated as against him, according to Aboo Huneefa; and the better opinion is that the mother also would become his oom-i-wulud by force of the acknowledgment.</p>
+<p>If a slave who is the property of two men should be A child of two or delivered of a child which is claimed by one of them, ite more paternity from him is established, and the mother becomes fathers. his oom-i-wulud.</p>
+<p>If both should claim the child, his paternity would be established as from both; and he would take the full share of a son in the saheritanes of each.</p>
+<p>Each of the partners also would take the full share of a father in the inheritance of the child.</p>
+<p>In like manner, if the woman should be the property of three, or four, or five persons, and they should all claim the child, its paternity would be established as from each of them, and the woman would become the oom-i-wulud of each, according to Aboo Huneefa.</p>
+<p>Though the shares in her of the different proprietors were unequal, that would not affect her right to be the oom-i-wulud of all.</p>
+<p>Each, however, would remain entitled to her service only in proportion to his share.</p>
+<p>CHAPTER IV.</p>
+<p>OF SLAVERY IN BRITISH INDIA. Tue relation between master and slave has been greatly modified in the British territories in India by an Act of the Indian Legislature ; which, as it is short, I insert at length, for the convenience of reference</p>
+<p>‘Act No. V. of 1843. ‘An Act for declaring and amending the law regarding the condition of slavery within the territories of the East India Company.—</p>
+<p>‘I. It is hereby declared and enacted, that no public officer shaJl, in execution of any decree or order of court, or for the enforcement of any demand of rent or revenue, sell, or cause to be sold, any person, or the right to the compulsory labour or services of any person, on the ground that such person is in a state of slavery.</p>
+<p>‘TI. And it is hereby declared and enacted, that no rights arising out of an alleged property in the person and services of another as a slave shall be enforced by any civil or criminal court, or magistrate, within the territories of the East India Company.</p>
+<p>‘III. And it is hereby declared and enacted, that no person who may have acquired property by his own industry, or by the exercise of any art, calling, or profession, or by inheritance, assessment, gift, or bequest, shall be dispossessed of such property, or prevented from taking possession thereof, on the ground that such person, or that the person from whom the property may have been derived, was a slave.</p>
+<p>SLAVERY IN BRITISH INDIA.</p>
+<p>385</p>
+<p>‘IV. And it is hereby enacted, that any act which would be a penal offence, if done to a free man, should be equally an offence if done to any person on the pretext of his being in a condition of slavery.’</p>
+<p>Two questions of some importance arise on the application of this Act to Moohummudan slavery.</p>
+<p>First, Does it remove the impediment to inheritance?</p>
+<p>Second, Does it leave enough of slavery to establish the paternity of a child borne to a Moohummudan by his slave, and acknowledged by him?</p>
+<p>The Act does not confer any new capacities on the slave, nor take away any that he possessed, except in so far as these effects may be produced by the removal of the disabilities under which he labours with regard to his master.</p>
+<p>But these disabilities are equally removed by the contract of kitabut.</p>
+<p>Yet the slave is not qualified by it to inherit,’ nor does it prevent the paternity of a child borne by a mookatubah to her master from being established, if acknowledged by him.*</p>
+<p>The modification of slavery by the Act is very similar to its qualification by kitabut. am, therefore, inclined to infer the same consequences from both ; as it does not appear to have been the intention of the legislature to make any alteration in the condition of the slave, beyond what was necessary to protect him in person and property against the acts and interference of his master.<sup id="fnref:p443-1"><a class="footnote-ref" href="#fn:p443-1">45</a></sup><sup id="fnref:p443-2"><a class="footnote-ref" href="#fn:p443-2">46</a></sup></p>
+<p>CHAPTER V.</p>
+<p>OF EMANCIPATION. fee EMANCIPATION is effected verbally, or in writing, and by tion is words that may either be plain, joined to plain, or ameffected. biguous.</p>
+<p>The plain, or swreeh, are the words, ‘Thou art free,’ or ‘emancipated,’ or, ‘I have freed’ or ‘ emancipated thee,’ or,</p>
+<p>‘O freed,’</p>
+<p>‘O emancipated;’</p>
+<p>being equally effective, whether used in the way of description, information, or address.</p>
+<p>The words that are said to be joined to plain, are such as, ‘I have given,’ or, ‘sold thyself to thee.’</p>
+<p>The ambiguous, or kinaydt, are such as, ‘TI have no property in thee.’</p>
+<p>But to give these expressions the effect of emancipation, it must be intended. Emancipation may also be effected in various other ways; as, for instance, by a claim of paternity, or by a slave’s becoming the property of a relative within the prohibited degrees, or by an acknowledgment of freedom followed by the person in whose favour it has been made becoming the property of the acknowledger; or sometimes even by mere entrance into the Dar-ool-Hurb, or Dar-ool-Islam, as when a Mooslvm slave is taken by an alien master into the former, or escapes from him and takes refuge in the latter. Partial</p>
+<p>When a slave is partially emancipated, as, for instance, tion, «When a half, or third, or any other undivided share in him is emancipated, he has to work out the remainder of his freedom by emancipatory labour.</p>
+<p>His condition, in the meantime, is that of a mookatub, whether he were the property of one person, or of several persons.</p>
+<p>He has a right to his own acquisitions ; and the remaining share in him cannot be sold, or otherwise transferred, even though the partial emancipation were by one partner, without the assent of the others. But in the latter case, the other has the option of requiring emancipatory labour for his share from the slave, or making the emancipatory owner responsible for its value.</p>
+<p>When a person has freed his slave for property, and the</p>
+<p>Emancipation for slave has accepted, he is emancipated on the instant, and property. the sum stipulated for becomes a debt against him. for instance, if a person should say to his slave, ‘ Thou art free for a thousand dirhems.’</p>
+<p>If the party be present, acceptance must be made at the same meeting with the declaration; and if absent, then at the meeting where he receives information of the declaration.</p>
+<p>Where an emancipation is made dependent on the payment, as by the master’s saying, ‘If thou payest to me a thousand thou art free,’ it takes effect on the payment, and there is no need for acceptance.</p>
+<p>In the meantime the slave is only a mazoon, not a mookatub, so that if he should die without paying, his property would belong to the master, and the ransom could not be paid out of it. The slave, also, if the master should die, would fall back into absolute slavery, and form with all his gains part of the master’s estate. a master should say to his slave, ‘When thou payest to me a thousand, then thou art free,’ its payment is not restricted to the meeting.</p>
+<p>But if he should say, ‘If thou payest to me a thousand, then thou art free,’ the payment is restricted.</p>
+<p>In both cases the slave isa mazoon until payment, and after it has been made he is free.</p>
+<p>cc 3</p>
+<p>388</p>
+<p>CHAPTER VI.</p>
+<p>OF WULa.! Definition. WuLA means literally, assistance and friendship.?</p>
+<p>In law it is defined to be a relation arising out of emancipation Oftwo and moowaldt.?</p>
+<p>It is thus of two kinds,—the wula of man emancipation, also termed the wula of nidmut, or beneficence, and the wula of moowaldt, or mutual friendship. I. Wula of The former is established by emancipation, however intion, - duced, and whether the emancipator be male or female, or both the parties-be mooslim or infidels, or one be a mooslym and the other an infidel.</p>
+<p>Its effects are as follows :—I1st. The emancipator inherits the property of the emancipated, and also of his children under certain conditions.</p>
+<p>If the emancipator have died, and then the emancipated, without leaving heirs of his blood, his succession belongs to the nearest male among the residuaries of the emancipator (for women have no wula except to those whom they actually emancipate) subject to the payment of his debts and legacies.©</p>
+<p>2nd. The emancipator is liable for the akl, or fine incurred by the emancipated in default of assistance and protection.® 3rd. The emancipator is the<sup id="fnref:p446-1"><a class="footnote-ref" href="#fn:p446-1">47</a></sup><sup id="fnref:p446-2"><a class="footnote-ref" href="#fn:p446-2">48</a></sup><sup id="fnref:p446-3"><a class="footnote-ref" href="#fn:p446-3">49</a></sup><sup id="fnref:p446-4"><a class="footnote-ref" href="#fn:p446-4">50</a></sup><sup id="fnref:p446-5"><a class="footnote-ref" href="#fn:p446-5">51</a></sup><sup id="fnref:p446-6"><a class="footnote-ref" href="#fn:p446-6">52</a></sup> guardian in marriage of the emancipated.</p>
+<p>Of the conditions of inheritance, one is common to the emancipated and the child of emancipation, and it is, that the party has no residuary of his own.</p>
+<p>The other conditions are peculiar to the child of emancipation.</p>
+<p>Of these the most important is,—1st, that the mother of the child be emancipated, that is, neither free by origin, nor a slave; for if she be either, no one can have the wula of her child, whether the father be free or a slave.</p>
+<p>If both father and mother be emancipated, the child follows the mother in respect of wula, and his wula consequently belongs to her emancipator.</p>
+<p>2nd. The child himself must not be emancipated; for otherwise his wula would belong to his own emancipator.</p>
+<p>The emancipator’s right of inheritance both as to the cause of its establishment and conditions is in the nature of a residuary right.</p>
+<p>He is the last of the residuaries to the freed man or freed woman, coming in before the distant kindred, and even before the sharers as to any surplus that may remain after satisfying the sharers. that, if the emancipated person has no heir, or none but distant kindred, the emancipator is entitled to the whole succession.</p>
+<p>If there are sharers, their shares are to be first deduced, and the surplus, if any, passes to the emancipator instead of reverting to them; while if there is no surplus, the emancipator has nothing.</p>
+<p>Upon these points the learned are all agreed.</p>
+<p>It is a further characteristic of this right, that it arises necessarily out of emancipation, and cannot be cancelled, even by the emancipator himself. So that if one were to emancipate a slave as a sdvbah,! that is, making it an express condition that he should bea sdibah, and the emancipator have no right to his wula, the condition would be void, and there would be wula notwithstanding, according to all authorities.</p>
+<p>The Wota of MoowatAr, or mutual friendship, is esta-</p>
+<p>IT. Wula of mutual blished by declaration and consent; as for instance, when friendship. a convert to Islam says to the person whose proselyte he<sup id="fnref:p447-1"><a class="footnote-ref" href="#fn:p447-1">53</a></sup> is, ‘Thou art my Mowla, or master; thou shalt inherit to me and pay my fine when I commit an offence,’ and the person so addressed says, ‘I have accepted.’</p>
+<p>It is alike whether the person addressed be the party whose proselyte the convert is, or another ; and upon this point all authorities are agreed. Among the conditions of this wula, it is required that there be a contract; and puberty on the part of the person making the declaration is essential, though on the part of the acceptor it is required only as a condition of operation.</p>
+<p>It is further required that the contractor have no heir, that is, no relative entitled to inherit from him; for if he have, the contract is not valid.</p>
+<p>It is valid, however, though he should be married; the husband or wife in that case taking his or her share, and the Mowla being entitled to the remainder.</p>
+<p>It is also necessary that the contractor should not be an emancipated person, and that no other should be liable for his fine. Inheritance and fine are thus among the conditions of the contract.</p>
+<p>And if both the parties should stipulate for inheritance, they would mutually inherit on both sides. It is not necessary that the one should be a proselyte of the other; but to give validity to the contract of Moowalat it is a condition that the contractor should be of unknown descent. But Jslam is not a condition of this contract; for there may be Moowaldt by a Zummee toa Zimmee, or by a Zummee to a Mooslum, or by a Mooslim to a Zimmee. Neither is it necessary that the parties should be of the male sex; for it is lawful by a man to a woman, or a woman to a man.</p>
+<p>So also with regard to the Dar-ool- Islam; insomuch that if an enemy should make a Mooslim his Mowla in the Dar-ool-Hurb, or the Dar-ool-Islam, there would be a valid Moowalat.</p>
+<p>The effect of the contract is that the right of inheritance is established by it at death, and that the fine should be paid for the proselyte when he commits an offence; also that, of his young children, those who are born after the contract enter into the Moowalét.</p>
+<p>This contract is lawful, without being imperative, unlike the other form of Moowaldt.</p>
+<p>BOOK V.</p>
+<p>OF PARENTAGE!</p>
+<p>CHAPTER I. OF THE ESTABLISHMENT OF PARENTAGE.</p>
+<p>aes</p>
+<p>SEcTION FIrrst.</p>
+<p>Of Maternity.</p>
+<p><em>Scan pages 421–448 of the <a href="https://archive.org/details/fatawa-alamgiri-english-translation_compress">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p421-1">
+<p>Midayah, vol. ii., p. 823.&#160;<a class="footnote-backref" href="#fnref:p421-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-2">
+<p>Innd., p. 709.&#160;<a class="footnote-backref" href="#fnref:p421-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-3">
+<p>Ibid., p. 828.&#160;<a class="footnote-backref" href="#fnref:p421-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-4">
+<p>That is, something which is the property of no particular person, and may by law become the property of a Moosim.&#160;<a class="footnote-backref" href="#fnref:p421-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-5">
+<p>Eidayah, vol. ii., p. 757.&#160;<a class="footnote-backref" href="#fnref:p421-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-6">
+<p>Inayah, vol. ii., p. 755. while they were still within the foreign territory.’&#160;<a class="footnote-backref" href="#fnref:p421-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-1">
+<p>Inayah, p. 346.&#160;<a class="footnote-backref" href="#fnref:p422-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-2">
+<p>Hidayah, vol. ii., p. 709.&#160;<a class="footnote-backref" href="#fnref:p422-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-3">
+<p>Fut, Al., vol. ii., p. 307.&#160;<a class="footnote-backref" href="#fnref:p422-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-4">
+<p>Asia Minor, which was part of the Greek Empire in the time of the writer of this extract, the Turks being then unbelievers in the Mussulman religion.</p>
+<p>[Skt.] Fit. Al., vol. ii., p. 820.&#160;<a class="footnote-backref" href="#fnref:p422-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-5">
+<p>Tha.&#160;<a class="footnote-backref" href="#fnref:p422-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-6">
+<p>Jama-oor-Rumooz, as cited in the P.P.M.L. Ap. p. 63.&#160;<a class="footnote-backref" href="#fnref:p422-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-1">
+<p>Hidayah, vol. ii., p. 464.&#160;<a class="footnote-backref" href="#fnref:p423-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-2">
+<p>According to the opinion given by the law officers in the case reported at p. 312 of the P.P.M.L., and apparently approved of by the learned author himeelf (Prin. i. p. 65), persons seized or obtained otherwise than in public warfare undertaken by orders of the Imam, are not legal slaves; and their opinion is confirmed by a subsequent decision of the 8. D. A. of Calcutta (vol. v. p.61).</p>
+<p>But the inference which I have ventured to draw from the original authorities agrees with the description of a slave given by Mr. Lane, who says expreasly :—‘ A slave among Muslims is either a person taken captive in war, or carried off by force, and being at the time of capture an infidel, or the offspring of 8 female slave by another slave, or by any man who is not her owner, or by her owner, if he dues not acknowledge himself to be the father ; but the offspring of a male slave by a free woman is free. —Arahtan Nighis' Entertainment, vol. i., p. 62, note.&#160;<a class="footnote-backref" href="#fnref:p423-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-1">
+<p>Mud. Al., vol. iv., p. 574.&#160;<a class="footnote-backref" href="#fnref:p424-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-2">
+<p>Inayah, vol. iv., p. 91. IJzn, as described in law,’ Licence described.&#160;<a class="footnote-backref" href="#fnref:p424-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p425-1">
+<p>Hidayah, vol. iv, p. 282.&#160;<a class="footnote-backref" href="#fnref:p425-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p425-2">
+<p>Fid. Al., vol. vi., p. 212.&#160;<a class="footnote-backref" href="#fnref:p425-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p425-3">
+<p>Hedaya, vol. ii., p. 683..&#160;<a class="footnote-backref" href="#fnref:p425-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p425-4">
+<p>Strajtyyah, p. 13.</p>
+<p>&#36; Ibid., p. 612.&#160;<a class="footnote-backref" href="#fnref:p425-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p425-5">
+<p>Kifayak, vol. iv., p. 1466.&#160;<a class="footnote-backref" href="#fnref:p425-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p425-6">
+<p>The authorities for the remainder of this chapter will be found in the Book of Mazoon, Fut. Al., vol. iv.&#160;<a class="footnote-backref" href="#fnref:p425-6" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p426-1">
+<p>Literally, mutual sowing.</p>
+<p>A contract between the proprietor of land and a cultivator, by which they agree to divide the produce in certain proportions.</p>
+<p>? See note, p. 161.&#160;<a class="footnote-backref" href="#fnref:p426-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p428-1">
+<p>Doorr ool Mookhtar, p. 686.&#160;<a class="footnote-backref" href="#fnref:p428-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p429-1">
+<p>Fut. AL, vol. iii., p. 552.&#160;<a class="footnote-backref" href="#fnref:p429-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p429-2">
+<p>Ante, p. 159.&#160;<a class="footnote-backref" href="#fnref:p429-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p429-3">
+<p>Strajiyyah, p. 18&#160;<a class="footnote-backref" href="#fnref:p429-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p429-4">
+<p>Fut. Al., vol. vi., p. 140.&#160;<a class="footnote-backref" href="#fnref:p429-4" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p429-5">
+<p>Ihd., p. 141.</p>
+<p>BB2&#160;<a class="footnote-backref" href="#fnref:p429-5" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p430-1">
+<p>The selections, when not otherwise indicated, are from the Book of Kitabut, Fut. Al., vol. v.&#160;<a class="footnote-backref" href="#fnref:p430-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p431-1">
+<p>Hidayah, vol. iii., p. 759.&#160;<a class="footnote-backref" href="#fnref:p431-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p431-2">
+<p>Ibid., p. 760.&#160;<a class="footnote-backref" href="#fnref:p431-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p431-3">
+<p>Because the loss of the pledge is equivalent to payment of the debt.&#160;<a class="footnote-backref" href="#fnref:p431-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p431-4">
+<p>Hidayah, vol. iii., pp. 771-2.&#160;<a class="footnote-backref" href="#fnref:p431-4" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p435-1">
+<p>The selections are from chapter vi., Book of Emanctpation, Fut. Al, vol. ii., when not otherwise indicated.&#160;<a class="footnote-backref" href="#fnref:p435-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p435-2">
+<p>Doorr oot Mookhtar, p. 804.&#160;<a class="footnote-backref" href="#fnref:p435-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p435-3">
+<p>Ibid., p. 805.&#160;<a class="footnote-backref" href="#fnref:p435-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p436-1">
+<p>Suhum is a technical expression, which indicates that the slave is made a sharer in his master’s property at death, that is, one of his heirs.&#160;<a class="footnote-backref" href="#fnref:p436-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p437-1">
+<p>Iba.</p>
+<p>&gt; Ibd., p. 306.&#160;<a class="footnote-backref" href="#fnref:p437-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p437-2">
+<p>The selections, when not otherwice indicated, are from chapter vil., Book of Emancipation, Fut. Al., vol. ii.&#160;<a class="footnote-backref" href="#fnref:p437-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p437-3">
+<p>Inayah, vol. ii., p. 376.&#160;<a class="footnote-backref" href="#fnref:p437-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p438-1">
+<p>Hidayah, vol. ii., p. 462.&#160;<a class="footnote-backref" href="#fnref:p438-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p438-2">
+<p>Ibid., p. 464.</p>
+<p>&gt; Ibid, p. 465.&#160;<a class="footnote-backref" href="#fnref:p438-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p438-3">
+<p>Hidayah, vol. ii., p. 463.</p>
+<p>The word means, literally, bed, but is applied metaphorically to a woman so set apart.&#160;<a class="footnote-backref" href="#fnref:p438-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p443-1">
+<p>Ante, p. 371.&#160;<a class="footnote-backref" href="#fnref:p443-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p443-2">
+<p>Ante, p. 875. For the few selections in this chapter, see Book of Emancipatton, chap. i., Fut. Al., vol. ii.&#160;<a class="footnote-backref" href="#fnref:p443-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-1">
+<p>Mr. Hamilton spells the word with a kusrah (#), but the Arabic dictionaries spell it with a futha (u).&#160;<a class="footnote-backref" href="#fnref:p446-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-2">
+<p>Inayah, vol. iii., p. 142.</p>
+<p>The selections, when not otherwise indicated, are from the book Wula, Fut. Al., vol. v., p. 87 ef seg.&#160;<a class="footnote-backref" href="#fnref:p446-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-3">
+<p>Derivative from Wula, signifying mutuality.&#160;<a class="footnote-backref" href="#fnref:p446-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-4">
+<p>Doorr ool Mookhtar, p. 675.&#160;<a class="footnote-backref" href="#fnref:p446-4" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-5">
+<p>Iba.&#160;<a class="footnote-backref" href="#fnref:p446-5" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-6">
+<p>That is, his share of the fine for manslaughter imposed on the Aktlah of the manslayer.</p>
+<p>The Adstah are those enrolled with him in the same Dewan, or muster-roll; or if he is not enrolled, his family and kindred.</p>
+<p>Jd:d., p. 816.&#160;<a class="footnote-backref" href="#fnref:p446-6" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p447-1">
+<p>The word means originally, one freely dismissed ; technically, it is as described in the text.&#160;<a class="footnote-backref" href="#fnref:p447-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="fosterage.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. FOSTERAGE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. FOSTERAGE
+</div>
+</div>
+</a>
+<a href="parentage.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. PARENTAGE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. PARENTAGE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

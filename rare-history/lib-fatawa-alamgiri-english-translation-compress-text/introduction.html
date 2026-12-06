@@ -1,0 +1,784 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-fatawa-alamgiri-english-translation-compress-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="marriage.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Fatawa Alamgiri (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="digest-of-moohummudan-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+DIGEST OF MOOHUMMUDAN LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fosterage.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOSTERAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="slavery.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SLAVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parentage.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PARENTAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maintenance.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MAINTENANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pre-emption.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PRE-EMPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gift.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. GIFT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appropriation.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. APPROPRIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wills.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. WILLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="furaiz-or-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. FURAIZ, OR INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="claims-and-judicial-proceedings.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CLAIMS AND JUDICIAL PROCEEDINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sale.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SALE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-technical-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF TECHNICAL WORDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>On referring to the classification of Sir William Macnaghten, mentioned in the preface to this work, it will be seen that the cases in which the Moohummudan law has actually been applied in British India are connected with what may be termed the domestic relations of persons to each -other, or with the transfer of property inter vivos, or from the dead to the living.</p>
+<p>The first and most important of the domestic relations is that of husband and wife; and it is treated of at adequate length in the three first books of the following work, under the three several heads of Marriage, Fosterage, and Divorce.</p>
+<p>Marriage is merely a civil contract, and differs in some other important respects from the same contract in this country.</p>
+<p>A few of these may be noticed in this place. confers no rights on either party over the property of the other.</p>
+<p>The legal capacity of the wife is not sunk in that of the husband;</p>
+<p>she retains the same powers of using and disposing of her property, of entering into all contracts regarding it, and of suing and being sued, without his consent or concurrence, as if she were still unmarried.</p>
+<p>She can even sue her husband himself, without the intervention of a trustee or next friend; and isin no respect under his legal guardianship.</p>
+<p>On the other-hand, he is not liable for her debts, though he is bound to maintain her, and he may divorce her at any time, without assigning any reason. may also have as many as four wives atone time.</p>
+<p>A practice prevails in India which operates as a considerable check on the exercise of these powers of the husband.</p>
+<p>It is usual for Mussulmans, even of the lowest orders, to settle very large dowers on their wives.</p>
+<p>These are seldom exacted, so long as the parties live harmoniously together ; but the whole dower is payable on divorce or other dissolution of marriage, and a large part of it is usually made exigible at any time, so that a wife is enabled to hold the dower in terrorem over her husband;</p>
+<p>and divorce and polygamy, though perfectly allowable by the law, are thus very much in the nature of luxuries, which are confined to the rich.</p>
+<p>The degrees of consanguinity and affinity within which marriage is prohibited are nearly the same as under the Mosaic law.</p>
+<p>But under the Moohummudan law affinity may be contracted by illicit intercourse (25), as well as by marriage, and, in some instances, by irregular desires, accompanied by the sight or touch of certain parts of the person (2b.)</p>
+<p>To these grounds of prohibition must be added some that are peculiar to the Moohummudan law.</p>
+<p>Thus, a man may not marry a woman related to him by fosterage, a prohibition which embraces not only the foster parents, but also all persons related to them within the prohibited degrees of consanguinity and affinity (194).</p>
+<p>So also, a Mooslim, or man of the Mussulman religion, is prohibited from marrying an idolatress, or a fire-worshipper, though he may marry a Christian, or a Jewess (40); and a Mooslimah, or woman of the Mussulman religion, cannot lawfully be married to anyone who is not of her own faith (42).</p>
+<p>A difference of Ddr, or nationality, may also be classed among the prohibitions of marriage ; for, if one of a married pair should happen to change his or her nationality, the marriage between them would be at an end (183).</p>
+<p>For this and other purposes generally, nations or peoples are held to differ only as they are or are not the subjects of a Mussulman state.</p>
+<p>Among those who are not the subjects of a Mussulman state, difference of allegiance is recognised as a further difference of countries; but the effect of this distinction is confined to questions of inheritance (708).</p>
+<p>Moreover, though a Mussulman is allowed to have as many as four wives, he cannot lawfully have two women at the same time who are so related to each other by consanguinity or affinity that, if one of them were a male, marriage between them would be prohibited (31).</p>
+<p>This objection does not apply to his having the women in succession (32); for a Mussulman is not prohibited from marrying the sister of his deceased or divorced wife.</p>
+<p>Though fosterage is treated of in a separate book for the sake of convenience, the relation has no effect on the condition of the parties between whom it subsists, except. that it prevents them from intermarrying.</p>
+<p>The principal incidents of marriage are the wife’s rights to dower and maintenance, the husband’s rights to conjugal intercourse and matrimonial restraint, the legitimacy of children conceived (396), not merely born, during the subsistence of the contract, and the mutual rights of the parties to share in the property of each other at death.</p>
+<p>The last incident belongs exclusively to valid marriages (694).</p>
+<p>The right to dower is opposed to that of conjugal intercourse, and the right to maintenance opposed to that of matrimonial restraint. Hence, a woman is not obliged to surrender her person until she has received payment of so much of her dower as is immediately exigible by the terms of the contract (124), and is not entitled to maintenance except while she submits herself to personal restraint (442).</p>
+<p>Dower, though not the consideration of the contract, is yet due without any special agreement, such dower being termed ‘ dower of the like,’ or ‘the proper dower’ (91).</p>
+<p>But when any dower has been specified by the contract, it supersedes the proper dower (93), which in that case comes into operation only on the failure of the specified dower.</p>
+<p>When dower is expressly mentioned in the contract, it is usual to divide it into two parts, which are termed mooujjul, or prompt, and moowuzjul, or deferred ; the prompt being immediately exigible, while the deferred is not payable till the dissolution of the marriage (92).</p>
+<p>Marriage, like other contracts, is constituted by éeab o kubool, or declaration and acceptance (4). But some conditions are required for its legality; and an illegal, or invalid marriage, though after consummation similar in some of its effects to one that is valid (157), does not confer any inheritable rights on either of the parties to the property of each other (694).</p>
+<p>This seems to be true, not only of contracts that are invalid ab initio, but of such also as are rendered so by subsequent acts of either of the parties, as, for instance, by the wife’s having carnal intercourse, even against her will, with the son of her husband (281), which would render future intercourse with himself unlawful, and so invalidates the marriage.</p>
+<p>Where a contract is merely invalid, the legitimacy of children conceived during its subsistence is not affected (157).</p>
+<p>But when the parties are so nearly related to each other by consanguinity, affinity, or fosterage, that sexual intercourse between them is universally allowed to be unlawful, the contract is altogether futile, or void as to all its effects, according to Aboo Yoosuf and Moohummud, and in their opinion the paternity of the offspring is not established from the husband, or in other words, the children conceived during its subsistence are illegitimate (150). This distinction was denied by Aboo Huneefa, who was of opinion that in all contracts there is such a semblance of legality as saves the marriage from being utterly futile. According to him, therefore, wherever there is a subsisting contract of marriage, the children conceived under it must always be held to be the offspring of the husband (154), unless expressly repudiated by him in the solemn form known as lidn, or imprecation. There is some reason for giving the preference to the opinion of Aboo Huneefa, particularly in India, where it was adopted by the compilers of the Futawa Alumgeeree, who appear to have entirely ignored the distinction between invalid and void marriages (155).</p>
+<p>With regard to the dissolution of marriage during the lives of the parties, this is termed firkut, or separation; and there are thirteen different kinds of it, or ways in which it may be effected.</p>
+<p>Of these, seven require the decree of a judge, six do not (205). Separation for a change of nationality, or for apostasy from Islam, belong to the second class; and as soon as one of these occurrences takes place on the part of one of a married pair, the marriage between them is vpso facto at an end (182, 183).</p>
+<p>A change to Islam belongs to the first class; and when one of a married pair embraces the faith, and the other is within the jurisdiction of a Moohummudan judge, their marriage cannot be dissolved until Jslam has been formally presented to, and rejected by the other (181).</p>
+<p>Invalid marriages belong to the second class ; but though the intervention of the judge is not necessary to set them aside, it is his duty to separate the parties (156) when the illegality of their connection is brought to his notice, and after consummation the marriage cannot be otherwise dissolved without a formal relinquishment by speech. This may be made by either of the parties in the presence of the other.</p>
+<p>But there is some reason to doubt whether a relinquishment pronounced by one of the parties in the ‘ absence of the other, would be valid unless communicated to the other (156).</p>
+<p>A firkut, or separation, which comes from the side of the wife without any cause for it on the part of the husband (53), or, more generally, every separation of a wife from her husband for a cause not originating in him, is a cancellation of the marriage ; while every separation for a cause originating in the husband is termed a tuldk, or divorce (203).</p>
+<p>Cancellations differ from divorces in so far that, if a cancellation takes place before the marriage has been consummated, the wife is not entitled to any part of the dower ; whereas, though a divorce should take place before consummation, she is entitled to a half of the specified dower, or a present, if none has been specified (96).</p>
+<p>Separations for causes not originating in the husband are noticed incidentally as occasion for mentioning them has occurred.</p>
+<p>Thus, separations under the option of puberty, or for inequality, or insufficiency of dower, which are separations on the side of the wife, are noticed in the fourth and fifth _chapters of the first book, in connection with the subjects of guardians and equality.</p>
+<p>And separations on account of an original invalidity in the marriage, which is a cause in which both the husband and wife participate, are mentioned in the eighth chapter of the same book in connection with invalid marriages.</p>
+<p>All being cancellations of the original contract, it will be found that in none of them has the wife any right to dower, unless the marriage has been consummated (53, 67, 156).</p>
+<p>Separations for causes originating in the husband, or divorce in its different kinds, forms the subject of the third book. Of these there is one kind of so much more frequent occurrence than the rest, that the term tuldk is sometimes restricted to it, and the first six chapters of the book are devoted to this kind alone.</p>
+<p>This class comprises all separations which require the use of certain appropriate language to effect them.</p>
+<p>And to distinguish them from all other separations originating in the husband, I have given them the name of Repudiation.</p>
+<p>Repudiation, or tuldk in this restricted sense, is either revocable or irrevocable.</p>
+<p>A revocable repudiation may be revoked at any time until the expiration of the iddut (287) or probationary term, usually about three months, prescribed by the law for ascertaining if a woman is pregnant ; on the expiration of that term the repudiation becomes irrevocable, and divorce is complete (205). A repudiation may, however, be made at once irrevocable by the force of the peculiar expressions employed, or by pronouncing it three times. triple repudiation is not only irrevocable, but has this further consequence, that it prevents the parties from re-marrying, until the woman has been intermediately married to another husband, and the marriage has been actually consummated (292); a consequence which in some degree accounts for the strictness with which verbal repudiations are construed.</p>
+<p>The words by which repudiation may be given are either plain and express, or ambiguous.</p>
+<p>The former take effect by the mere force of the expressions, but unless repeated induce only a single repudiation.</p>
+<p>The latter require intention on the part of the person employing them (212); which is generally determined by the state of mind in which they are uttered (229); and the repudiation effected by them is with a few exceptions irrevocable (231).</p>
+<p>Repudiation may not only be pronounced by the husband himself, but the power to repudiate may be committed to the wife, or to a third party. The commission is termed Tufweez, and is of three kinds, Jkhtiyar, Amr-bu-yud, and Musheeut (238).</p>
+<p>Repudiation may also be contingent, or, as it is termed by Moohummudan lawyers, may be suspended on a condition (259).</p>
+<p>This being a species of yumeen, or oath, I have found it necessary to digress a little into the subject of ywmeen generally, as a preliminary to the chapter on Repudiation with a Condition.</p>
+<p>The yumeen is of two kinds—by God, and without God. The yumeen by God, or an oath in its most proper sense, may be used to confirm an affirmation, or a denial, or an engagement.</p>
+<p>The oath to confirm an affirmation has no place in Moohummudan law, as witnesses are not required to swear. The oath to confirm a denial is the defendant’s oath, which will come under consideration in connection with claims in the last book.</p>
+<p>The oath to confirm an engagement, as for instance to do or refrain from something, is not legally obligatory on the swearer, though the breach of it must be expiated (261).</p>
+<p>Much less then, it would seem, is a mere promise obligatory; and I have met with several passages in the Hidayah or its commentaries, where a mere promise is treated as nugatory, though I have forgotten the references.</p>
+<p>The yumeen without God is the shurt o zuza, or condition and consequence, and it is constituted by the use of the conditional particles if, when, &amp;c.: as when a man has said to his wife,</p>
+<p>‘If thou enterest the mansion thou art repudiated. To make a good yumeen of this kind, the condition must be something in the future that may or may not happen, that is, though possible, not certain ; and there must be nothing prevent the consequence from taking effect immediately on the occurrence of the condition.</p>
+<p>If the condition is actually in existence, there is no ywmeen, but an acceleration of the consequence.</p>
+<p>Thus, when a man has said to his wife, ‘If there is a heaven above us, thou art repudiated,’ repudiation takes place on the instant (268).</p>
+<p>Again, if the condition is impossible, there is no ywmeen, but here the consequence never .takes place.</p>
+<p>Thus, when a man has said to his wife, ‘if a camel enter the eye of a needle, thou art repudiated,’ there is no repudiation (2b.)</p>
+<p>To secure the following of the consequence on the occurrence of the condition, it is necessary that the power to induce the consequence should continue in force up to the time of the occurrence.</p>
+<p>Thus, if a man should say to his wife, ‘If thou enterest the mansion thou art repudiated, and his power to repudiate were entirely exhausted before the occurrence took place, there would be no repudiation (267).</p>
+<p>Further, it is necessary that the consequence should be an act that may legally be made dependent on a condition, for if it is not so there is no yumeen.</p>
+<p>Agency, or a licence to trade, is not such an act (260); nor is gift (515); nor is wukf, or appropriation (564); nor rat, or retention of a repudiated wife (289).</p>
+<p>In short, it is stated generally in the Inayah that the yumeen by shurt and juza is restricted to emancipation, repudiation, and zzhar, which is only another kind of repudiation (260). And the Futawa Alumgeeree so far agrees with this that the only applications of it given in that digest are to emancipation and repudiation.</p>
+<p>A contingent gift is void (549), and as bequest is in the nature of a gift deferred till the death of the testator (624), it may perhaps be inferred that a bequest in the same circumstances, and indeed any other act that cannot be legally. made dependent on a condition, would, if so made, be void also.</p>
+<p>The rules for the proper construction of the shurt and juza, which are grammatical rather than legal, form the subject of the fourth chapter of the third book.</p>
+<p>The remaining chapters of the book are occupied with rujit, or the retention of a repudiated wife, and the means of again legalizing her to her husband ; eela, khoola, zihar, and impotency, which are the other kinds of divorce for causes pro-~ ceeding from the husband ; 2ddut, or the probationary period already alluded to, during which it is unlawful for a divorced woman or a widow to enter into another marriage; and hidad, or the behaviour in respect of adorning her person, which is becoming to her during that period.</p>
+<p>Next to the relation between husband and wife is the relation of parent and child. But as the legal constitution of this relation, or parentage, is founded on the relation of master and slave, as well as on that of husband and wife, slavery comes next in order after marriage, and forms the subject of the fourth book. Domestic service, as distinguishable from the general contract of hiring, is hardly known to the Moohummudan law, except in the form of slavery ; and I have thought it right to go a little further into the subject than was absolutely necessary as a basis of parentage, though I have not entered into detail to the extent that would have been required if the'Indian Legislature had not passed an Act by which slavery has been abolished in almost everything but name.</p>
+<p>Like sale, it is constantly referred to in treating of other branches of the law; and this circumstance has rendered some explanation of its origin and general conditions almost unavoidable. Parentage, or the constitution of the relation between parent and child, is treated of in the fifth book ; and what else relates to them will be found under the heads of guardians in chapter fourth of the first book, maintenance in the sixth book, and the .powers of executors in the tenth book.</p>
+<p>The period of minority is so short under the Moohummudan law, being terminated by puberty in both sexes, that there is not so much to be said of the relation between guardian and ward in Mussulman as in other countries, for instance in England, where minority continues till the age of twenty-one years complete. Of guardians there seem to be two kinds—the lineal and the testamentary guardian.</p>
+<p>The powers and duties of the former are limited to the marriage of his ward, and those of the latter to the care of his person and property.</p>
+<p>The testamentary guardian does not appear to be distinguished from the ordinary executor, and some mention of his powers and duties will accordingly be found in the eighth chapter of the tenth book.</p>
+<p>No executor has authority to contract a minor in marriage, unless he happens to be the lineal guardian also (47).</p>
+<p>Undet the general head of maintenance will be found the duties in that respect of husbands to their wives, parents to their children, masters to their slaves, and relatives within the prohibited degrees to each other.</p>
+<p>This book includes all that appeared to me to be necessary on the first branch of our subject, or the law of domestic relations.</p>
+<p>With regard to the second branch, or the law relating to the transfer of property, property may be transferred inter vivos by sale or gift, and from the dead to the living by testate and intestate succession; while it may be settled, without transfer, for charitable and other purposes, by wukf or appropriation. Sale has been so fully treated of in the volume before mentioned, that anything further on the subject in this work might be deemed superfluous; and it was entirely omitted in the first Edition.</p>
+<p>But, for the reasons mentioned in the Preface, a Supplement containing some brief notice of the subject has been added to this edition.</p>
+<p>Consequent on sale, and in immediate connection with it, is pre-emption,—a might so congenial to the habits of the people of India, that it is constantly asserted by Hindoos as well as Moohummudans, and has been recognized by British courts of justice in India, as part of the customary law of the country.</p>
+<p>It has, accordingly, been treated of at considerable length in the seventh book, before proceeding to the other modes of transfer. These follow in the eighth, ninth, tenth, and eleventh books respectively.</p>
+<p>Gift, which is the first in the list, is defined to be ‘ the conferring of a right of property without an exchange ’(515). This may be done either by actual transfer, which is termed tumleek, or by extinction of the donor’s right, which is termed iskat (516).</p>
+<p>When gift operates by way of transfer, it is not complete without possession, and is in general resumable. When it operates by way of extinction of right, it does not even require acceptance (531), and cannot be resumed (536). For perfect possession, it is necessary that it be taken with the permission of the donor, either express or implied (521), and that the subject of the gift be separated from and emptied of the property and rights of the donor (520).</p>
+<p>When the gift is of a thing that may be divided without impairing any of its uses, it is further necessary that the subject of it should not be mooshda, or confused with the property of another, by being held in co-partnership with the donor or a third party (523).</p>
+<p>When an undivided share of a thing, as a half, or a third, or a fourth, is the subject of gift, there is confusion, both on the side of the donor and of the donee, and the gift is unlawful or invalid without any difference of opinion. When two or more persons are jointly possessed of a thing that is susceptible of partition, and combine in making a gift of the whole of it to one person, there is confusion only on the side of the donors, and all are agreed that the gift is lawful.</p>
+<p>Where, again, one person being the proprietor of the whole of a thing makes a gift of it to two or more persons, either equally, or a half to one and a third to another, &amp;c., there is confusion on the side of the donees only, and though the gift is valid according to the two disciples, it is invalid according to Aboo Huneefa.</p>
+<p>But it is expressly said that the gift is not void, and that it avails to the establishment of property in the donees by possession (524).</p>
+<p>If so, it would seem that when anything has occurred to prevent the revocation of the gift, it cannot be resumed. The death of the donor is a circumstance that has that effect (534). Yet a gift of the kind last described was set aside by the Sudder Dewanny Adawlut of Calcutta (Reports, vol. iv., p- 210), though it had never been revoked by the donor, and she was then dead.</p>
+<p>There is some reason, however, for thinking that the decision was founded on imperfect information as to the law, since no allusion was made in the futwa of the law officers to the distinction above mentioned, nor to any difference of opinion between Aboo Huneefa and his disciples on the point.</p>
+<p>Before delivery any gift may be revoked, but after delivery gifts to relatives within the prohibited degrees, or between husband and wife, do not admit of revocation (533, 534). Other gifts may in general be revoked, unless there is some special cause to prevent it.</p>
+<p>Of the causes that prevent the revocation of gifts, one in particular may be noticed, because it has given a name toa device for effecting a gift of mooshda, or an undivided share in property susceptible of partition. It consists in giving an wuz or exchange for the gift.</p>
+<p>This may be entirely an afterthought, or may have been stipulated for in the first transaction (541); which in that caseis termed a heba ba shurt ool iwuz (543), or a gift with a condition for an wuz or exchange.</p>
+<p>In both cases the wuz is itself a gift, and is valid only when it is something that can lawfully be made the subject of gift.</p>
+<p>Up to possession, too, the zwwz may be revoked, but after that, neither the original gift nor the twuz or exchange for it is resumable.</p>
+<p>In the second case, there is a further effect, which is that, after possession of the twuz, the two transactions combine, and form an exchange of property for property, which is a sale (2b.)</p>
+<p>But if the exchange is in the original transaction, as when one thing is given in exchange for another, there is a sale from the beginning, as sale may be contracted by the word give as well as by the word sell.</p>
+<p>And the transaction, which is termed heba-biltwuz, has thus become a device in India for giving effect to the gift of mooshda in a thing susceptible of partition (122), which may be lawfully sold, though it cannot be made the subject of gift.</p>
+<p>It has been already remarked, that a gift cannot be contingent or suspended on a condition, but it may be made subject to a condition.</p>
+<p>The original word shurt, which is the same in both cases, is thus employed in two distinct senses in the Moohummudan law.</p>
+<p>In the one it corresponds to the conditio, in the other to the modus of the civil law.</p>
+<p>The distinction between them is, that in the first case the condition being essentially future, as already observed, the act, which is made dependent on it, is necessarily suspended until the occurrence of the condition, while in the second case the act, which is made subject to the condition, takes effect immediately, with an obligation on the person benefited by it to fulfil the condition.</p>
+<p>A condition in this sense may be fasid, that is, invalid or illegal, or it may not be so.</p>
+<p>Any condition inconsistent with the nature of the transaction to which it is annexed, is clearly invalid, as, for instance, a condition in sale or gift of any advantage to the subject of the contract, when there is a person entitled to assert it.</p>
+<p>But the effect of the illegal condition on the two contracts is different.</p>
+<p>In the case of sale the contract is overpowered by the condition, and invalidated by it (M. LZ. S., 199); while in the case of gift, the contract throws off the condition, and remains unaffected by it, the condition itself being void (546).</p>
+<p>In like manner, marriage is unaffected by an invalid condition, the condition being inoperative (19).</p>
+<p>If the condition is not invalid, it would seem that it must be observed in gift (547), and probably also in other transactions.</p>
+<p>What are valid or invalid conditions, must be ascertained from a consideration of the particular transactions to which they are attached.</p>
+<p>But perhaps it may be safe to say, generally, that wherever a condition is inconsistent with something that is requisite to the validity of a transaction to which it is attached, it must itself be invalid, and that where there is no such inconsistency, the condition will generally be valid. What are these requisites will be found in the first or leading chapter of the different books of the following work; and what conditions are valid will also in general be found in some of the subsequent chapters of each book.</p>
+<p>It may be observed, that what is requisite to a contract or its validity is also termed shurt, or condition.</p>
+<p>This is a third meaning of the word as it occurs in the following pages.</p>
+<p>And there is even a fourth sense in which the word is employed in Moohummudan law ; all deeds or legal documents, such as bills of sale, bonds, &amp;c., being termed shwroot, which is a plural of the word shurt.</p>
+<p>The next head after gift under this branch of our subject is wukf, or appropriation.</p>
+<p>The original word means, literally, stoppage, or detention, but, as defined in law, it is ‘a devoting or appropriating of the profits, or usufruct, of property, in charity on the poor, or other good objects’ (557). The property itself is supposed to remain vested in the appropriator, according to one opinion (2.), while, by another, though the appropriator’s right abates, it is supposed to abate in favour of Almighty God, and does not pass to a human substitute</p>
+<p>(558).</p>
+<p>Appropriation may be constituted by words ¢nter vivos, or by bequest.</p>
+<p>But when it is constituted by bequest, the property which is the subject of it must not exceed one third of the testator’s estate, unless the excess is assented to by the heirs (558).</p>
+<p>The proper subjects of appropriation are lands, houses, and shops, or immoveable property generally, and any moveables that may be attached to it.</p>
+<p>Moveables, with a few exceptions, cannot by themselves be made the subjects of appropriation (570).</p>
+<p>With regard to its objects, two conditions are required.</p>
+<p>There must be some connection between them and the appropriator; and they must be of such a nature that, taken together, they can never fail.</p>
+<p>The poor are held to answer both these conditions, because they are supposed to be connected with everybody, and because ‘there will always be poor in the land.’</p>
+<p>According to Aboo Huneefa and Moohummud, it is necessary that a perpetual succession of objects should be mentioned in the act of appropriation.</p>
+<p>But this was not required by Aboo Yoosuf, who held that the poor are always to be implied when other objects fail.</p>
+<p>And his opinion has been preferred, and is said to be valid (566).</p>
+<p>One class of appropriations I have designated by the name of ‘settlements,’ to distinguish them from ‘ endowments;’ which have hitherto been supposed by English writers to be the only proper objects of appropriation.</p>
+<p>These are appropriations by a person for the benefit of himself, his children, kindred, or neighbours.</p>
+<p>Thus, a man may settle his land ‘on himself, and after him, on such an one, and then upon the poor ;’ or he may settle it ‘upon himself, and upon such an one’ (576).</p>
+<p>In the former case, the parties indicated take in succession; in the latter, they take simultaneously. Nor does it make any difference, though some of them should follow the others in the order of nature.</p>
+<p>Thus, if one should say, ‘ My land is settled on my child, and child of my child,’ the two generations participate in the produce (580). also, if he should say, ‘upon my child, and child of my child, and child of the child of my child,’ the produce is to be expended on his children for ever, so long as there are any descendants ; the nearer and more remote being alike, unless the appropriator has said, ‘ The nearer is nearer,’ or, ‘ on my child, then after on the child of my child,’ or, ‘generation after generation’ (580).</p>
+<p>There is, however, a distinction between the two cases, which it is proper to notice.</p>
+<p>In the first, where only two generations are mentioned, ‘ none below them are included,’ while in the second, where three generations are mentioned, the produce is to be expended on his children for ever, so long as there are any descendants.</p>
+<p>A similar consequence seems to follow where the settlement is ‘on children ;’ for there it is said that ‘all generations are included on account of the general character of the name’ (581) But there is this distinction between the last case and the other two cases, that in the latter, the participation is simultaneous, unless there are words of succession, while, in the case of asettlement ‘ on children,’ the whole is to the first generation, while any remains, and so on to the second, third, and fourth, apparently though no words of succession should be employed.</p>
+<p>With regard to testate succession, a person cannot dispose of more than a third of his property by will when he has any heir. When he has none besides the public treasury, he may dispose of the whole.</p>
+<p>To the extent of a third, the heirs have an inchoate interest in his estate from the commencement of any disease that terminates in death. follows, therefore, that any gratuitous act of a sick person which affects his property, is not valid beyond a third of his whole estate unless he recovers from his illness, or the excess is allowed by his heirs (551).</p>
+<p>Marriage is not a gratuitous act, and may be contracted in death-illness. But in that case the dower must not exceed the proper dower (651, 694).</p>
+<p>In like manner a man may repudiate his wife irrevocably during his death-illness (279).</p>
+<p>But she is entitled to her share of his property at death, unless he survives the expiration of her zddut (280).</p>
+<p>So, also, any act of one of a married pair that invalidates their marriage, is treated as an evasion of the other’s right of inheritance, if done in death-illness, and without the other’s instigation or participation (281).</p>
+<p>Acknowledgment of debt is not a gratuitous act; and though a debt should rest on no better foundation than a death-bed acknowledgment, it is valid as against heirs and legatees, but is postponed to debts of health and debts of sickness that have been incurred for known and sufficient reasons, or can be established by other evidence than such acknowledgment (694).</p>
+<p>Bequests are valid as far as a third of the testator’s property, whether made orally or in writing; and the presence of witnesses is not required in either case as a necessary formality.</p>
+<p>They are constituted by the words, ‘I have bequeathed,’ or by any other words commonly used for the purpose (623); but are not completed so as to vest an interest in the legatee without his acceptance after the death of the testator (624).</p>
+<p>Any person who is free, sane, and adult, whether man or woman, is competent to make a bequest (627).</p>
+<p>And it may be added that a married woman is equally competent to do so with one that is unmarried.</p>
+<p>So also a bequest may be made to anyone, even to a child in the womb (627).</p>
+<p>But a bequest toa slave is a bequest to his master (367); and a bequest to an heir of the testator, or to one who becomes his slayer, though only by misadventure, is not valid without the assent of the heirs expressed after the testator’s death (625).</p>
+<p>The individual or individuals to whom a bequest is made may be specially indicated, as by name or otherwise, or only referred to by a general description. In the former case it is necessary that they be in existence at the time of the bequest; in the latter case it is sufficient if they are in existence at the time of the testator’s death.</p>
+<p>Thus, a bequest to a child in the womb is valid only if he is born within six months from the time of the bequest (627); while a bequest to ‘the sons of such an one, who has no son at the time of the bequest, is valid, and takes effect in favour of any who are subsequently born to him before the death of the testator (646).</p>
+<p>Anything that is property may be the subject of bequest, though it does not actually belong to the testator, or even if it is not in existence at the time of making his will (624). And the substance of a thing may be bequeathed to one person, and its usufruct, as the produce of land, or the service of a slave, may be bequeathed to another (664), or the usufruct alone may be bequeathed (663), while the substance passes to the heirs.</p>
+<p>The usufruct may be bequeathed for a limited time, or indefinitely ; and when the bequest of it is indefinite, the legatee is entitled to its enjoyment during his life, though the profits should exceed a third of the testator’s property (665).</p>
+<p>Of one kind of usufruct, that is of produce, a bequest may be made to unknown persons, as to the poor generally (66: ); but it does not appear that any succession of poor persons is intended.</p>
+<p>And though it is said that an usutruct of any kind may be bequeathed for ever in the manner of a wukf or appropriation (652), it is explained to be for the legatee’s lifetime.</p>
+<p>There is therefore nothing to show that, by words of bequest, the usufruct of things, any more than their substance, can be granted beyond the lives of persons in existence at the time of the testator’s death. say by words of bequest, because there seems to be no doubt that it may be effected by words of wuk/, or appropriation, occurring in a will; for it is expressly said that wukf or appropriation may be suspended or made dependent upon death, as, when a person has said, ‘when I die I have appropriated my mansion to such a purpose, and that the appropriation is valid and obligatory on the heirs (558). It may, however, be observed in passing, that this is not inconsistent with what has been said before, that emancipation and repudiation are the only acts that can be suspended on a condition;</p>
+<p>for here, properly speaking, there is no suspension, in the legal sense of the word, the condition (death) being an event that must certainly happen.</p>
+<p>An executor may be appointed by words of bequest or agency, and acceptance seems to be necessary in both cases (623, 632).</p>
+<p>But it is not necessary that the acceptance should be after the testator’s death, as in the case of an ordinary bequest; for the acceptance may be during his life (676).</p>
+<p>If an executor sells any part of the testator’s property, after his death, that is equivalent to acceptance. And an executor who has once accepted cannot withdraw from the office after the testator’s death (677); though he may be relieved of it by the judge, if he believes himself unfit or over-burdened with business (678), and he may be removed by the judge for malversation (680).</p>
+<p>An executor may take possession of the whole of his testator’s rights and property, and of the property of any other persons that was in deposit with him at the time of his death (684).</p>
+<p>He may also exact and receive payment of debts due to him (2b.), give directions for his funeral (681), and pay debts and legacies.</p>
+<p>But if he pays a debt without proof, or pays one creditor in preference to another without the authority of the judge, he is responsible to the other creditors (690); though he may sell a part of the estate to a creditor in exchange for his debt (691).</p>
+<p>For the payment of debts and legacies an executor may sell the whole of his testator’s moveable property, and also so much of the akar, or immoveable property, as may be required for the purpose. According to Aboo Huneefa, he may sell the surplus of the immoveable property also; but on that point there was a difference of opinion between him and his disciples (690). Yet it would seem that if he actually makes sale of akdar for the payment of debts, the sale is lawful, though he should have other property in his hands adequate to the purpose (688).</p>
+<p>The executor may also do whatever is further required for the conservation of his testator’s property.</p>
+<p>But with the powers before mentioned, his proper functions as executor cease.</p>
+<p>Still he is the representative of his testator, and may do in that capacity with respect to the remainder of the property after payment of debts and legacies, which now belongs to his heirs, whatever the testator himself might have done with respect to the property of the same persons had he been alive.</p>
+<p>In this way the powers of a father’s executor exceed those of a mother’s, or any other relative’s; and while the powers of a father’s executor appear to extend over the whole property of the heirs, whether derived from the father or not, those of a mother’s executor seem to be restricted to the property derived from her (689).</p>
+<p>When there are two or more executors, one cannot take possession of the property or deposits of the deceased, or receive payment of his debts, or apparently dispose of any part of his property beyond the purchase of what may be necessary for his funeral, without the concurrence of the other, though he may make delivery of specific bequests, and pay debts out of assets of the same description as the debts (681).</p>
+<p>And if one of them should happen to die, his powers do not pass to the survivor, who is incompetent to act alone without the authority of the judge (682).</p>
+<p>Of the rules regarding intestate succession or inheritance it is proper to observe, in the first place, that they make no distinction between moveable and immoveable property, and do not recognise the rights of representation and primogeniture.</p>
+<p>So that a person who would be an heir of another if he survived him, does not transmit any right to his own heirs or representatives, if he dies before the other.</p>
+<p>Buta preference is so far allowed to the male over the female sex, that the share of a male is usually double that a female in the same circumstances (697).</p>
+<p>There are three kinds of heirs; zuvoo'l furaiz, or sharers, usubdt, or agnates, and zuvoo'l urham, or uterine relatives. The sharers and agnates commonly succeed together ; but, as it is only the surplus after satisfying the shares that passes to the agnates, they have been from that circumstance styled ‘residuaries.</p>
+<p>In like manner, as it is only when there is neither sharer nor residuary, that there is any room for the succession of the uterine relatives, they have been from that circumstance styled ‘ distant kindred.’</p>
+<p>It is so seldom that the distant kindred can have any interest in a succession, that they may be left out of consideration in this place.</p>
+<p>The sharers are twelve in number; of whom four are males, viz., the husband, the father, the grandfather, and the half-brother by the mother ; and eight are females, viz., the wife, the daughter, son’s daughter, the mother, the grandmother, the full sister, and the half sister on the father or the mother’s side (696).</p>
+<p>The shares or portions of the estate to which these parties may be respectively entitled, are given in detail in the second chapter of the eleventh book.</p>
+<p>The residuaries are of two kinds; by descent, and for special cause.</p>
+<p>The former, of whom only it is necessary to take notice in this place, are the residuary in his own right, the residuary by another, and the residuary with another (701).</p>
+<p>The first, who is by far the most important, is defined to be ‘ every male into whose line of relation to the deceased no female enters;’ and residuaries of this kind are, first, the lineal descendants, or sons and sons’ sons how low soever, then the lineal ascendants, or father and father’s fathers how high soever; and, finally, the lineal collaterals and their descendants in the same way, and without any apparent limit (702), the full blood being always preferred to the half; but the half if nearer in degree being preferred to the full when more remote (701).</p>
+<p>Of the heirs before mentioned, that is, the sharers and the residuaries by descent, there is an inner circle immediately connected with the deceased, who are never entirely excluded from the succession, though their portions are liable to reduction in some cases.</p>
+<p>These are the husband or wife, the father, mother, son, and daughter (705).</p>
+<p>Of heirs beyond the circle, the grandfather and grandmother are merely substitutes for the father and mother (696, 698), and the remainder are entirely excluded whenever there is a relative within the circle, through whom they are connected with the deceased, or one nearer in degree to him than themselves.</p>
+<p>These rules, however, are subject to some qualification (703).</p>
+<p>When the persons who are entitled to participate in the deceased’s succession have been ascertained, the estate is to be divided into so many equal parts as will admit of each person taking his share in a proportionate number of the parts without a fraction.</p>
+<p>The number of parts into which the estate must be divided, is termed the extractor or divisor of the case.</p>
+<p>The shares are expressed in fractions, and the denominator of the fraction by which each share is expressed, is the extractor of that share, when it stands alone.</p>
+<p>But when there are several shares, the lowest sum divisible without a fraction by all the shares is the extractor (718).</p>
+<p>This rule may suffice when there is only one person entitled to each portion ; but when there are several persons entitled to the same portion, it must be equally divided between them, and for that purpose the original extractor must be multiplied by the number of persons, and the product will be the extractor of the case (719).</p>
+<p>Or, if there is a common measure between the number of parts in which the portion is expressed, and the persons among whom they are to be divided, the original extractor must be multiplied by the quotient of the number of persons divided by the common measure, in order that the fractions may be kept in their lowest terms. The details of these operations are given in the eighth chapter on the computations of shares, in the eleventh book. But a few examples may be given in this place, and they will further serve to illustrate the manner in which the residuaries of different kinds combine with the sharers, and an estate is distributed when there are heirs of different descriptions entitled to participate in it.</p>
+<p>Thus, let us suppose, in the first place, that the deceased has left a husband, a daughter, and a father.</p>
+<p>In such a case the share of the husband is reduced to a fourth (699), that of the daughter is a half (697), that of the father a sixth (696), and the extractor being twelve (718), the estate is to be divided into that number of parts.</p>
+<p>The husband takes a fourth or three of the parts, the daughter a half or six of them, and the father a sixth or two of them, as a sharer; and since there is no son, the father is the ‘ residuary in his own right,’ and takes the remaining share in that capacity. Next, let us suppose that the heirs are the same parties, with the addition of a son.</p>
+<p>That circumstance does not further affect the husband or the father; but if the daughter’s share remained the same as before, the son would have only one share, while the law requires that he shall have double the share of a daughter (697).</p>
+<p>To meet this exigency, the share of the daughter is merged in or added to the residue, which thus becomes seven parts of the whole.</p>
+<p>But seven cannot be equally divided without a fraction in the requisite proportions between the son and daughter; and the original extractor twelve must be raised to thirty-six (12 x 3), which will be found to divide equally among themall.</p>
+<p>The husband takes his fourth or nine parts (3 x 3), the father his sixth or six parts (2x3), and the residue or twenty-one parts is divided between the son and daughter, in the proportion of two to one, or fourteen parts to the former, and seven to the latter.</p>
+<p>The daughter in this case is an example of the ‘residuary by another,’ being made a residuary by the male who is parallel to her (703).</p>
+<p>Let us now vary the case by leaving out the father and the son, and substituting for them a brother and sister.</p>
+<p>The original division into twelve parts will now suffice.</p>
+<p>The husband and daughter take their shares, or three and six parts respectively, as in the first case, and the remaining three are divisible without a fraction in the due proportion between the brother and sister, the former taking two, and the latter one of them.</p>
+<p>Once more let_us again vary the case, by putting a paternal uncle in the place of the brother, and leaving all the other parties as before. Here the paternal uncle is the ‘residuary in his own right,’ but sisters (full, or half by the father,) are residuaries with daughters or son’s daughters (703); and when there are residuaries of different kinds, a preference is given to the residuary who is nearer in blood to the deceased (704).</p>
+<p>The paternal uncle is accordingly excluded, and the three shares, which in the last case were divided between the brother and sister, are now taken by the sister alone, who is thus an example of ‘the residuary with another’ (703).</p>
+<p>Of the impediments to inheritance, it is only necessary to observe in this place, that the ‘ difference of religion,’ which is one of them, may be original or supervenient.</p>
+<p>If supervenient, and occasioned by apostasy from the Mussulman faith, it is, perhaps, merged in the higher disqualification (710), and so removed in India by an act of the local legislature (711).</p>
+<p>But if original, the disqualification is left untouched by that act; and, though an apostate in that country may not be prevented from inheriting to his Mussulman relatives, the benefit would not extend to his children, who, if brought up in his new faith, must, it would seem, be excluded by difference of religion.</p>
+<p>Before leaving the subject of inheritance, I may remark that this digest is not intended to supersede the treatise on the same subject alluded to in the early part of this introduction, except in so far as regards the powers of executors and parentage.</p>
+<p>These matters are more fully treated in the present than in the former work.</p>
+<p>But as regards inheritance, the former enters more into details than the present, and is, therefore, better adapted to beginners ; while, for scholars, it has the further advantage of being accompanied by extracts from the original authorities.</p>
+<p>The law as stated in both is substantially the same.</p>
+<p>But it is derived from different sources; the Sirajvyyah, and its commentary the Shureefeea, on which the former treatise is exclusively founded, never being once quoted, so far as I recollect, in the book of inheritance, contained in the Futawa Alumgeeree, from which alone my selections on that subject in the present work have been taken. The twelfth book on the subject of claims and judicial matters completes the work.</p>
+<p>I have endeavoured to confine myself to so much of the Moohummudan system of procedure as seemed to be necessary for elucidating other parts of the law.</p>
+<p>More would have been out of place in a work of this kind, as the Moohummudan law of procedure has long been superseded both at the presidency towns and in the Moofussul.</p>
+<p>Evidence holds a doubtful place between substantive law and procedure.</p>
+<p>In some cases it seems clearly to belong to substantive law; as, for instance, in the law of parentage, where the testimony of one female witness is sufficient to establish the maternity of a child, or in the English law of treason, where two witnesses are required to each overt act. But cases of this kind are in the nature of exceptions; and whenever a rule is of general application, it seems to belong more rightly to the branch of procedure than to that of substantive law.</p>
+<p>This distinction, however, has not always been observed.</p>
+<p>I have therefore found it necessary, when treating of parentage, to digress a little into the general law of evidence, though with the exception of the single case of maternity, the rules which are there referred to are all of general application.</p>
+<p>To the book of claims I have appended some examples of judicial proceedings, which are apparently the forms that were in use in India in the reign of the Emperor Aurungzebe Alumgeer.</p>
+<p>They not only serve to illustrate the law of procedure, including that of evidence, but also show that both were in actual operation at that time.</p>
+<p>A brief summary of the whole, though at the risk of repeating what has been said eleewhere, may not be an improper conclusion to these remarks, as serving to explain some allusions that are of frequent occurrence throughout the work, and will meet the reader very early in his progress.</p>
+<p>The procedure in Moohummudan courts of justice is very simple.</p>
+<p>The parties appear in person before the judge, and the plaintiff states his case orally (737).</p>
+<p>This must be done in such terms as sufficiently to indicate the subject of claim, the cause of liability, and, if the cause be complicated, the conditions which are necessary to its validity (740).</p>
+<p>If the statement is satisfactory on these points, the claim is pronounced to be valid, and the defendant must answer by yea or nay.</p>
+<p>If it is not valid, he is not obliged to answer (738). If the defendant denies the claim, the judge then says to the plaintiff,</p>
+<p>‘Have you’ any proofs?’</p>
+<p>If he says ‘No,’ he is told that he is entitled to the oath of the defendant; and if he require it, the defendant is called upon to confirm his denial by his oath, with the alternative of judgment being pronounced against him if he refuse (744).</p>
+<p>If the plaintiff has witnesses he produces them, and requests that they may be examined.</p>
+<p>Whereupon, the judge directs their evidence to be taken down on separate slips of paper.</p>
+<p>After which the depositions are read to the witnesses by an officer termed the Sahib-Muylis, or associate of the judge, and they are required to repeat the words of testimony verbatim after the judge himself.</p>
+<p>When this has been done, the proceedings are reduced to writing in the form of a muhzur (764). After this, if the judge is satisfied that the witnesses are just or righteous persons, he accepts their testimony, and then gives the defendant an opportunity of offering any du/fa or plea he may have in avoidance of the claim, such as satisfaction or release.</p>
+<p>If he has none, judgment is pronounced against him; and the whole proceedings, including a repetition of the muhzur, are recorded in what is termed a s7jil (766).</p>
+<p>When the defendant has a plea in avoidance the same course is to be followed.</p>
+<p>The parties now, as it were, change places, and the defendant is termed the claimant, and the plaintiff the defendant in avoidance.</p>
+<p>The plea must be consistent with the denial, or it will be rejected (730). admitted, the plaintiff must answer by yea or nay; and if the answer is in the negative, the defendant must prove his plea; or, in default of proof, he may call on the plaintiff to confirm his denial by his oath, under the penalty of judgment being given against him if he refuse.</p>
+<p>The proceedings are reduced to writing as before in the form of a muhzur and sij2 in avoidance (768, 769), in the same way as on the original claim.</p>
+<p>The case does not always stop here; for the plaintiff may reply, and then the same course is to be followed as on the original claim and avoidance.</p>
+<p>Such appears to have been the ordinary course of judicial proceedings in India while the country was subject to Mussulman rule.</p>
+<p>But it might have been shortened by the defendant’s adducing his plea in avoidance at once, instead of first denying the claim.</p>
+<p>This would, of course, render proof on the original claim unnecessary, and confine proceedings to the plea.</p>
+<p>Sometimes the answer might raise a new issue, and each party might tender proof (760, 761).</p>
+<p>Here a question would arise, whose proof, or rather whose issue, should be preferred.</p>
+<p>Some rules for determining the preference will be found in the sixth chapter of the twelfth book. In these cases ‘the word’</p>
+<p>is said to be ‘ with’ the other party, or, as his word may require to be supported by his oath, ‘the word and oath’ are said to be ‘ with him’ (759).</p>
+<p>All evidence, according to the Moohummudan law, must be positive and direct to the point at issue; and in all but a few cases, it is necessary that the witnesses should have actually seen what they attest (418).</p>
+<p>In these exceptional cases, they are allowed to give their testimony, if they have been informed of the facts to which they testify by trustworthy persons (428), or have seen other collateral facts from which those in question may be legally inferred (424). But in all cases they must make the evidence their own, by positively asserting the fact in issue, and must refrain from saying that they testify to it because they have been informed of it, or because they have seen the other facts from which their inference is drawn ; statements, either of which would vitiate the testimony, and oblige the judge to reject it (429).</p>
+<p>Further, it is required that the witnesses shall be what the law terms just or righteous persons, and free from bias by interest or relationship.</p>
+<p>They are not sworn (417), nor subjected to cross-examination.</p>
+<p>But if the character of a witness is objected to, it must be carefully investigated by the judge, and certified to by professional purgators; though if not objected to, the mere profession of the Mussulman faith is usually deemed to be a sufficient warranty of character.</p>
+<p>To be a Mooslim is essential to the character of justice or righteousness.</p>
+<p>Hence, none but Mooslims can be received as witnesses against a Mooslim (420) ; though there is a relaxation of the general rule in the case of unbelievers, who, being in this respect all of one religion in the eye of the law, are freely received as witnesses for or against each other.</p>
+<p>It is further necessary that there should in general be at least two male, or one male and two female, witnesses to the fact in dispute (421), and that their testimony should agree in words as well as meaning; that is, that they should concur in attesting the same thing in the same or synonymous language (420).</p>
+<p>Finally, evidence is received only to the atlirmative of each issue, whether the claim, the avoidance, or the reply.</p>
+<p>The judge is thus relieved from the perplexity of having to decide between conflicting testimonies. But when the evidence has all the characteristics required by law, it is absolutely binding on the judge, who must receive and act upon the assertion of the witnesses, in the same way as a judge in England is bound to do on the verdict of a jury (417).</p>
+<p>These are the leading principles of what was the law of evidence in India for centuries before any part of it passed under British rule.</p>
+<p>Their effects may still, I think, be traced in the testimony which forms the common staple of Moofussul evidence.</p>
+<p>It is usually direct to the point at issue; and the witnesses, on either side, agree with each other in stating the facts nearly in the same words, and with only such trifling variations as may be required to account for their different means of knowledge.</p>
+<p>Being bare of circumstances, the evidence presents few points for contradiction, and is rarely shaken in cross-examination.</p>
+<p>Yet it is very generally believed to be false, and little or no credit is ever given to it by the judges.</p>
+<p>Its character, however, seems never to change, and is probably the same at the present day as it has always been since the establishment of English courts of justice in India.</p>
+<p>How shall we account for this? Few facts admit of direct proof, and the people of India know little or nothing of circumstantial evidence, by which alone the deficiencies of positive evidence can be legitimately supplied. But any number of witnesses can easily be found to any fact that it is necessary to establish, provided that no regard is had to their character, and an oath is the only test of truth. This appears to me to be the rationale of the whole matter, though I cannot pursue the subject farther here, as it is foreign to the purpose of this Introduction.</p>
+<p>But I beg respectfully to offer what has been said for the consideration of those who, as legislators or judges, may have anything to do with the administration of justice in India.</p>
+<p>A DIGEST</p>
+<p>MOOHUMMUDAN LAW.</p>
+<p>PART FIRST.</p>
+<p>BOOK I.</p>
+<p>OF MARRIAGE!</p>
+<p>PRELIMINARY. Tue intercourse of a man with a woman, who is neither his wife nor his slave, is unlawful, and prohibited absolutely.2</p>
+<p>When there is neither the reality nor the semblance of either of these relations between the parties, their intercourse is termed z7na, and subjects them both to hudd,? or a specific punishment for vindicating the rights of Almighty God.‘</p>
+<p>The hudd of zuma is stoning to death, if the offending party be a Moohsim, and<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">1</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">2</a></sup><sup id="fnref:p59-3"><a class="footnote-ref" href="#fn:p59-3">3</a></sup><sup id="fnref:p59-4"><a class="footnote-ref" href="#fn:p59-4">4</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0058.jpg" alt="Page 58 of the scan: a picture, a plate or a page with little text." loading="lazy" width="576" height="911">
+<figcaption><strong>Scan page 58.</strong> Page 58 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 31–59 of the <a href="https://archive.org/details/fatawa-alamgiri-english-translation_compress">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p59-1">
+<p>scourging if not, with a hundred stripes for one who is free,&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>Mkdh,</p>
+<p>This is the proper and distinctive name of marriage, though in Bengal it is restricted to what is deemed an inferior kind of marriage, in opposition to shadee, which properly means joy or festivity, but is commonly applied to the first or principal marriage, usually celebrated with festivities and a good deal of expense.&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-3">
+<p>Hidayah, vol. ii., p. 586.</p>
+<p>&gt; Fut, Al, vol, ii., p. 202.&#160;<a class="footnote-backref" href="#fnref:p59-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-4">
+<p>Hedaya, vol, ii., p. 1.&#160;<a class="footnote-backref" href="#fnref:p59-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="marriage.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. MARRIAGE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. MARRIAGE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
