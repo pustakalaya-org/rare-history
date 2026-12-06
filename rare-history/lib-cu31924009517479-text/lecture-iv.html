@@ -1,0 +1,877 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-cu31924009517479-text/lecture-iv.html">
+<link rel="prev" href="lecture-iii.html">
+<link rel="next" href="lecture-v.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. LECTURE IV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-lecture-iv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Theism in medieval India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theism-in-medieval-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THEISM IN MEDIEVAL INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-iv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-iv" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON CHRISTIANITY IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-sanskrit-and-pali-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SANSKRIT AND PALI WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-names-and-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF NAMES AND SUBJECTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-iv" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-lecture-iv">Chapter 4: LECTURE IV<a class="headerlink" href="#chapter-4-lecture-iv" title="Permanent link">&para;</a></h1>
+<h2 id="41-lecture-iv">4.1 LECTURE IV<a class="headerlink" href="#41-lecture-iv" title="Permanent link">&para;</a></h2>
+<p>LECTURE IV Behind the popular religion depicted in the multitudinous forms of mythology stand different types of philosophical thought. Through all the vicissitudes of the fortunes of the Five Brothers the problems of life are never long out of sight. The origin of the world, the demands of human duty, the nature and destiny of the soul, provide the themes for innumerable discourses. The theories of sacrifice worked out with so much detail in the ritual treatises for the instructions of the Brahmanical celebrants are here ignored. They did not concern the layman, and the story of the Sons of Pandu was a layman's tale. It came out of the chants of heroic deeds sung by the court-bards, not from the guilds of the priesthood engaged in elaborating their ceremonial and extending their professional claims. It rests indeed upon a sacred tradition, in charge of a sacred caste. The Brahmans are not slow to vindicate the superiority of their order. But they are by no means the only leaders of the intellectual life ; from ancient times the path of speculation had been open ; and kings had guided those who proudly declared themselves " human gods ■" along the way to higher truth. Even Yajnavalkya, perhaps the most original thinker of Indian antiquity, who first sketched the outlines of a scheme of absolute idealism, received instruction from the Videha King Janaka of Mithila.^ Tradition told of the hundred ^ &lt;^atap. Brahm., xi., vi. 2, 4 ff. : SBE, xliv. 113. The grateful Brahman granted his royal teacher a boon, and Janaka chose the privilege of asking questions when he wanted. When Yajnavalkya visited him one day at his capital as he was giving audiences, " Have you come for cows or questions ?" he inquired. " For both," promptly replied the Brahman. The teachers at his court, and his dissatisfaction with their views of the nature of the soul and its destiny after death.^ Tale after tale rehearses the answers given to inquiring rulers on the values of diiFerent objects and modes of life, and the prospects of extinction or deliverance hereafter. There are descriptions of the process of the periodic creation and dissolution of the world ; expositions of psychology and metaphysics ; vindications of the Law of the Deed ; ethical discourses on the duties of the four castes, or the conduct appropriate to successive stages in the career of the Twice-born, as student, householder, forest-hermit, and wandering mendicant. Janaka lectures the lady devotee Sulabha,^ who, however, turns the tables on her critic, and, like other pious women, asserts her right to the independent practice of the higher disciplines. From time to time small bodies of teaching under famous names are inserted in the text, such as the discourses of Markandeya (iii. 182-231) and Sanatsujata (v. 41-46),^ the consolations of Vidura (xi. 2-7), the instructions of Parashara to Janaka (xii. 291-299). This last group is only an item in the manifold recitals of traditional wisdom ascribed to the dying warrior Bhishma, who gathers up the wealth of his experience on his bed of arrows for the benefit of the victors in the great battle. Two complete poems, steeped in religious philosophy, are thus accommodated at different points in the story, the Bhagavad Gita (vi. 25-42) and the less known Anugita (xiv. 16-51). Reserving the first of these for separate treatment later on, let us briefly trace the movements of thought reflected in the life-panorama of the Epic. Five current systems are recognised in one of the latest sections of the poem under the names of Safikhya, Yoga, Pancharatra, Vedas, and Pa^upati.* Of these the Sankhya and Yoga are frequently exhibited in close afiinity, so that the<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">1</a></sup><sup id="fnref:p200-2"><a class="footnote-ref" href="#fn:p200-2">2</a></sup><sup id="fnref:p200-3"><a class="footnote-ref" href="#fn:p200-3">3</a></sup><sup id="fnref:p200-4"><a class="footnote-ref" href="#fn:p200-4">4</a></sup><sup id="fnref:p200-5"><a class="footnote-ref" href="#fn:p200-5">5</a></sup> second may even be included in the first.^ Oldest of all is the Vedaranyaka (or, as it is elsewhere called, Vedanta), the teaching of the Aranyakas or forest-books, with their appended Upanishads, which formed the end (anta) or close of the Veda in the character of Revelation. Here was the first great literary deposit of Indian speculation. Its fundamental conceptions supplied the starting-point either for inner development or for different types of rationalist reaction. A brief sketch must therefore be offered to indicate the main position which it occupied in the wondrous metaphysical web woven through the centuries by the subtle Indian mind.^ The Vedic poets, looking out on the varied aspects of earth and sky, the sunshine and the storm, the mountains and the waters and the star-lit heaven, had sung of the wondrous building of the world, and sought to describe the nature of the " One with many names." The high gods might be linked into groups like complex personalities, or actually identified with each other in function and power. The ancient seers handed on their problems to later generations, and fresh answers were devised for which new terms must be invented. One day five Brahman priests met in the house of a member of their order, Aruna Aupave9i, and the talk fell on Agni (fire, i.e. heat) in his universal aspect ( Vai^vdnara), a cosmic principle underlying the whole world.^ The disputants could not agree, and they proceeded to lay the difficulty before King A9vapati Kaikeya, who was reputed to " know Vai^vanara thoroughly." They were received with due honours and royally entertained with sacrifice and gifts. The next morning they had come to no agreement, so they took fuel in their hands like pupils to a<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">6</a></sup><sup id="fnref:p201-2"><a class="footnote-ref" href="#fn:p201-2">7</a></sup> teacher, and besought the king to instruct them as disciples. He asks in turn what each one recognises as Vai9vanara. They name successively great powers or objects in the world of sense, earth, water, ether, wind, sun, sky. None has the true secret which lies in the unity of Puntsha, " spirit," of which all visible existence is the manifestation.'^ Immediately after, in the famous philosophical credo of a teacher named ^andilya, Purusha is described as a smokeless light, shining like bright gold within the heart ; it is unconfined by space, for while it is small as a grain of rice, it is larger than earth and sky ; and, as the unity which encompasses and pervades all existence, it bears two names : it is the True Brahman, and the Atman or Self. Here are the terms with which later speculation will be concerned. Each (as we have already seen) had a long history behind it. Centuries before the development of metaphysical speculation the ancient singers had employed the term brahman in meanings ranging from " spell " to " prayer." Here in the venerable words connected with the sacrifice lay a mysterious power which could even constrain the gods. The "triple knowledge " contained in the three Vedas first acknowledged as authoritative was a sort of medium or expression of this power.^ It was the key to the priestly philosophy which interpreted the ritual order first as the reproduction, and then as the actual maintenance, of the cosmic order. Brahman thus became the designation of the creative energy. It was the fountain-head of the whole stream of existence ; the " first-born," yet without a sire,^ the svayamhhu or "self-existent." It has its low and vulgar side, to point a spell against worms, or impart energy to an amulet ; * but on the other hand it is exalted into the sovereignty over earth and sky, the present and the future, which all find their reality within it.^ The Brahman thus escapes from the sacerdotal web, and rises above the control of<sup id="fnref:p202-1"><a class="footnote-ref" href="#fn:p202-1">8</a></sup><sup id="fnref:p202-2"><a class="footnote-ref" href="#fn:p202-2">9</a></sup><sup id="fnref:p202-3"><a class="footnote-ref" href="#fn:p202-3">10</a></sup><sup id="fnref:p202-4"><a class="footnote-ref" href="#fn:p202-4">11</a></sup><sup id="fnref:p202-5"><a class="footnote-ref" href="#fn:p202-5">12</a></sup> the priest-magician. It passes into the field of speculative thought, and becomes a vast metaphysical quantity, the ultimate Unity which embraces all things. Brahman is without end in space or time, infinite in extension, eternal in duration. It is the abiding substance within all change, and is capable of identification with everything in turn. What, then, was its relation to the human being.'' If it contained all present and future existence, it was the strength of the bodily life and the essence of the conscious life. The energy of limb and the process of thought alike found their explanation in it. We have already cited the parable of the " City of Brahman " in the heart. Five " deva-openings " let out five forms of breathing {Pranas ^), which are the means pf various physical blessings, connected with different organs, in mysterious correspondence with certain cosmic powers like siui and fire and rain. These are the " five men of Brahman," ^ the doorkeepers of the heavenly world. In the midst is the palace of Brahman, which is smaller than a mustard-seed, and yet vast as infinite space, for heaven and earth are contained within it. Imagination is not concerned with facts of physiology or astronomy, but with realities of spirit. Let no one say, therefore, that by the old age of the body Brahman also waxes old, or by the death of the body Brahman perishes ; Brahm^ is the true Brahma-city, and in it all desires are contained.^ Or, starting from the ancient figure of creation by the sacrifice of the cosmic Man {Purusha*), a later Upanishad described the issue of all kinds of beings from the Imperishable, like sparks from a fire.* From him, as he became personalised in creation, were born breath {manas% and all organs of sense, ether, air, light, water, earth. Fire is his head ; the sun and moon his eyes ; the wind his breath ; his heart the universe. From him come the devas, men, cattle, birds, the up and down breathings. Mountains<sup id="fnref:p203-1"><a class="footnote-ref" href="#fn:p203-1">13</a></sup><sup id="fnref:p203-2"><a class="footnote-ref" href="#fn:p203-2">14</a></sup><sup id="fnref:p203-3"><a class="footnote-ref" href="#fn:p203-3">15</a></sup><sup id="fnref:p203-4"><a class="footnote-ref" href="#fn:p203-4">16</a></sup><sup id="fnref:p203-5"><a class="footnote-ref" href="#fn:p203-5">17</a></sup> and seas and rivers are from him, all herbs and juices, rice and corn for sacrifice, austerity,^ faith, truth, the religious life,* and law. In short, Purusha is this All, Brahman the Deathless. " He who knows this, hidden in the cave of the heart, scatters the knot of ignorance here on earth." *</p>
+<p>The problem of the external world thus begot a theology and a cosmology. But there was another field of investigation. How is it that we feel and think .'' What is the explanation of our self-consciousness, the secret of individuality.? The answer to this question was supplied by the doctrine of the Atman or Self. The root of the word is commonly found in a verb meaning " to breathe," and the term is thus assimilated to the long series of names which may be gathered from language all round the world connecting the soul with the breath.* The Self may be viewed under different aspects. It may include the whole bodily presence which marks a man off from the world of objects around him, and from other personalities like his own. Or it may be identified with that which gives life and secures continuity of existence, placed by primitive physiology now in the breath, now in the blood. Once more, it may be regarded as the agent which can both receive impressions and initiate activity, can on occasion leave the body and encounter new experiences, and serve as the permanent ground of both conscious and unconscious being. Many were the attempts to fix precisely the seat of this mysterious power. Where did it reside, asked the early thinkers ; how should it be recognised and defined ? The answers were numerous, and rested fundamentally on two different planes of thought, the lower animism and the higher<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">18</a></sup><sup id="fnref:p204-2"><a class="footnote-ref" href="#fn:p204-2">19</a></sup><sup id="fnref:p204-3"><a class="footnote-ref" href="#fn:p204-3">20</a></sup><sup id="fnref:p204-4"><a class="footnote-ref" href="#fn:p204-4">21</a></sup> metaphysic. Prajapati, the " lord of creatures," so ran the tale,^ once proposed as the object of quest and comprehension "the Self which is free from sin, from old age, death, and grief; which desires nothing but what it ought to desire, and imagines nothing but what it ought to imagine." The Devas and the Asuras, now opposed as gods and demons, hear the announcement and the promise — " He who has searched out that Self and understands it, obtains all worlds and all desires." Without communicating with each other, they approach Prajapati as students, and wait patiently thirty-two years till he inquires why they are there. They answer that they wish for that Self The teacher informs them that it is the Purusha seen in the eye. The reply has a double meaning ; the hearers understand it like the Macusi Indians, who supposed that when the body dies " the man in the eye " is set free to move about.^ The pupils, however, have a fresh question ready. " Who is it who is perceived in the water, or in a mirror ? " " Look into a pan of water," says Prajapati ; " what do you see ?''"' " We see the Self altogether down to the very hairs and nails." " Well," says the god, " put on your best clothes and ornaments " ; and they return and tell him, " Just as we are, with our best clothes and clean, thus are both there." " That is the Self," declares Prajapati. So the Fijian, placed before a mirror, said softly, " Now I can see into the world of spirits." * The Asuras are satisfied, and go away believing that the Self is like the body. Indra, however, perceives a difficulty. If the Self of the well-dressed person is well-dressed, the Self of the blind man will be blind, of a cripple crippled. He returns to Prajapati to state his objection. " You are quite right," says the Deity; " stay with me another thirty-two years." Then a fresh secret is communicated : " He who moves about happy in dreams is the Self." Yet the dream-experience is not altogether satisfactory. The lame man may be able to walk, but he may suffer pain or wounds or oppression, and weep. So Prajapati goes a step further : " When a man is asleep at perfect rest, without dreams, that is the Self." There are hidden reasons<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">22</a></sup><sup id="fnref:p205-2"><a class="footnote-ref" href="#fn:p205-2">23</a></sup> why the unconscious life should be higher than the conscious; but Indra does not yet understand, and raises the serious objection, "But then he does not know himself that he exists, nor does he know any other beings ; he has gone into utter dissolution. I see no good in this." "That is so," says the divine Teacher calmly ; " stay five years more, and I will explain it to you." Thus did thought approach its problem from the ancient animistic level. In the oldest texts the soul is located in the heart, which in the Indian psychology, like that of Israel, was the seat of intellect.^ Of minute size, like a grain of rice or barley, sometimes of the shape of a thumb, or of the form of a man though of diminutive stature, it is called "the Dwarf" who sits in the centre.^ Form involves colour, though it be only dusky, like smoke-coloured wool ; or it resembles a yellow robe, or the flame of fire, a white lotus, or sudden lightning.^ All these are the physical qualities of highly divided attenuated matter, suited for the hue and texture of a soul. Such a being, leaving the body during sleep, may not be able to find its way back if the sleeper is awakened too suddenly. " Let no one," it is said, " wake a man brusquely, for it is not an easy matter to remedy, if the soul does not get back to him." * Does he, however, after all, really quit the body and mingle in an actual world ? Does he drive in veritable chariots, behind living horses, over well-paved roads .'' Does he pass tanks and lakes and rivers where men can actually bathe ? The manifold shapes that he sees, the scenes of enjoyment and suffering, as he rejoices with women, laughs with his friends, or grieves at sights of terror or death — are all these real ? No, he is their creator; all this is his playground, where fancy shapes its puppets as it will. They exist only for mind ; they are illuminated only by his own light. The Self is manas, " mind," vijnama, " conscious-<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">24</a></sup><sup id="fnref:p206-2"><a class="footnote-ref" href="#fn:p206-2">25</a></sup><sup id="fnref:p206-3"><a class="footnote-ref" href="#fn:p206-3">26</a></sup><sup id="fnref:p206-4"><a class="footnote-ref" href="#fn:p206-4">27</a></sup><sup id="fnref:p206-5"><a class="footnote-ref" href="#fn:p206-5">28</a></sup> it is earth, water, air and ether ; it is heat and no-heat, desire and no-desire, anger and non-anger, right and wrong (dharma and adharma) — in a word, all things.^ Are earth and air, then, right and wrong, alike creations of the mind? Is the whole external world one immense dreamprojection ? Is it constituted by our own activity, and does nothing exist except as it exists in and for the knowing Self? Here are the beginnings of philosophy, and in the records of debate at unknown times and in unnamed places it is not to be expected that the answers given to such questions by different teachers should be consistent with each other. This is not a philosophy starting from external observation. It has no basis in the discovery of intellectual relations in the objects around; it is not concerned with regularities of movement, periodicities of phenomena, possibilities of calculation in advance, relying on nature's punctuality in keeping the appointment of an eclipse. In the absence of any form of science such as the Ionian thinkers began to construct out of their scanty data, inquiry began from within. At one of the great sacrificial celebrations held by King Janaka, in a vast assembly of Brahmans from other lands as far as the Kurus and Panchalas around the Jumna and the Upper Ganges, one of the speakers asks a question about the thread which strings together this world, the other world, and all beings. It is known as the antarydmin, the " PuUerwithin." He has heard that whoso knows him and the thread he puUs, knows also the worlds, the Devas, the Vedas, the bhutas (beings), and the Self^ It is the great sage Yajnavalkya who replies. He first of all suggests a physical agent, vdyu, the wind, which had been called by the Vedic poet the dtman of the gods ; there was the thread on which the limbs of a living man were strung together, to be unstrung by death. But this analogy is speedily dropped, and the teacher passes on to enumerate earth, water, fire, air, sky, all sorts of objects above and below, which all require a " puller- within," winding up with breath, speech, eye, ear, mind, skin, knowledge or consciousness {vijndna), and seed — a list in most admired confusion, — till the whole universe without<sup id="fnref:p207-1"><a class="footnote-ref" href="#fn:p207-1">29</a></sup><sup id="fnref:p207-2"><a class="footnote-ref" href="#fn:p207-2">30</a></sup> and the conscious life within are exhibited as penetrated and held together by the all-pervading Self. But is there, after all, a distinction between " within " and " without " ? The issue is pushed to the uttermost. The Self is really the only existence, embracing all apparently external objects, and constituting all internal processes. The whole field of thought and feeling is his, or rather He. The antarydmm is the sole subject in all the diversity of our experience. " Unseen, he sees ; unheard, he hears ; unperceived, he perceives ; unknown, he knows. There is none that sees but he ; there is none that hears but he ; there is none that perceives but he ; there is none that knows but he. He is thyself, the Ruler within, the Immortal. Whatever is different from him is full of pain." Here is the ultimate reality. There is but the One. Mind, self-consciousness, which seem to confer upon us individuality, only exist so far as the Universal Self is manifested in them. Each function and faculty, the vital breath, the senses, the whole apparatus of the bodily frame, only appear in relation to something else. They all serve an end beyond themselves ; the activities of the unconscious energies minister to the purposes of conscious beings. They have some deeper ground of existence, therefore, than their own changing states ; they do not feel and move on their own account. Is not this the case also with the secret of knowledge which we fondly call our Self.? Divest that of all that surrounds it ; withdraw it from the bodily mechanism by which it is encompassed ; cast out of it all the contents of experience ; strip from it all memory ; reduce it to its simplest terms, a bare potentiality of thinking, a pure intelligence from which all actual thought has been abstracted — what can we say of it but that it is? This being does not come within the common categories which we apply to the world around us. It has no dimensions. We cannot conceive of thought as extended ; or of the thinker as occupying so much room. Intelligence is not capable of division ; it is not quantitatively distributed from heart to heart ; it is always and everywhere the same. There is in it no plurality. It is as much in one as in another ; it is as insusceptible of multiplication as of partition. We only live, that is, through sharing a Universal Life; we only think because a Universal Thinker thinks in us. Our whole sensible experience is only possible because it is first his ; or rather, there is no first, no second, no time succession or order of degrees ; all is really one. It is the same with all the mental processes founded on what we call contact with the external world. To us knowledge appears to consist in a relation, and we name its two terms subject and object. But when both of these are merged in the Self, the distinction disappears. Vision, touch, perception, knowledge, suggest to us a knower and a known. The conscious subject puts the object over against itself. If both terms are included in the Universal Self, the relation is destroyed ; its opposite factors are absorbed in a higher unity. Feeler and feeling, percipient and perceived, knower and knowledge, thinker and thought, are all carried up to another plane of being. " When the Self only is all this, how should he see another, smell another, taste another, salute another, touch another, know another ? " ' Yajnavalkya had two wives, one of whom had only such knowledge as women possess ; the other, Maitreyi, was conversant with Brahman. But she found this doctrine hard to understand. Her husband announced it as his parting gift of truth when he left home for the life of a forest-hermit. " Here, Sir,'" she pleaded, " thou hast landed me in utter bewilderment." " Maitreyi," he replied, " thou hast been instructed " ; and he went away. We touch here the famous principle of advaita or " non-duality,"^ which was to play so great a part in the later philosophy of the Vedanta in the hands of ^ankara.^ Apart, however, from this peculiar type of absolute idealism, it is plain that the conceptions of the Brahman and the Atman were too closely allied to remain separate. The one approached the ultimate unity from the world without, the other started from the world within. Each, however, found it necessary to include the other, and they inevitably therefore coalesced.* In their identification the Brahman proved the more comprehensive term, and dominated the subsequent language of theology. The<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">31</a></sup><sup id="fnref:p209-2"><a class="footnote-ref" href="#fn:p209-2">32</a></sup><sup id="fnref:p209-3"><a class="footnote-ref" href="#fn:p209-3">33</a></sup><sup id="fnref:p209-4"><a class="footnote-ref" href="#fn:p209-4">34</a></sup> practical union of the two produced all kinds of symbolic applications of the Brahman in connection with the Self, just as it also produced a whole crop of problems concerning the relation of the Brahman to the gods and to the world, and its nature as the Ultimate and Absolute Reality. Few thinkers could maintain themselves upon the dizzy heights of the advaita. Thus when the universe was apprehended as a unity, and its symbol was found in the universality of akd^a (space), Brahman was conceived as in some sort all-pervading, omnipresent, infinite. It embraced and included all things. This kind of unity was primarily local. The departmental gods of the separate zones were all folded in Brahman's immensity. Had not one of the ancient poets described them as seated in it like cows in a cow-house .? 1 Here was realism with a vengeance ! The same actuality which belonged to space and the whole external world, belonged also to the Devas. And just as Faith {(^raddha) or Right {Dharma) or sacred Speech ( Vach) grew into living powers, so the mysterious energy of Brahman might be personalised and rise into majestic lordship over the ancient gods. Conceived as sovereign, Brahma (masculine) is the personal Director and Guide, as he is also the Maker or Creator of the world. He is the Author of its life, and the Providence of its destiny. This usage is rare in the earlier Upanishads, but it was well established five hundred years before our era, as the recurring formula of the Buddhist texts sufficiently proves.^ Such theism Gotama might repudiate, applying the solvent of his irony. But it could not be ignored, and thus conceived Brahman was the God of satya, the reality of the external world. But behind the satya lay the satyasya satyam, the Real of the real, the Absolute. How was this to be conceived ? The formula was known as the teaching of Brahman by na, 7ia, " no, no." ' The conception has its parallels in the later Greek speculation. Philo must use negatives to figure the &lt;f)V(TL's atrXri of the Deity. He is a/niy^s, unmixed ; aavyKpiTOii uncompounded ; aTroto?, without qualities, in the sense that he is unique and belongs to no class with common properties. In the Katha Upanishad, one of the earliest in verse, though later 1 AtkarvaVeda, xi. 8, 32. 2 Cp. Lect. I., p. 10.<sup id="fnref:p210-1"><a class="footnote-ref" href="#fn:p210-1">35</a></sup> than its two great prose predecessors, it is laid down that the Atmau-Brahman cannot be reached by spaech, or mind, or sight ; it can only be apprehended by the simple affirmation, asti, " he is." ^ But already thought is at work organising its experience into an ascending scale. " Beyond the senses there are the objects ; beyond the objects the mind ; beyond the mind the intellect (buddhi) ; beyond the intellect the Great Self ; beyond the Great Self there is the Undeveloped." ^ Here is a distinction destined to play a great part in later theology, between the vyakta and the avyakta, the Manifest and the Unmanifest, the world of experience and the hidden, secret, mysterious Absolute. The Brahman thus conceived is incapable of definition, and yet attempts must be made to present it to imaginative apprehension. The ultimate Being must be released from all contact with a scene of change and its inevitable elements of want and pain, decay and death. Hunger and thirst, old age and dissolution, belong to the " impermanent " ; by none of these could the Brahman be affected. Removed from the spheres of space and time, the True of the True dwelt in ontological solitude. It could not be expressed in terms of dimension, for it was at once greater than earth and air and sky, and smaller than a grain of rice or mustard-seed. Just as the Rabbis of Israel affirmed that God was the " place " of the world, so did the Indian sages affirm that space rested in Brahman.^ But Brahman was not distributed or diffused ; it was wholly everywhere, as Augustine said of God, semper ubique totus. The bold figure of the Schoolmen would have suited the ancient thought — a circle whose centre is everywhere and whose circumference nowhere. Nor could Brahman be identified with duration. Our days and years roll on, they do not add to the age of Brahman. In the " deathless " there is no counting of generations. The Immortal is light, and the gods worship it as the "light of lights." Augustine rebuked the foolish inquirers who mockingly asked what God was doing before he made the world. There was no " before." Time was measured only by the motions of succession and change. It only began, therefore, with creation. A similar distinction was drawn by the wisdom of India. " There are two forms of Brahman, time and non-time. That which existed before the sun (i.e. the visible creation) is non-time ; it has no parts, it is not divisible. That which began to be with the sun is time, and has parts." ^ The timeless admits of no vicissitudes. To be above mutation rather than to be infinitely prolonged is the mark of the Eternal. Space, time, change, causality, from all these the Unmanifest Brahman is carefully kept apart. What then can be affirmed of this hidden Absolute ? Three characteristics acquired especial significance. They have been noted before, but their importance justifies repetition. 1. As the "Real of the real" Brahman emphatically is. In the chapter on " Bliss " ^ it is identified first of all with .mtya, reality, then with jndna, knowledge, and thirdly with ananta, the boundless. Ultimate being, universal cognition transcending the opposition of subject and object, infinity — these are its sublime attributes. But the terms sat and satya are used with twofold meaning. There is the world of our actual experience, where nothing is but is always becoming, the world of mutation which nevertheless is actual for us ; and the world that lies within it (or, if you will, beyond or above it, whatever spatial figure be preferred), accessible to thought but not to sense. This is " the Deathless veiled by the real" (awritow? satyena cliannam),^ where the satya is the phenomenal scene which covers and conceals the Eternal. 2. The Brahman is vyndna or cognition.* This, as we have seen, was Yajnavalkya's inmost secret. In the last resort there is but the Imperishable One, who sees but is not seen, hears but is not heard, comprehends but is not comprehended, knows but is not known. Beside him is none that sees, or hears, or<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">36</a></sup><sup id="fnref:p212-2"><a class="footnote-ref" href="#fn:p212-2">37</a></sup><sup id="fnref:p212-3"><a class="footnote-ref" href="#fn:p212-3">38</a></sup><sup id="fnref:p212-4"><a class="footnote-ref" href="#fn:p212-4">39</a></sup> comprehends, or knows. As such his world is perpetual light, and he the Light of lights.^ ♦ 3. As Brahman is knowledge, transcending all personal limitations, so is it also dnanda or bliss.^ This is ^dded by Yajnavalkya to satya (reality) and prajnd (knowledge) among other attributes, including infinity and sthiti, stability, firmness, or certainty.' Negatively this bliss consists in transcendence above all the vicissitudes of the world of birth and death. It is more difficult to say what are its positive characteristics, and it will give later expositors much trouble to explain it ; * but its changeless peace became the Indian ideal of the blessed life. " When a man finds his rest in that Infinite Incorporeal One, then he has attained security." ° And the goal of human knowledge, the secret of tranquillity, lay in union with this infinite Reality. He who could say to himself, Tat tvam asi, "That art thou,"® had risen above the pain of division and the limits of the personal self. The lofty consciousness, Aham Brahma asmi, " I am Brahman,"' gave him the victory over the world. The early Upanishads thus contain a large body of doctrine, which reflects the views of different teachers who wrestled generation after generation with the problems of the world, the soul, and God. In the freedom of speculation the results of meditation, inquiry, and debate were often inconsistent with each other, and the compilers of these ancient documents made no efforts to force them into an unnatural harmony. The Vedic hymns, which provided the starting-points of their theology, had ascribed the formation of the universe to different<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">40</a></sup><sup id="fnref:p213-2"><a class="footnote-ref" href="#fn:p213-2">41</a></sup><sup id="fnref:p213-3"><a class="footnote-ref" href="#fn:p213-3">42</a></sup><sup id="fnref:p213-4"><a class="footnote-ref" href="#fn:p213-4">43</a></sup><sup id="fnref:p213-5"><a class="footnote-ref" href="#fn:p213-5">44</a></sup><sup id="fnref:p213-6"><a class="footnote-ref" href="#fn:p213-6">45</a></sup> manifestations of the " One with many names," and the ritual treatises known as Brahmanas presented numerous types of creative activity woven into the web of sacrificial detail. Such pictures are not wanting in the Upanishads, and they undoubtedly attempt to describe the origin of a real world. There are repeated references to idam sarvam, " this all," this universe, with its multifarious contents, its sun and moon, its earth and air, its fire and water, not yet summed up under one term, "Nature." "In the beginning," said Uddalaka to his son ^vetaketu, " there was only sat, one only, with no second. And it thought, ' May I be many, may I grow forth,' and it sent forth fire " ; ^ and from fire or heat comes water (as men perspire when they are warm), and from water food (for rain is needed to produce most food). Similarly Brahman desired "May I be many," and after brooding over himself like one performing austerity, he sent forth (created) everything which is, and entered into it.^ Or, with a more evolutionary conception, the world is presented as "undeveloped" or "unmanifest."^ But the Self entered thither to the very tips of the finger-nails, as a razor might be fitted in a razor-case. The whole visible scene, inanimate and animate, up to the gods themselves, is penetrated by it. " This," it is written,* " is Brahman, Indra, Prajapati, all these gods ; it is the five great elements, earth, wind, ether, water, fire . . . horses, cattle, men, elephants, all that walks or flies, all that is motionless" (the plant-world). And as the Brahman-Atman is the source, so is it also the sustainer of all things. Thence, as from a central fire, all worlds, all gods, all living creature* spring forth like sparks.* They fly forth a thousand-fold from the Imperishable, and thither (it is added) they return again. Here is the beginning ^ of the great cosmic rhythm of the creation and the dissolution of the universe. The composite for ever tends to fall asunder.<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">46</a></sup><sup id="fnref:p214-2"><a class="footnote-ref" href="#fn:p214-2">47</a></sup><sup id="fnref:p214-3"><a class="footnote-ref" href="#fn:p214-3">48</a></sup><sup id="fnref:p214-4"><a class="footnote-ref" href="#fn:p214-4">49</a></sup><sup id="fnref:p214-5"><a class="footnote-ref" href="#fn:p214-5">50</a></sup><sup id="fnref:p214-6"><a class="footnote-ref" href="#fn:p214-6">51</a></sup> " In God," says the sage, " this world comes together and comes apart.'"! It was a long way from these cosmologic sketches to the absolute idealism of Yajnavalkya's advaita. If the king of the Videhas, Janaka, at whose court he was a frequent visitor, may be identified with the prince of the same name in Buddhist story, Yajnavalkya must have been active about 600 B.C., when Thales was entering on that career of travel and observation which inaugurated Greek science and philosophy. The Hellenic world in the Eastern Mediterranean was full of eager thought. From Ionia to South Italy questions were asked and answered. Only snatches of their solutions have been preserved, but enough survives to stimulate admiration as well as to suggest comparison. The Milesians, Thales, Anaximander, Anaximenes; Pythagoras of Samos, Heracleitus of Ephesus, Xenophanes of Colophon ; Parmenides of Elea, Empedocles of Agrigentum, Anaxagoras of Clazomenae (for thirty years the friend of Pericles in Athens) — what a constellation of minds is here ! They had behind them traditions of Babylonian lore and Egyptian culture. They were men of important cities ; some were aristocratic and wealthy. They took their part in civic functions, they founded communities, they drew up laws. Thales is merchant, statesman, and engineer. He is a student of geometry and astronomy, and predicts the eclipse on May 28, 585 B.C. Mathematics, acoustics, geology, and physiology are coming into view. The Logos of Heracleitus, the Nous of Anaxagoras, will provide the foundations for the higher theology of later days. But while Indian thought had been engaged in interpreting the world in terms of the Self, early Greek interest had been occupied with it on its own account. Instead of withdrawing into forest solitudes, controlling respiration, fixing their postures, concentrating their attention, and gathering their energies into intense inward recollection, they sailed the seas, they watched the stars at night, they gathered knowledge by day,^ and on the basis of fact and experiment began<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">52</a></sup><sup id="fnref:p215-2"><a class="footnote-ref" href="#fn:p215-2">53</a></sup> to rear the fabric of cosmology. They, too, had their doctrines of the Infinite, the Deathless, the Imperishable, the Unborn.^ Xenophanes equates his One God with the All, and sings</p>
+<p>OvXos opa, ovXos Se vou, oSXos Se t aKovei. " He is all eye, all thought, all hearing." ^ Does this mean that he is the Seer in our sight, the Thinker in our thought, the Hearer of our hearing.? Is he, in Yajnavalkya's sense, the Universal Knower, in whom subject and object are identical ? Is he, too, only to be described as " No, no " ? Hardly ; Xenophanes is still a Realist. So, too, was Heracleitus, whose Logos had its physical base in heat ; and Pythagoras, who represented his a-irupov as a mighty breath (TrvcDjoia) which the universe inhaled.^ He, too, has hit on the idea of a world-rhythm, as all things fall back into that from which all things came ; and Heracleitus, who had traced the evolution of the existing scene back to fire, anticipates its return by a vast conflagration into the same element.* It was not surprising, then, that Megasthenes, who was sent by Seleucus Nicator from Babylon as his ambassador to the court of Chandragupta at Pataliputra (the modern Patna), on the Ganges, about 300 B.C., should have been struck with the resemblances between Indian and Hellenic cosmology.^ The earth was in the centre of the universe, which was spherical in shape. Various principles were operative within it, but water was that employed in its original production. The Deity who made it was diffused through all its parts ; and as it had issued from a beginning, so it would come to an end. Megasthenes does not distinguish different schools of philosophy, and is concerned chiefly with the Brahmans in their capacity as teachers,<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">54</a></sup><sup id="fnref:p216-2"><a class="footnote-ref" href="#fn:p216-2">55</a></sup><sup id="fnref:p216-3"><a class="footnote-ref" href="#fn:p216-3">56</a></sup> Chandragupta's prime minister, Kautilya, who had helped to establish him upon the throne, was brought ta light ten years ago.i It is concerned with the utilities of the social order, with the production of wealth, and the science of government. The author distinguishes four fields of knowledge : (1) Philosophy as it is based on reasoning and investigation ; (2) Theology; (3) Business ; (4) Jurisprudence. ^ The second term, Trayi, the " threefold " (viz. vidya, or knowledge), is the familiar name of the Triple Science founded on the three Vedas {Rig, Yajur, and Sama), and included the lower teaching of the ritual and sacrificial practice, and the higher lore of the Brahman. These are based upon Revelation. Philosophy, on the other hand, depends on methodical inquiry and logical proof. There were different schools, claiming descent from founders whose doctrines were transmitted by their successors, sometimes in the form of verses, constituting a body of tradition, and expounded in authoritative ^dstras. Of these Kautilya names three : Sankhya, Yoga, and Lokliyata. The precise meaning of this last term is doubtful. In the fourteenth century of our era it is employed by Madhava, the famous head of the religious community of ^ringeri, in the Mysore territory, originally founded by the great Vedslntist teacher Qankara. In his description of different systems of Hindu philosophy,^ Madhava starts from the Charvakas, whom he identifies with the Lokayata school. They are depicted as materialists of the crudest type. The only realities are the four elements : earth, water, fire, and air. Intelligence arises from their mixture, like intoxication out of a fermented drink. Did not Brihaspati say that " there is no heaven, no final liberation, nor any soul in any other world"; "the three authors of the Vedas were buffoons, knaves, and demons"?* To such scepticism has the Lokayata teaching been degraded, and the verses are mockingly placed in the mouth of Brihaspati, once the teacher of the gods. But in the Epic the<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">57</a></sup><sup id="fnref:p217-2"><a class="footnote-ref" href="#fn:p217-2">58</a></sup><sup id="fnref:p217-3"><a class="footnote-ref" href="#fn:p217-3">59</a></sup> Lok&amp;yata philosophy is mentioned at the end of a list of the accomplishments of learned Brahmans,'^ while the teachings of Brihaspati are of quite orthodox morality,^ and a mythical Charvaka appears as a demon in a Brahman's form, denouncing the eldest of the Five Brothers for destroying his kinsmen,^ It is impossible to suppose that the Lokayata philosophy, which had been professed by the Brahmans for centuries since the days of the Buddha,* could have been of this coarse materialistic kind. From the scanty hints which are alone available, Prof Rhys Davids has argued with great skill that it was originally a kind of "nature-lore."* Kautilya, unhappily, gives us no clues to its contents or purpose, and it fades into the mist in the procession of philosophies, a pathetic instance of the effect of orthodox denunciation upon a mode of thought which it took no trouble to understand. Very different was the destiny of the Sankhya, and the Yoga teaching which grew out of it. The Atman-Brahman philosophy provoked many reactions, and the incorporation of the doctrine of Karma into its scheme of life was met by agnostic professions of ignorance or by plump denials. Time, Nature, Fate or Necessity, Chance, the Elements,^ had all their advocates as the ruling principles of existence, and, as the Epic shows, held their own for centuries. Buddhism itself, and the teaching of Mahavira, the founder of the Jains, arose in similar opposition to the claims of Vedic authority. Older than both, it would seem, were the modes of thought which came to be known under the name of Sankhya, and the practical disciplines which grew up by its side in the form of Yoga. These titles meet us already in the Qveta9vatara Upanishad,' but the date of this poem is unfortunately beyond our reach, and the oldest certain occurrence of the terms as philosophical systems leaps unexpectedly out of Kautilya's treatise on public administration in the days of<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">60</a></sup><sup id="fnref:p218-2"><a class="footnote-ref" href="#fn:p218-2">61</a></sup><sup id="fnref:p218-3"><a class="footnote-ref" href="#fn:p218-3">62</a></sup><sup id="fnref:p218-4"><a class="footnote-ref" href="#fn:p218-4">63</a></sup><sup id="fnref:p218-5"><a class="footnote-ref" href="#fn:p218-5">64</a></sup> Chandragupta. The first formal exposition of Sankhyan theory, the Kdrikds of i9vara-Krishna, belongs to a much later date ; ^ and the Sutras are now definitely assigned to the end of the fourteenth century.^ But between Kautilya and the Kdrikdfi comes the important testimony of the great Epic. How the Sankhyan scheme arose it is no longer possible to determine. Legend ascribed it to a sage named Kapila ; and on the strength of the name Kapila- Vastu, "Kapila's city," the traditional birthplace of the Buddha, Garbe pleads for his historical reality, which native scholars naturally accept.^ In the Epic he is already an incarnation of Vishnu, or one of the " mind-born " sons of Brahman ; " the incomparable philosophy, the means of deliverance,'" was already taught to the thousand sons of Prajapati Daksha from whom sprang all creatures.* The system was thus regarded as of primeval antiquity ; nay, we read that the Sankhya and Yoga are eternal.^ Historically, however, they were only gradually evolved into distinct bodies of organised teaching. The tendencies of thought from which they sprang may be already traced in the later Upanishads.^ If there was a hidden Brahman in unmanifested unity, might not the world also be regarded as an undeveloped magnitude before it received the impress of " name and form,"<sup id="fnref:p219-1"><a class="footnote-ref" href="#fn:p219-1">65</a></sup><sup id="fnref:p219-2"><a class="footnote-ref" href="#fn:p219-2">66</a></sup><sup id="fnref:p219-3"><a class="footnote-ref" href="#fn:p219-3">67</a></sup><sup id="fnref:p219-4"><a class="footnote-ref" href="#fn:p219-4">68</a></sup> imagined, no longer made up of earth and sky, of waters and winds, of fire and sun and star, a new name was needed, and two fresh terms came into use, Pradhdna and Prakriti} Of these the second took its place in the Sankhyan scheme as the primeval matter, eternal, vast, formless, indeterminate. Already in the Katha Upanishad (believed to be the earliest in verse) the Undeveloped (avyakta) stands at the top of an evolutionary series on the plane of matter ; beneath it is " the Great ''; beneath "the Great" is the intellect (buddhi); beneath the intellect is the mind {manas); beneath the mind are objects; beneath objects are the senses.^ These provide the field of our immediate experience. Here are the stages by which the Sankhya will conduct the great transition from the Unmanifested Prakriti to the scene we know.^ The Upanishads, indeed, still place it under the control of the all-pervading Purusha, the Universal Self. But here the Sankhya strikes out a new path in vigorous reaction against the teachers of the Brahman. Like Buddhism, it accepted with full conviction the doctrine of the Deed, the process of the samsdra, and the need of final release. Like the Brahman philosophy and Buddhism no less, it was forced to give some account of the world and the soul. It had to explain the powers of man, the arena of his existence, the cause of his appearance in it, and the method of his escape from it. But against the absolute idealism of Yajnavalkya and the empirical idealism of Gotama, it affirmed the reality of Prakriti, and threw the whole evolution both of the universe and of the human being on to its agency. It is true that this was no common materialism. The Sankhya still recognised an element of Spirit {Purusha), and was fundamentally dualist. But Purusha was no unity, mysteriously transforming itself into the variety of the world. It was an infinite multiplicity, en-<sup id="fnref:p220-1"><a class="footnote-ref" href="#fn:p220-1">69</a></sup><sup id="fnref:p220-2"><a class="footnote-ref" href="#fn:p220-2">70</a></sup><sup id="fnref:p220-3"><a class="footnote-ref" href="#fn:p220-3">71</a></sup> tangled in Prakriti, dowered with no creative might, and only needed as an element in our personality to illumine the mental processes which were the outcome of the physical organisation. How the original all-pervading Purusha was thus broken up into an innumerable plurality it is difficult to understand ; it is possible that in this respect Sankhyan thought is not so much a reaction against a philosophical principle as a survival of primitive animism. Oldenberg has suggestively pointed out the difference in the grammatical usage of the terms Atman and Purusha. The Atman as a principle of life and light is firmly united with the being to which it belongs by the genitive case. The Purusha dwells in the body (the locative case), which it can leave. This term was therefore more appropriate to emphasise its separation from Nature and indicate its independent existence.^ The eternal dualism of the Sankhya is founded on a principle — recognised by other systems of thought but variously applied — known as sat-harya-vada, " existence-effect-doctrine.''' All schools were practically agreed that there was a necessary relation between cause and effect ; but they differed as to the nature of the effect, and consequently as to the character of the cause.^ The Sankhyan teaching, emphasising the reality of the external world, declared that as a product it must contain the same substance as that out of which it came. The effect was really inherent in the cause. Form, condition, arrangement might all change, but the actual stuff remained. Trace this back through modification after modification, you can never reach a beginning. The primeval matter was indestructible, and as it could never perish, so it could never have been created; it had no origin, it was eternal. No God, therefore, was needed to produce it as its efficient cause ; no Brahman was required as its material cause ; nor was it, as heretics taught, uncaused.^<sup id="fnref:p221-1"><a class="footnote-ref" href="#fn:p221-1">72</a></sup><sup id="fnref:p221-2"><a class="footnote-ref" href="#fn:p221-2">73</a></sup> If it had no cause, it must either exist absolutely (for ever unalterable, whereas we see it undergoing perpetual modification), or it could not exist at all. It cannot have Brahman as its material cause, because the power of mind cannot be subject to any change (spirit cannot be transformed into matter). And it is not brought forth from its primeval undifferentiated state under God's guidance, for the Eternal and Immutable cannot act, and no one who never does anything can be a guide, just as an inactive carpenter uses no tool. To what, then, was the evolution of Prakriti due, and what did it produce.? The answer to the first of these questions lies in the doctrine which goes sounding on in poetry and philosophy and law ^ for so many centuries — the doctrine of the " Three Strands " {gunas), out of which the great worldrope was twisted. Far, far back in early speculation the material world had been ascribed to a combination of warmth, water, and food.^ " The lotus-flower of nine doors," the human body, was described in the Atharva Veda as " covered with three strands " (gunas).^ The nature of these " strands " is not exemplified, and their names first meet us as a trio in the Epic, Sattva (" being " or " goodness "), Rajas (commonly understood as " passion "),* and Tamos ("darkness" or "gloom"). They are, on the one hand, impalpable energies or potencies, hidden in the bosom of Prakriti ; and on the other they tend to become its actual constituents, with a substantial character of their own. Inasmuch as the significant field of their operation is human nature, they have an especially<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">74</a></sup><sup id="fnref:p222-2"><a class="footnote-ref" href="#fn:p222-2">75</a></sup><sup id="fnref:p222-3"><a class="footnote-ref" href="#fn:p222-3">76</a></sup><sup id="fnref:p222-4"><a class="footnote-ref" href="#fn:p222-4">77</a></sup> ethical significance, and stand for different types of disposition.^ In the Unmanifest their power is latent. Poise4 in equilibi'ium, they abide inactive. But at length it becomes time for them to stir, for even Praiiriti (it will be seen) feels an inscrutable impulse to production, and step by step out of the formless mass a world of conscious beings is evolved. First to appear is the subtle principle known as "the Great." ^ It is identified with Biiddhi or " Intelligence," conceived, however, as a cosmic principle of Matter. From this issues another attenuated medium, subtle, invisible, but still material, jdharn-kdra, literally " I-making," the basis of future consciousness in living man.^ Hence come a series of subtle essences {bhutas) of sound, form, touch, taste, smell, followed by five corresponding elements of ether, light, earth, water, and air. For the human personality five organs of action are provided,* and five of sensation ; these are co-ordinated by manas, which stands twenty-fourth in the series beginning with the Unmanifest. These twenty-four bear the name of tattvas (literally " thatnesses "). They all belong to the sphere of Nature ; they are its modifications ; they share its character ; they are the products of its kshetra, or " field." Buddhi and Aham-kara are functions of matter not yet individualised ; but under the Law of the Deed they generate first of all a kind of subtle body, and then the actual frame of man or god or demon in its proper sphere. Psychologically all the processes of sensation, perception, thought, emotion, and will are material processes, conditioned by Prakriti and Karma, the fundamental assumptions of the entire scheme. Where, then, is the place for the eternal Purusha, and what<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">78</a></sup><sup id="fnref:p223-2"><a class="footnote-ref" href="#fn:p223-2">79</a></sup> are its powers ? Nature has caught it somehow in her web. It is immersed in the samsdra, and it is actually the purpose of the whole evolutionary series to set it free. Lodged in their several individualities, the Purushas are the silent spectators of the proceedings of the physical organism with which they are temporarily connected. The soul is a twenty-fifth tattva ; it is the " field-knower " {kshetra-jna) ; it does not govern, suggest, impel or restrain, for the whole moral life is vested in a subtle or internal body which accompanies the soul from birth to birth ; its character is light, and its function is to bring the products of the evolutionary chain into self-consciousness, and illuminate the whole sphere of thought and feeling. Here is the opportunity for the apprehension of that knowledge which will finally secure its everlasting release. In such an interpretation of the world there was no place for God. The Epic frankly recognises that the Sankhyan teaching was antgvara, godless or atheistic* Yet it did not, like Buddhism, repudiate the authority of the Vedas, or wholly reject the practice of sacrifice. Kapila, indeed, when King Nahusha was about to kill a cow in honour of a visit from Tvashtri,^ was heard to exclaim, "Alas, ye Vedas," and drew down upon himself a reproof from a sage who promptly entered the cow, and through its lips vindicated the ritual of sacrifice.^ The Sankhya secured recognition as orthodox by partial compromise with ceremonial duty.* But the commentators were not afraid to face the consequences of their philosophy. The whole world groaned under the threefold pain ; internal, from pain of body and distress of mind ; pain from external causes, cold, heat, wind, and rain, mosquitoes, snakes, or tigers ; pain from supernatural powers, whether gods, planets, or demons. i9vara Krishna opens his verses with thie statement that their attacks suggest an inquiry into the means of their removal.<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">80</a></sup><sup id="fnref:p224-2"><a class="footnote-ref" href="#fn:p224-2">81</a></sup><sup id="fnref:p224-3"><a class="footnote-ref" href="#fn:p224-3">82</a></sup> The later Sutras declare emphatically that the complete cessation of the threefold pain is the complete end of man.^ The universality of suffering, and the impossibility of reconciling it with the goodness of God, formed the basis of a serious criticism by Vachaspati-Mi^ra in his commentary on Kdrikd 57.^ Every conscious act, it is laid down, is conditioned either by an egoistic purpose, or by compassion or goodwill, an altruistic purpose. The first motive cannot have led to creation, for a God of perfect bliss could have no personal want impelling him to bring a universe to birth. The motive of kindness is equally excluded. Before the start of the evolutionary movement the external souls were not exposed to any pain. No physical bodies, no senses within, no objects without, had yet arisen to produce suffering by their interaction. There was nothing from which souls needed deliverance ; no pity could improve their lot. If after creation God looked compassionately on their sufferings, the argument moves in a vicious circle. He produces the world out of goodwill, and then is filled with tenderness on discovering that the condition of souls is so much worse than before; a God moved by goodwill would have created only happy creatures.^ If it is asserted that differences of conduct require a God to adjust the issue, to recompense the good and punish the wicked, the reply is simple. The operative energy of merit and guilt needs no external agent to give them efficiency. The Law of the Deed is thus a kind of self-acting power. No explanation is sought or given ; it is a fundamental fact of the moral life for the Sankhyan as for the Buddhist. So firmly fixed was it in Indian thought, that the invocation of an omniscient God to " render to every man according to his works " was resented as a gross interference with the principle of " moral causation." Moreover, if God had made creatures so that they wrought evil deeds, he was really responsible for their commission. And lastly, God must either be " liberated " or "bound." If the first, he was pure spirit, without body or<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">83</a></sup><sup id="fnref:p225-2"><a class="footnote-ref" href="#fn:p225-2">84</a></sup> inner organs,, free from the gunas, without desire or will, a pure intelligence, without motive for the production or guidance of a world. And if bound, he would belong to the samsdra, and would be entangled in all its perils and weaknesses; unfit, in consequence, for the lofty functions of Creation and Providence. And if the Theist replied that God belonged to neither category, but transcended both, the philosopher retorted that there was no longer any common ground of argument. Such was the Sankhyan reply to the critic who pointed out that the evolutionary process contained after all an implied principle of rationality. No cause was specified to account for the original entanglement of the eternal souls, once free, in the equally eternal Prakriti. But the great Development was not, after all, without a meaning. It was an effort (drambha) not for its own benefit but for another's ; it sought the deliverance of each individual soul.^ The method of deliverance is the attainment of perfect knowledge, the knowledge of the absolute difference between Prakriti and Purusha. For this end is the whole physical basis of consciousness provided, and its illumination by Purusha secured. But such a process, it was argued, revealed an aim of reason ; the purpose was unintelligible without a Guide. Not so, bhe philosopher would reply; Nature may act unconsciously for the benefit of another, just as the cow for the sake of her calf produces milk. The illustration upheld the argument for centuries,^ and sufficed to support the hope of universal salvation. But if, like human beings engaged in action to satisfy their desires, the Unmanifested sought to set every soul free, what would happen when its work was done .'' When the food is ready, it was said, the labour of the cook is ended. When the play is over, the dancers retire.^ As soon as the occupant of the body can say " I am not, nothing is mine, there is no ego," * the world of<sup id="fnref:p226-1"><a class="footnote-ref" href="#fn:p226-1">85</a></sup><sup id="fnref:p226-2"><a class="footnote-ref" href="#fn:p226-2">86</a></sup><sup id="fnref:p226-3"><a class="footnote-ref" href="#fn:p226-3">87</a></sup> sense has been overcome, and the soul is once more free. The consummation, when this is to be reached by, all the infinite number of Purushas, would seem to be immeasurably distant; and the release of Prakriti from her continuous rhythm is indefinitely delayed. The eternal souls, as they have been for ever passing into the entanglement of matter, so they are for ever extricating themselves by the Path of Knowledge. At length they will be emancipated from every tie of self-consciousness. From the theatre of the universe when Nature's part is finished, all will relapse into the Undeveloped. The Purushas, seers with nothing to look at, mirrors with nothing to reflect,^ will subsist in lasting isolation ^ as pure intelligences in the timeless void, thinking of nothing and not even knowing that they are doing so.</p>
+<p>Ill Beside the Sankhya, which was still the subject of active study in the sixteenth century, Kautilya and the Epic place the Yoga.^ The Epic, indeed, presents it as of immemorial antiquity. Qukra had been its teacher among the Devas.* Vishnu was its lord, nay, he was himself Yoga and the guide of Yoga-knowers.^ ^iva must, of course, be credited with it too, he is the giver of the profit of Sankhya and Yoga ; he is equated with the Most High Brahman, the goal of both Sankhyas and Yogins.^ The beginnings of the ascetic practices which were wrought into the formal disciplines of Yoga may be traced far back beyond Buddhism.' They belonged originally to the order of fasts and mortifications by which the medicine-man and the seer apparently acquire superior power. Solitary meditation, suppression of appetite, control of breath,<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">88</a></sup><sup id="fnref:p227-2"><a class="footnote-ref" href="#fn:p227-2">89</a></sup><sup id="fnref:p227-3"><a class="footnote-ref" href="#fn:p227-3">90</a></sup><sup id="fnref:p227-4"><a class="footnote-ref" href="#fn:p227-4">91</a></sup><sup id="fnref:p227-5"><a class="footnote-ref" href="#fn:p227-5">92</a></sup> rigidity of posture, the cultivation of the sacred trance — these had been long in vogue when Gotama first resorted to two distinguished teachers of the art, before he began to teach the method of the Noble Path. The adepts already claimed the possession of mysterious gifts. They could multiply their persons or become one again; vanish and reappear; pass through walls or mountains ; walic upon water ; fly through the air ; touch sun and moon ; and even ascend to the heaven of Brahma.'^ In the Epic these pretensions appear in forms yet more extravagant. The Bhagavad Gita exhibits the higher philosophical and religious character which gained for it the title Yoga-^astra (Scripture). The description of the ascetic in Manu (vi.) contains many characteristic touches {e.g. 49, 65, 72, 73), and the Vishnu Srariti points in the same direction (xcvi. 24). But the first formal exposition only meets us in the Sutras ascribed to Patanjali, formerly identified with the grammarian of that name in the middle of the second century B.C. Prof. Jacobi, however, has shown good reason for placing these Aphorisms at a much later date, probably not far from l9vara Krishna, who first threw the Sankhyan principles into poetic form. They show, in his view, the influence of advanced Buddhist speculation, and are not older than a.d. 450.^ A gentle stream of commentarial literature flowed on through subsequent centuries. Vyasa is placed in the seventh, Bhoja in the eleventh, and Vacaspati-Mi^ra (who founded his exposition on Vyasa) in the twelfth.^ The learned Mohammedan Alberuni, writing about 1030, quotes both Sankhyan and<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">93</a></sup><sup id="fnref:p228-2"><a class="footnote-ref" href="#fn:p228-2">94</a></sup> Yoga works, though they cannot be identified with any surviving texts.* 4 The poets of the Epic represent the Yoga and the Sankhya as substantially identical. It is true that in a moment of frankness it is affirmed that a Sankhyan who does not believe in God (anigvara) cannot expect to obtain final deliverance, but it is immediately added that there are wise men in both systems.^ In the discourses of the venerable Rishi Yajnavalkya it is laid down that only the undiscerning suppose them to be different; they are in reality one and the same.^ This is not due to indifference concerning the recognition or the denial of a Being who may bear the great name of God, but to the deliberate attempt to raise the Sankhyan agnosticism to the theistic level. Both teachings accept the authority of the Vedas ; both rest on the same eternal dualism of Prakriti and Purusha ; both mourn the entanglement of the soul in matter, involving the possibility of millions and millions of successive births ; both give the same account of the cosmic process ; both recommend the same morals and blame the same faults ; * both aspire after ultimate liberation. The pessimism of the Yoga is perhaps more gloomy ; the evils of body and mind are painted in darker colours.^ Well may the Purusha lament its folly in allowing itself to be caught by Prakriti like a fish in a net ; here is a confession of a primeval fall, "The fault was mine."^ When JaigTshavya had attained the saving knowledge, the blessed Avatya inquired whether in the ten great World- Ages through which he had passed — in hells, in the bodies of animals, among<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">95</a></sup><sup id="fnref:p229-2"><a class="footnote-ref" href="#fn:p229-2">96</a></sup><sup id="fnref:p229-3"><a class="footnote-ref" href="#fn:p229-3">97</a></sup><sup id="fnref:p229-4"><a class="footnote-ref" href="#fn:p229-4">98</a></sup><sup id="fnref:p229-5"><a class="footnote-ref" href="#fn:p229-5">99</a></sup><sup id="fnref:p229-6"><a class="footnote-ref" href="#fn:p229-6">100</a></sup> men, and the Deva-worlds — he had experienced the larger quantity of pleasure or pain ? The reply was unhesitating "All my experience has been only pain."^</p>
+<p>The Yoga, then, starts from the Sankhyan scheme of evolution.^ But when it has arrived at the twenty-fourth Tattva, and added the Purusha as twenty-fifth to the bodily frame, it does not stop there. The Sankhyan teachers, indeed, recognised nothing higher.' But Yoga advanced to a twenty-sixth, a Highest Purusha in eternal freedom, the guide and helper of those who were battling with the storms of life upon the ocean of transmigration. Here is l9vara, the Yogin's God, sometimes expressed in terms of Brahman ; and sometimes unexpectedly identified with the individual Purusha, the Sankhyan twenty-fifth. Thus it is affirmed that both philosophies recognise the Supreme, free from all contact with the gunas (aguna, nirguna), an Eternal Ruler,* the Twenty-fifth. Or he is the One and Indestructible, to whom another school of piety may give the name of Vishnu.^ By such interpretations diversities were harmonised and seeming oppositions were conciliated. What, then, was the real ground of distinction between the two, and what causes led to the theistic development of Yoga ? ® The Epic emphasises the characteristic of Sankhya as a way of knowledge; the object of Yoga is the acquisition of the higher insight. The method of the one is severely intellectual; that of the other is a practical discipline. The Sankhyan knowledge is founded, on the investigation of the Scriptures ; ' it is imperishably firm, it is eternal Brahman ! * Yoga, on the other hand, seeks for the actual vision of the Most High, as the means of realising the true nature of the soul. It aspires after the same direct apprehension of supreme spiritual Reality which the senses supply in the material world.^ For this end all bodily functions must be rigidly controlled. An early sketch<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">101</a></sup><sup id="fnref:p230-2"><a class="footnote-ref" href="#fn:p230-2">102</a></sup><sup id="fnref:p230-3"><a class="footnote-ref" href="#fn:p230-3">103</a></sup><sup id="fnref:p230-4"><a class="footnote-ref" href="#fn:p230-4">104</a></sup><sup id="fnref:p230-5"><a class="footnote-ref" href="#fn:p230-5">105</a></sup> depicts the aspirant as seated tranquilly in some level place amid trees and streams, free from stones and dyst, with a cave for shelter near at hand. There he holds his body erect, and learns to suppress his breathing and subdue every wandering thought.^ The accepted meaning of Yoga, " concentration," expresses the endeavour after complete mastery over every form of external and internal activity. All sensual pleasure must of course be absolutely renounced; diet reduced to its simplest terms ; and sleep curtailed within the strictest limits.^ The professors of Yoga worked out various details of personal practice ; they all were directed to one end — the achievement of the sacred vision.* Sitting in silence " like a piece of wood," the Yogin first withdraws his attention from all outward things, till sensation troubles him no mpre. Then it is the turn of the unstable mind, which flashes out from control like lightning from a cloud, or moves hither and thither like a drop of water on a leaf.* At length strange forms begin to appear " in Brahman " before the inward eye, " misty smoke, sun, fire, wind, fire-flies, lightnings, and a crystal moon." ^ Such are the elementary stages of the practice, which ascends through higher and higher reaches of detachment from all external matter tiU the soul can joyously recognise the Most High as his friend (bandhu). He is the Infinite Comrade ; and the soul enters into mysterious likeness and unity with him.* It beholds the Supreme, and having seen him will not let the vision go.^ Is it not possible that we have here a clue to the theistic evolution of the Yoga scheme .'' It has often been suggested that i^vara was raised into supremacy among the infinite and eternal Parushas by way of accommodation to the popular theology. Was it not a diplomatic device for commending<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">106</a></sup><sup id="fnref:p231-2"><a class="footnote-ref" href="#fn:p231-2">107</a></sup><sup id="fnref:p231-3"><a class="footnote-ref" href="#fn:p231-3">108</a></sup><sup id="fnref:p231-4"><a class="footnote-ref" href="#fn:p231-4">109</a></sup><sup id="fnref:p231-5"><a class="footnote-ref" href="#fn:p231-5">110</a></sup><sup id="fnref:p231-6"><a class="footnote-ref" href="#fn:p231-6">111</a></sup> the godless Sankhya to the approval of those to whom the traditional Brahman was still dear? Another explanation traces the process along the path of religious experience. The toils of the Yogin's discipline were severe ; its physical hardships were strenuous ; its moral perils were grave. Endurance often flagged, resolve grew faint, and in the quest of the vision the seeker might fail and lose all that he had gained. What would sustain him but the strange abnormal powers which seemed first to flow in upon him from without, and then to be actually discovered within himself? Tennyson has described a kind of waking trance which he had frequently had from his boyhood, when alone. " This has often come to me through repeating my own name to myself silently, till^ all at once, as it were, out of the intensity of the consciousness of individuality^ the individuality seemed to resolve and fade away into boundless being, and this not a confused state, but the clearest of the clearest, the surest of the surest, where death was an almost laughable impossibility." ^ Here is a specimen of dhydna, or meditation, which set the consciousness at liberty from all bodily restraint. In such adventures all kinds of images and impressions seemed borne in upon the aspiring soul, awaking responses and perceptions of which it had never dreamed, and opening prospects into spiritual realities of light and knowledge, of truth and purity and joy, such as belonged to boundless and eternal Being, unstained by any contact with the world of ignorance and defilement. Here was, indeed, no Creator of the universe, no Lord of earth and sky ; but here was a Deliverer from darkness and infirmity and pain, the Giver of enlightenment and the Inspirer of strength.^ Religion, of course, turned to philosophy to justify it. The other Dar9anas worked out their schemes with proper supports of authority and reason ; Yoga must do the same. All the six systems of philosophy which gained orthodox recognition had<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">112</a></sup> their pramdnas, their standards of evidence, their sources of iinowledge and means of proof.'^ Patanjali admitted three (i. 7), pratyaksha or perception, anumdna or inference, and agamas. The natural meaning of this last term would be " scriptures," i.e. the Vedas ; but the commentators generalised the application of the word to include communicated truth derived from an apta or competent authority.^ On this triple foundation l9vara is defined (i. 24) as a " distinct Purusha, untouched by the residues of affliction, action {karma) and its effects." From what, then, is i9vara thus distinguished? From the infinite multitude of other Purushas, and from the world of Prakriti. He is, therefore, free from all bondage. No contact with matter has exposed him to ignorance and suiFering, or involved him in desire, with its consequent action and its inevitable train of physical, mental, and moral issues. He is no creator, thinking out the universe like a divine Geometer ; he has in no way guided Prakriti's evolution. That is his aspect for eternity in sublime detachment. Yet his deity consists pre-eminently in knowledge and the power of action. If he is to help toiling souls upon the upward way to freedom and light, he must in some fashion enter their world of birth and death. There Scripture shows him as the Teacher of all truth ; ° there experience apprehends his saving power. And this process is no less constant from eternity. He condescends, therefore, on behalf of struggling souls, to mingle in the scene of change by taking on himself one of the Three Strands (gwias), viz. Sattva, "goodness." Vachaspati-Mi9ra bravely faces the difficulties which this hypothesis involves. No passion or gloom, the other two gunas, can affect him ; but as the Yogin's whole mental and moral life is a function of matter, even the assump-<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">113</a></sup><sup id="fnref:p233-2"><a class="footnote-ref" href="#fn:p233-2">114</a></sup> unselfish ; it consequently lays up no karma ; he is, in fact, untroubled by the restraints which action fixes on our individuality ; he is still able to minister to the purushas who are seeking the way out. He has but disguised himself for a while; at the Great Dissolution, when Prakriti relapses into its unmanifested state, his veil of ignorance is laid aside. But in preparation for the next development he resolves to take upon himself the highest Sattva once again.^ Accordingly, when the Three Strands begin to wind their coil again, the process is repeated. The same purpose adopts the same method with the same result. A quaint illustration explains the divine readiness. Chaitra ^ resolves overnight to wake at a certain hour the next morning, and does so through the suspended potency of his determination. So l9vara has determined that when Prakriti begins a fresh evolution and the Purushas emerge from the Undeveloped into their appropriate bodies under the Law of the Deed, he will resume the character of Instructor and Guide, and subject himself again to participation in the mingled experiences of men. This solemn design to "extricate the Purushas from the samsara by teaching them knowledge and righteousness" rests on his omniscience.^ "In him," it is affirmed, "the seed of omniscience rises above all limits"; it is infinite. The argument assumes that of any quantity which admits of degrees there must be at some point an absolute perfection. In magnitude at one end of the scale is the atom, the perfection of the small ; at the other, the expanse of the all-inclusive heaven, the perfection of the great. Similarly in the field of knowledge and character there must be a lowest and a highest — a summit or God who fully realises the utmost possible. This plea might, indeed, be employed to justify the Buddha's claim. But we are warned that such an inference (anumdna) can only establish the general idea. Its application must be left to other tests. The Buddhist doctrine might wear the semblance of authority, but its principles of the non-existence of the soul and the momentary nature of all objects contradicted reason<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">115</a></sup><sup id="fnref:p234-2"><a class="footnote-ref" href="#fn:p234-2">116</a></sup><sup id="fnref:p234-3"><a class="footnote-ref" href="#fn:p234-3">117</a></sup> and must be rejected. Scripture was the true source of knowledge and the means of progress to the Higjiest Good. A world full of pain could not have been created by a Being of boundless wisdom and compassion. It is his beneficent function to provide the means of their deliverance ; " be is able by his work alone," writes Bhoja, " to liberate the whole world." ^ The Yogin who steadfastly traversed the pathway to Emancipation gradually attained extraordinary mastery over his own person and the world around. The Epic already reckons twenty-two different modes of control over the breath ; ^ and great Yogins who belong to the Twice-Born in the first three castes can roam freely through earth and sky, can enter the bodies of snakes and demons, men and women, and even pass into the greater deities like Dharma, Vishnu, and Brahman himself, and issue forth from them at will.^ So, likewise, can the Devas occupy human beings.* When the venerable Bhishma died at last upon his bed of arrows, his Yoga-power enabled his vital breaths to pass out through the crown of his head and shoot up like a meteor through the sky, till he became invisible, and thus "united himself with Time."^ In the language of philosophy this was the consummation of detachment from the sphere of ignorance, defilement, and pain. Known as kaivalya, " isolation," it marked the complete fulfilment of the process of knowledge which released the Purusha from the grip of Prakriti.^ Its immediate antecedent was the attainment of the sacred trance known as the " Cloud of Dharma " (truth, or righteous-<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">118</a></sup><sup id="fnref:p235-2"><a class="footnote-ref" href="#fn:p235-2">119</a></sup><sup id="fnref:p235-3"><a class="footnote-ref" href="#fn:p235-3">120</a></sup><sup id="fnref:p235-4"><a class="footnote-ref" href="#fn:p235-4">121</a></sup><sup id="fnref:p235-5"><a class="footnote-ref" href="#fn:p235-5">122</a></sup> world was no negative condition. Whatever might be its relation to the other Purushas, who like itself shone as radiances by their ownlight,i it reached the fruition of its long pilgrimage in the vision of the Brahman. Even in his human life the Yogin might receive the Most High into his heart like a blazing fire or the shining sun. In its ascended state the Purusha entered on the contemplation of the Stainless and Unborn, in whom dwelt all powers of knowledge and action and beneficence in infinite measure, and thus united with Brahman in perpetual adoration it could "enjoy God for ever."^ The Yoga ideal, though often grievously degraded by extravagances of fantastic self-torture,^ undoubtedly exercised an enormous influence on Indian life. It was open to men and women of the lowest castes ; and the Epic is full of tales of every kind up to the loftiest ranks of Deity concerning the wonders wrought by its means. Vishnu and Krishna employ it for their own divine ends, and ^iva is pre-eminent as the Great Yogin.* And thus men and gods were knit into one mysterious fellowship, and the barriers between earth and heaven were broken down.</p>
+<p>Note to Lecture IV A few words may be added on the other two systems named in the Epic, xii. 350, 63 {ante, p. 184), the Pancharatra and Pa^upati. The Pancharatras are classed among the worshippers of Vishnu, and were also called Vishnu-Bhagavatas, or simply Bhagavatas.^ Their creed was monotheistic, the Deity being designated<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">123</a></sup><sup id="fnref:p236-2"><a class="footnote-ref" href="#fn:p236-2">124</a></sup><sup id="fnref:p236-3"><a class="footnote-ref" href="#fn:p236-3">125</a></sup><sup id="fnref:p236-4"><a class="footnote-ref" href="#fn:p236-4">126</a></sup><sup id="fnref:p236-5"><a class="footnote-ref" href="#fn:p236-5">127</a></sup> Vasudeva, identified in the usual fashion with the exalted Vishnu.^ Briefly to anticipate their developnjent it may be said that they had their own sacred books, and were philosophically allied with the Sankhya by the doctrine of the eternity of Prakriti and the Three Gimas. Their special modification of Theism admitted a fourfold form of Deity. Vasudeva, the Most High, with hands and feet and eyes everywhere, i.e. omnipresent and omniscient, the support of all, manifests himself in three additional modes,^ known as Samkarshana, Pradyumna, and Aniruddha, in order of origination from the Supreme. The confused account in the Epic connects these three modes with the cosmic process by associating Samkarshana with the Individual Soul, Pradyumna with the Manas, and Aniruddha with the Aham-kara or consciousness.' But Aniruddha is also l9vara, the Creator from whom all things originate ; and in 341, 27 f., he is identified with "the Great "and is said to create the Grandfather Brahman, cp. 340, 71, 72. The elements of the Sankhyan scheme are thus most incongruously mingled with a theism which ascribed the actual production of the world to a divine First Cause. But the cult of Vishnu-Vasudeva established itself in the South, and a series of Tamil saints known as Alvars from the fifth or sixth century to the twelfth, provided it with hymns of praise and devotion which gained great influence and are sometimes designated "a Vaisnava Veda." * Severely criticised by ^ankara (cp. Lect. VI.), it was defended by Ramanuja (cp. Lect. VII.), who incorporated it into his exposition of the Vedanta. It thus ceased to be a really distinct system, and Madhava did not include it in his survey of the leading types of doctrine in the fourteenth century. The Pa9upatas worshipped Mahe9vara, the " Great God " ((Jiva), and were sometimes known as Qiva-Bhagavatas. Their religious philosophy approximated to the Sankhya- Yoga, recognising a material cause for the universe in unconscious matter {pradhdna),^ and a Supreme Lord of infinite visual and<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">128</a></sup><sup id="fnref:p237-2"><a class="footnote-ref" href="#fn:p237-2">129</a></sup><sup id="fnref:p237-3"><a class="footnote-ref" href="#fn:p237-3">130</a></sup><sup id="fnref:p237-4"><a class="footnote-ref" href="#fn:p237-4">131</a></sup> active power,^ with whom the soul might attain union with God through intellect.^ Yuan Chwang encountered Pa9upatas upon his travels, sometimes worshipping and even living in ^ivatemples. Bhandarkar has traced various references to cognate sects through medieval inscriptions;^ and they were closely connected with the Tamil ^aivas, whose copious scriptures are now beginning to attract the attention of scholars. Cp. Lect. VI., p. S51. The Nyaya school is not named in the Great Epic, as it was concerned rather with logic than with the philosophy of religion. Colebrooke, indeed, could lay it down that no department of science or literature had more engaged the attention of the Hindus than the Nyaya.* The Sutras in which it is summed up under the name of Gotama have been ascribed by a recent native scholar to the fifth or fourth century b.c.,^ but there are serious objections to so early a date. Prof. Jacobi suggests a much later origin, between a.d. 200 and 450." Their bearing on theology is only incidental. Dr Muir even feels himself "unable to say if the ancient doctrine of the Nyaya was theistic.'" ^ It is certainly so expounded in the fourteenth century by Madhava, who quotes from a previous writer of unknown date, Udayana Acharya, in a work entitled "The Handful of Flowers " (Kiisumdnjali).^ Its character is logical; it seeks to establish the existence of God, and to justify the validity of the premisses on which the proofs are founded. Like the other great schools of Hindu thought, its ultimate object is to show the way to the Liberation of the soul from the samsara. That is accomplished by the service or worship (updsti) of God, which produces merit and self-knowledge. The<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">132</a></sup><sup id="fnref:p238-2"><a class="footnote-ref" href="#fn:p238-2">133</a></sup><sup id="fnref:p238-3"><a class="footnote-ref" href="#fn:p238-3">134</a></sup><sup id="fnref:p238-4"><a class="footnote-ref" href="#fn:p238-4">135</a></sup><sup id="fnref:p238-5"><a class="footnote-ref" href="#fn:p238-5">136</a></sup><sup id="fnref:p238-6"><a class="footnote-ref" href="#fn:p238-6">137</a></sup><sup id="fnref:p238-7"><a class="footnote-ref" href="#fn:p238-7">138</a></sup> existence of the Supreme Soul must therefore be investigated (i. 2). A broad basis of experience is laid ^ovm in a long enumeration of the various forms in which he is conceived (including even a Sankhyan "perfect first Wise," though the Sankhya teaching is afterwards opposed as " atheistic "), in the teachings of Revelation and Tradition, and the social order founded upon them. The chief arguments are founded on applications of the conception of causality. A supersensual cause of another world is found in the ethical notions of merit and demerit, which in their turn require an intelligent Power to give them effect (against the Sankhyan impersonal Nature). The earth must have had a Maker, and not only a Maker, but a constant Supporter. Similarly the Veda must have had an author, and much stress is laid on the proof of its authority though the higher doctrine of its eternity is rejected. The revelation was apparently effected at the outset of a new world-age by God''s assumption of "two bodies in the mutual connection of master and disciple"; he thus initiated the tradition of words, and taught their meanings to the newly created men.'^ When the authority of the Veda is established, the existence of the Supreme Being is secured. Closely related to the Nyaya stood the Vai9eshika of Kanada, placed by Jacobi a little earlier in the philosophical series. Hopkins regards it as unknown in the main Epic, but finds references to it in i. 70, 43 f , and ii. 5, 5.^ Like the Nyaya, it undertakes to show the way out of transmigration into eternal freedom. This requires proof of the existence of individual souls, against the Vedantists and the Buddhists, which involves theories of perception and self-consciousness, of action and causality, of merit and demerit.^ The object of the system is the attainment of emancipation (i. 1, 2, with the commentaries), and this is gained by " knowledge of the truth " {apavarga-sadhanata). Tradition ascribed the system to revelation vouchsafed to Kanada by the grace of God (i. 1, 4, Upaskara of<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">139</a></sup><sup id="fnref:p239-2"><a class="footnote-ref" href="#fn:p239-2">140</a></sup> 9ankara-Mi9ra). The bearing on the Theistic argument is slight. Against the critics of the Veda, who impeached its authority on the grounds of errors, inconsistencies, and repetitions, its supernatural character is vindicated (i. 1, 3 ; cp. x. 2, 9, with the commentaries) as the utterance of an eternal, omniscient, and all-holy Spirit (nirdosha-Purusha). Then the existence of souls and God is founded on the divinity of the Veda. But the power of God and the great Sages who were the instruments of his communication with mortals, must in its turn be established. For this purpose appeal is made to "names and works'" (ii. 1, 17 ff.). To impose a name was the pre-rogative of Deity, and the production of effects belonged to omniscience and omnipotence. The authority of the sacred knowledge which the ancients thus promulgated by Scripture and Tradition must therefore be admitted. For the categories and other elements of the teaching, cp. Colebrooke, Essays, i. p. 293 ff. ; Max Miiller, Six Systems, p. 493.</p>
+<p><em>Scan pages 199–240 of the <a href="https://archive.org/details/cu31924009517479">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p200-1">
+<p>king proceeds with a long series of inquiries which draws from YajSavalkya an exposition of the philosophy of the Absolute, and the delighted sovereign oifers himself and his people to be the teacher's slaves (Brihad-Ar. Up., iv. 1-4 : [Skt.] xv. pp. 152-180).&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-2">
+<p>Mbh., xii. 218, 4 f.&#160;<a class="footnote-backref" href="#fnref:p200-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-3">
+<p>Ihid., 321.&#160;<a class="footnote-backref" href="#fnref:p200-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-4">
+<p>The Markandeya section contains a smaller group, the counsel of a pious fowler to a Brahman named Kaugika (205-215).&#160;<a class="footnote-backref" href="#fnref:p200-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-5">
+<p>xii. 350, 63 ; cp. 349, 82,&#160;<a class="footnote-backref" href="#fnref:p200-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>Mhh., xii. 350, 1. ^ Besides the translations by Max Muller [Skt.] i. and xv., and Deussen, Sechzig Upanishadi, 1897), the student will find different presentations in Qough, Philosophy of the Upanithads (1882) ; Deussen, Philosophy of the Upanishads (tr. Geden, 1906) ; Oltramare, L'Histoire des Ide'es Theosophiquts dans I'Inde (1906) ; Speyer, Die Indische Theosophie (1914) ; Oldenberg, Die Lehre der Upcmishaden (1915).&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-2">
+<p>gatap. Brahm., x., vi. 1, in [Skt.] xliii. p. 393.&#160;<a class="footnote-backref" href="#fnref:p201-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-1">
+<p>Pv/rmha, man, or male, has acquired in the philosophical terminology of the Upanishads the more abstract meaning of " spirit."&#160;<a class="footnote-backref" href="#fnref:p202-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-2">
+<p>Cp. Wintemitz, Gesch. derlnd. Lit., i. (1908), 211.&#160;<a class="footnote-backref" href="#fnref:p202-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-3">
+<p>In Catap. Br., vii., iv. 1, 14, in application to the sun. Elsewhere, to Agni and Bnhaspati.&#160;<a class="footnote-backref" href="#fnref:p202-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-4">
+<p>Atharva Veda, v. 23, 10 ; x. 6, 30.&#160;<a class="footnote-backref" href="#fnref:p202-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-5">
+<p>lUd., X. 2, 24 f. ; x. 8, 1.&#160;<a class="footnote-backref" href="#fnref:p202-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-1">
+<p>Cp. Lect. I., p. 11. 2 Chhandog. Up., iii. 13 : [Skt.] i. p. 47.&#160;<a class="footnote-backref" href="#fnref:p203-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-2">
+<p>Hid., viii. 1 : [Skt.] i. p. 126.&#160;<a class="footnote-backref" href="#fnref:p203-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-3">
+<p>Rig Veda, x. 90.&#160;<a class="footnote-backref" href="#fnref:p203-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-4">
+<p>Mimd. Up., ii. 1 : [Skt.] xv. p. 34.&#160;<a class="footnote-backref" href="#fnref:p203-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-5">
+<p>Said to be identical philologically with mens, mind ; but psychologically limited to the "common sensory" which co-ordinates sense-impressions and converts them into perceptions.&#160;<a class="footnote-backref" href="#fnref:p203-5" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>Tapas; the rendering "penance" has unsuitahle theological implications.&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-2">
+<p>Brahmacharya, involving the control of the senses and passions.&#160;<a class="footnote-backref" href="#fnref:p204-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-3">
+<p>Mund. Up., ii. 1, 10 : [Skt.] xv. p. 35. An interesting exposition of this Upanishad will be found in the Calcutta Review, Ixvi. (1878), p. 314 ff., from the pen of Mr A, E. Gough.&#160;<a class="footnote-backref" href="#fnref:p204-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-4">
+<p>DeuBsen's bold attempt to derive it from a combination of the first person and demonstrative pronouns (a in aham, I, and ta, thi8 = " this I"), Gesch. der Jnd. Phil., i. p. 285, has not found support. The Petersburg lexicographers propose a root an ; Curtius, Grassmann, and others a root av, comparing uvt/u^, athem, etc. &gt; Ohhandog. Up., viii. 7 : [Skt.] i. p. 134.&#160;<a class="footnote-backref" href="#fnref:p204-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-1">
+<p>Tylor, Primitive Culture, i. p. 431.&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-2">
+<p>Williams, Fiji and the Fijians (ed. Rowe, 1870), p. 203. ness," and it is added in one of those bewildering lists which baffle the student ; it is the vital airs (pranas), it is eye and ear,&#160;<a class="footnote-backref" href="#fnref:p205-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>Cp. T. W. Ehys Davids, in [Skt.] (1899), p. 76.&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-2">
+<p>Katha Up., v. 3 : SEE, xv. p. 18.&#160;<a class="footnote-backref" href="#fnref:p206-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-3">
+<p>Biihad-Arany. Up., ii. 3, 6 : [Skt.] xv. p. 107.&#160;<a class="footnote-backref" href="#fnref:p206-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-4">
+<p>Ibid., iv. 3, 14 : [Skt.] xv. p. 165. Cp. Frazer, Golden Bough,&gt; pt. ii.&#160;<a class="footnote-backref" href="#fnref:p206-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-5">
+<p>Taboo and the Perils of the Soul," p. 39 flf.&#160;<a class="footnote-backref" href="#fnref:p206-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p207-1">
+<p>Bnhad-Ar. Up., iv. 4, 5 : [Skt.] xv. p. 176.&#160;<a class="footnote-backref" href="#fnref:p207-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p207-2">
+<p>Ibid., iii. 7, 1 : [Skt.] xv. p. 132.&#160;<a class="footnote-backref" href="#fnref:p207-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>Btihad-Ar. Up., iv. 5, 14 : [Skt.] xv. p. 185.&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-2">
+<p>Ibid., iv. 3, 32 : [Skt.] xv. p. 171.&#160;<a class="footnote-backref" href="#fnref:p209-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-3">
+<p>Cp. below, Lect. VI., p. 307.&#160;<a class="footnote-backref" href="#fnref:p209-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-4">
+<p>See the series of illustrations in the section known as the Madhu-vidyd or honey-doctrine, ibid., ii. 5 : [Skt.] xv. p. 113 ff.&#160;<a class="footnote-backref" href="#fnref:p209-4" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p210-1">
+<p>Biihad-Ar. Up., ii. 3, 6 ; iii. 9, 26 : cp. ante, p. 174'. &gt; Katha Up., ii. 6, 12 : [Skt.] xv. p. 23. ^ Ibid., i. 3, 10-11 : [Skt.] xv. p. 13. ^ Brihad-Ar. Up., iv. 4, 17 : [Skt.] xv. p. 178, " ether"=afcifa, or space, conceived sometimes as a kind of subtle all-pervading fluid of the utmost tenuity.&#160;<a class="footnote-backref" href="#fnref:p210-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>Maitr. Up., vi. 15 : [Skt.] xv. p. 317.&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-2">
+<p>Taittir. Up., ii. 1 : [Skt.] xv. p. 54.&#160;<a class="footnote-backref" href="#fnref:p212-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-3">
+<p>Biihad-Ar. Up., i. 6, 3 : [Skt.] xv. p. 99.&#160;<a class="footnote-backref" href="#fnref:p212-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-4">
+<p>Ibid., ill. 9, 28, 7 : [Skt.] xv. p. 151.&#160;<a class="footnote-backref" href="#fnref:p212-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>In thia character he, too, may be called Buddha, Mbh., xii. 309, 1, in contrast with the individual, who is dbuddha.&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-2">
+<p>Vijndnam dnandam Brahma, says Yajnavalkya ; see ante, p. 196 *.&#160;<a class="footnote-backref" href="#fnref:p213-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-3">
+<p>Btihad-Ir. Up., iv. 1 . [Skt.] xv. p. 153 ff.&#160;<a class="footnote-backref" href="#fnref:p213-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-4">
+<p>Cp. Qankara, Veddnta Sutras, etc., i. 1, 19, in [Skt.] xxxiv. p. 71 ; cp. Lect. VI., p. 326 '. = Taittir. Up., ii. 7 ; cp. [Skt.] xv. p. 59.&#160;<a class="footnote-backref" href="#fnref:p213-4" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-5">
+<p>Ohhandog. Up., vi. 8, 7 : [Skt.] i. p. 101.&#160;<a class="footnote-backref" href="#fnref:p213-5" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-6">
+<p>Biihad-Ar. Up., i. 4, 10 : [Skt.] xv. p. 88.&#160;<a class="footnote-backref" href="#fnref:p213-6" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>Chhdndog. Up., vi. 2, 1, 3 : Tejm may be fire or heat or brilliance.&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-2">
+<p>Taittir. Vp., ii. 6 : [Skt.] xv. p. 58.&#160;<a class="footnote-backref" href="#fnref:p214-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-3">
+<p>Bnhad-Ar. Up., i. 4, 7 : [Skt.] xv. p. 87.&#160;<a class="footnote-backref" href="#fnref:p214-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-4">
+<p>The subject is apparently the Atman in the form of prajnana, con-</p>
+<p>sciousness ; Aitar. Up., v. 3 : [Skt.] i. (with a different division), p. 245.&#160;<a class="footnote-backref" href="#fnref:p214-4" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-5">
+<p>Biihad-Ar. Up., ii. 1, 20 : [Skt.] xv. 105. The associated image of the spider and its threads became a favourite in later use.&#160;<a class="footnote-backref" href="#fnref:p214-5" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-6">
+<p>Mundaka-Up., ii. 1, 1 : [Skt.] xv. p. 34.&#160;<a class="footnote-backref" href="#fnref:p214-6" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>Sam-ca vi-eaeti, in gvetdfv. Up., iv. 11 : [Skt.] xv. p. 252 ; cp. iii. 2, p. 244.&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-2">
+<p>Xenophanes noted impressions of fishes in the quarries at Syracuse, and marine shells in the older Tertiary stratum at Malta, and drew the appropriate inference. Cp. Gomperz, OreeJc Thiiikers, i. p. 162. and the forest ascetics." But a valuable little treatise by ^ Cp. the &amp;Tretpov, &amp;8avaTov, av^K^BpoVj &amp;(p6apTov, ayeVijTov, with the a/nantHf amrita, akshara, aja of Indian philosophy.&#160;<a class="footnote-backref" href="#fnref:p215-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-1">
+<p>Diels, Fragmmte der Vorsokratiker (1906), i. p. 50, fr. 24. ^ Cp. the Indian pr&lt;Ma.&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-2">
+<p>Cp. Gomperz, Gh-eek Thinkers, i. pp. 65, 536. ^ See the summary of his observations by Strabo, xv. 59 ; M'Crindle, Ancient India, etc. (1877), p. 101 ; cp. ante, p. 26.&#160;<a class="footnote-backref" href="#fnref:p216-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-3">
+<p>Whether the reference to Buddha by Clement of Alexandria, Strom., i. [Skt.] 71, 6, ed. Stahlin (1906), ii. p. 46, was derived from Megasthenes is doubtful.&#160;<a class="footnote-backref" href="#fnref:p216-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-1">
+<p>The Artha-gastra of Kautilya (Mysore, 1909), ed. E. Shama Sastri. Cp. Jacobi, " Zur Frtihgescb. der Ind. Philos.," in the Sitzungsber. der Kiimgl. Preiiss. Akad. (1911), xxxv. Kautilya was otherwise known as Chanakya. ^ Danda-nUi, "the method of the rod." Cp. Manu, vii. 43.&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-2">
+<p>The Sarva-Dargana-Samgraha, tr. Cowell and Qough (1882), chap. i.&#160;<a class="footnote-backref" href="#fnref:p217-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-3">
+<p>Pp. 5, 10.&#160;<a class="footnote-backref" href="#fnref:p217-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>Mbh., i. 70, 45. 2 iii. 32, 60. ^ xii. 39, 26.&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-2">
+<p>Cp. Digha Nikaya, i. v. [Skt.] 14 ; Eliys Davids, Dialogues, i. p. 178.&#160;<a class="footnote-backref" href="#fnref:p218-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-3">
+<p>Dialogues, i. pp. 166-172.&#160;<a class="footnote-backref" href="#fnref:p218-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-4">
+<p>Cvetdgv. Up., i. 2 : [Skt.] xv. p. 232. Compare the views summarised in the Brahma-jala and Samanna-Phala Suttas, Rh. Davids, Dialogues, i., and P. Otto Schrader, Ueher den Stand der Indischen Philosophie z«r Zeit Malmviras und Buddhas (1902).&#160;<a class="footnote-backref" href="#fnref:p218-4" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-5">
+<p>vi. 13 : [Skt.] iv. p. 264. the differentiation of genera and species ? ^ For the world thus ■ Translated into Chinese between a.d. 557 and 583. ^ Cp. Garbe, Samkhya und Yoga (1896), in Biihler's Grundriss, p. 8. SdnTchya is derived from sankhya, "number,'' but the application of the term is not clear. Garbe conjectures that it may have been a nickname applied to " those numerationists " in consequence of their constant use of numerical groups. But this was not peculiar to them, as the numerical groups of Buddhism sufficiently exemplify.&#160;<a class="footnote-backref" href="#fnref:p218-5" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-1">
+<p>So does Hopkins, The Great Epic, p. 98, though not on that fanciful ground. Mr R. C. Dutt, Civilisation in Ancient India, ii. (1889), ingeniously compares Kapila and Buddha to Voltaire and Eousseau, " the man of in-</p>
+<p>tellect and the man of feeling." Prof. Berriedale Keith, The Samkhya System (Heritage of India series, 1918), p. 8, points out that he is first engendered out of the highest Brahman in ^vetdcv. Up., v. 2 (cp. [Skt.] xv. p. 255, where Kapila is translated by Max Midler aa an adjective, "fiery"; see his discussion of the verse, ibid., p. xl).&#160;<a class="footnote-backref" href="#fnref:p219-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-2">
+<p>Mbk, iii. 47, 18 ; xii. 341, 67 ; i. 75, 5-7. 5 -^n 350, 72.&#160;<a class="footnote-backref" href="#fnref:p219-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-3">
+<p>Cp. Oldenberg, Lehre der Upanishaden (1915), p. 202 B.&#160;<a class="footnote-backref" href="#fnref:p219-3" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-4">
+<p>The universe as avyakiita, Biihad-Ar. Up., i. 4, 7 : [Skt.] xv. p. 87.&#160;<a class="footnote-backref" href="#fnref:p219-4" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-1">
+<p>Pradhdna, in (^veldgv. Up., i. 10 ; vi. 16 ; Maitr. Up., vi. 10 ; Prakriti, Cvetdfv. Up., iv. 10 ; Maitr. Up., vi. 10 ; frequent in the Bhagavad Gitd.&#160;<a class="footnote-backref" href="#fnref:p220-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-2">
+<p>ill. 10, 11, cp. vi. 7-8 ; gvet. Up., i. 8 ; Maitr. Up., vi. 10, 22 ; cp. ii. 7 (SEE, XV. p. 295).&#160;<a class="footnote-backref" href="#fnref:p220-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-3">
+<p>Deussen, Philos. of the Upanishads (1906), points out that they represent the same order as the return into the primeval being, only in a reverse direction.&#160;<a class="footnote-backref" href="#fnref:p220-3" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-1">
+<p>Lehre der Vpanishaden, p. 224.&#160;<a class="footnote-backref" href="#fnref:p221-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-2">
+<p>Cp. Satish Chandra Banerji, Sankhya Philosophy (Calcutta, 1'898), in exposition of the ninth Kdrikd, p. 53. ^ See the Sdnkhya-Tattva-Kaumudl, the earliest commentary on the Kdrikas, by Vachaspati-Migra (about a.d. 1 100-1 1 33), tr. Garbe, A blumdlungm der Philos.-Philohg. Classe der Konigl. Bayer. Akad., xix. (1892), on Ka/rikd, 56, p. 615. Cp. Banerji, Scmkh. Phil., p. 255 ; Sarva-Dargana-Samgraha, p. 224 ; The SaAkhya Aphorisms {i.e. Sutras), tr. Ballantyne (ed. 3, 1885), i. 92 ; Aniruddha's Commentary, tr. Garbe (Calcutta, 1892), p. 53. The Sutras are content to lay stress on the absence of proof of Ijvara's existence, e.g. i. 92, 93 ; v. 1-12.&#160;<a class="footnote-backref" href="#fnref:p221-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>Cp. Manu, xii. 24-52, 85, 105 ; Institutes of Vishnu, xix-xxii, xcvixcvii.&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-2">
+<p>Ohhandog. Up., vi. 2 : [Skt.] i. p. 93 f . Cp. Oldenberg, Lehre der Up., p. 214 f., for this and other groups of three.&#160;<a class="footnote-backref" href="#fnref:p222-2" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-3">
+<p>X. 8, 43, tr. Whitney and Lanman. The figure is that of a thread or strand of a cord or rope.&#160;<a class="footnote-backref" href="#fnref:p222-3" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-4">
+<p>Applied in the Rig Veda to the atmosphere with its clouds and mists; then to dirt or impurity ; and again, perhaps from the mobile character of the air in which it was said to predominate, it acquired the meaning of activity.&#160;<a class="footnote-backref" href="#fnref:p222-4" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>See two lists of the manifestations of Rajas and Tamas, in Maitr. Up., iii. 5 : [Skt.] xv. p. 298 ; as men can light thousands of lamps from a single lamp (a favourite illustration), so Nature multiplies the gunas into thousands of objects. Their characteristics are then described as affecting human nature, e.g. Mbh., xii. 314, 6 ff., 315, 6 ff. On the Sankhyan interpre-</p>
+<p>tation of Cvddgv. Up., iv. 5, see Qankara's criticism, on the Veddnta-Sfitras, i. 4, 8 : [Skt.] xxxiv. p. 253. ^ Among many passages, cp. Mbh., xii. 311, 16 ff. ; 312, 7 flp. ; 308 reverses the order ; on their connection with Yoga, see below, p. 213.&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-2">
+<p>This has analogies with the cosmic " mind-stuff" of some modern writers which is subsequently differentiated into separate personalities. ^ Voice, hands, feet, and the organs of excretion and generation.&#160;<a class="footnote-backref" href="#fnref:p223-2" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>xii. 302, 3.&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-2">
+<p>One of the builders of the universe, in the Rig Veda. &gt; Mbh., xii. 268, 5 ff.&#160;<a class="footnote-backref" href="#fnref:p224-2" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-3">
+<p>Later speculation, I believe, hit on the happy justification of the viola-</p>
+<p>tion of the principle of ahimsa or " non-injury," which forbade all animal slaughter, by suggesting that victims so killed in accordance with Vedic demands went straight to heaven and were reborn in deva-worlds suited to the merit acquired by their loss of life.&#160;<a class="footnote-backref" href="#fnref:p224-3" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-1">
+<p>Kwrikd 1 ; Sutra, i. 1. To the three ordinary human aims, Morality, Wealth, and Pleasure (ante, p. 160), is now added a fourth, Moksha, or final liberation. ^ Garbe, Ahhwndlungen, etc., p. 616.&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-2">
+<p>Cp. the Sarva-Da/rgana-Sarjigraha, p. 228.&#160;<a class="footnote-backref" href="#fnref:p225-2" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-1">
+<p>Kdrika 56, cp. the Sutras, book ii. ^ Kdrika 57 ; Sutras, ii. 37 ; Aniruddha on ii. 1 adds that trees without intelligence produce useful fruits. So, after all, Prakriti produces beiiigs who are bound to suffer in order to give them an opportunity of extricating themselves !&#160;<a class="footnote-backref" href="#fnref:p226-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-2">
+<p>Kdrikds 58, 59 ; Sutras, iii. 63.&#160;<a class="footnote-backref" href="#fnref:p226-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-3">
+<p>Kdrika 64.&#160;<a class="footnote-backref" href="#fnref:p226-3" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>Oldenberg, Lehre der Up., p. 256. ^ Kaivalya, the condition of the kevalin, completely detached from all contact with matter, and hence unaffected by modifications of feeling.&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-2">
+<p>The Brahman Qaunaka instructs Yudhishthira in both, iii. 2, 14. So also the gvetagv. Up., vi. 13 : [Skt.] xv. p. 264.&#160;<a class="footnote-backref" href="#fnref:p227-2" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-3">
+<p>i. 66, 43. = vi. 65, 62 ; 67, 23 ; xiii. 149, 16. As Krishna, vi. 35, 4 (Bhag. Gltd); xii. 52, 4.&#160;<a class="footnote-backref" href="#fnref:p227-3" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-4">
+<p>xiii. 14, 194 ; 16, 25, cjati.&#160;<a class="footnote-backref" href="#fnref:p227-4" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-5">
+<p>Cp. Senart, [Skt.] (1900), xhi. p. 345.&#160;<a class="footnote-backref" href="#fnref:p227-5" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>Thus in Dialogues, i. pp. 88, 277. A strange list of ascetic practices occurs in the Kassapa-Sihanada Sutta, ibid., p. 227. In Digha Nikdya, ixv. 9 ff. (vol. iii. p. 42) Gotama passes some caustic criticisms on the behaviour of such devotees.&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-2">
+<p>Journal of the American Oriental Society, 1911, p. 29. Cp. Berriedale Keith, The Sdmkhya System, p. 57. ^ The Sutras with the commentaries of Vyasa and Vacaspati-Mijra were published in The Sacred Books of the Hindus (1910), transl. Rama Prasada. Dr Rajendralala Midra had already translated the Sutras and added abundant notes from Bhoja in the Bibliotheca Indica (1883). Modern dis-</p>
+<p>cussions will be found in Garbe's Sdmkhya and Yoga (1896) ; Max MtQler, Six Systems {8Q^) ; Deumen, Phil, of the Upanishads (1906), -p. 382; Tuxen, Fo^a (Copenhagen, 1911).&#160;<a class="footnote-backref" href="#fnref:p228-2" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>Alberunfs India, tr. Saohau (1888), i. pp. 27, 30. Yoga is included in Madhava's survey in the fourteenth century. A modern Hindu view will be found in Dvivedi's translation, The Yoga Suira of Patanjali (1890) ; and an edificatory exposition in Sdja Yoga (1899, New York) by the late Svami Vivek&amp;nanda.&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-2">
+<p>xii. 301, 3.&#160;<a class="footnote-backref" href="#fnref:p229-2" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-3">
+<p>xii. 317, 3 f. Cp. 306, 19 ; 308, 44 ; 311, 8.&#160;<a class="footnote-backref" href="#fnref:p229-3" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-4">
+<p>xii. 301, 9 ; 240, 4 ; 302, 54 f.&#160;<a class="footnote-backref" href="#fnref:p229-4" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-5">
+<p>Cp. the story of King Brihadratha, Maitr. Up., i. 1, 2 f., [Skt.] ii. p. 287 f., who stood in the forest with uplifted hands facing the sun, per-</p>
+<p>forming the highest tapas.&#160;<a class="footnote-backref" href="#fnref:p229-5" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-6">
+<p>Aparddho by ayam mama, xii. 308, 33. This is, of course, true of each Purusha. Cp. Origen's view of the original equality of all souls, and their descent from the world of light through some kind of transgression.&#160;<a class="footnote-backref" href="#fnref:p229-6" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-1">
+<p>Vyaaa on Sutr. iii. 18. " xii. 236, 28-40. ^ xij_ 307, 41.&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-2">
+<p>xii. 306, 31-33, nityam adhishtatdram. Op. 308, 7 ; 307, 44. s xii. 303, 19, 38 f.&#160;<a class="footnote-backref" href="#fnref:p230-2" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-3">
+<p>The later terma are well known : Sankhya is nirigvara ; Yoga is segvara (sa-igvara).&#160;<a class="footnote-backref" href="#fnref:p230-3" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-4">
+<p>xii. 301, 4, 7 ; 302, 108. ^ xii. 302, 101.&#160;<a class="footnote-backref" href="#fnref:p230-4" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-5">
+<p>Pratyaksha, xii. 301, 7 ; "before the eye."&#160;<a class="footnote-backref" href="#fnref:p230-5" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>[Skt.] Up., ii. 8 ff.: [Skt.] xv. p. 241. ^ Tlie five Mndrances of Yoga are desire, anger, cupidity, fear, and sleep, xii. 240, 5 f.&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-2">
+<p>Prof. Hopkins has devoted a remarkable study to " The Yoga Technique in the Great Epic," Journal of the American Oriental Society, xxii. (1901), p. 333 ff.&#160;<a class="footnote-backref" href="#fnref:p231-2" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-3">
+<p>xii. 195, 11, 12.&#160;<a class="footnote-backref" href="#fnref:p231-3" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-4">
+<p>gvetOcv. Up., ii. 11 : S-BE, xv. p. 242.&#160;<a class="footnote-backref" href="#fnref:p231-4" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-5">
+<p>Sdmyam ehatvam dydto, xii. 308, 27 f.&#160;<a class="footnote-backref" href="#fnref:p231-5" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-6">
+<p>Ibid., 21 ; cp. 240, 35.&#160;<a class="footnote-backref" href="#fnref:p231-6" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>Dated 7th of May 1874 ; Waugh, Alfred, Lord Tennyson (1893), p. 192. The poetical version will be found in the " Ancient Sage." ^ A modern Hindu writer, Mr Manilal N. Dvivedi, The Mwndvkgopanishad (Bombay, 1894), finds it "impossible to resist the conviction that Patanjali's God was a mere fiction, invented for purposes of meditation, with a view to concentration of mind," Introd., p. viii. tion of Sattva implicates l9vara to some extent in the sphere of ignorance. But this surrender of his infinite knowledge is purely ^ Pramdna, from the root md, to measure. Cp. Max Mtiller, Six Systems, p. 562.&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>Literally, "one who has attained." Cp. Rajendralala Mitra in loc, p. 11.&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-2">
+<p>Vachaspati-Mijra includes four groups of religious authority, Veda, Smriti, Itihasa, and Purana, and finally refers to Kapila, an incarnation of Vishnu, who attained the sacred knowledge by the grace of Mahegvara,just as he was born.&#160;<a class="footnote-backref" href="#fnref:p233-2" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>" Maya sattva-prakarsha upadeya iti pranidhanam kritva." Vachaspati- Migra in Pataiijala-sutrani, ed. Bodas (Bombay, 1892), p. 27.&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 115 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-2">
+<p>Chaitra and Maitra are like John Doe and Richard Roe.&#160;<a class="footnote-backref" href="#fnref:p234-2" title="Jump back to footnote 116 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-3">
+<p>Sutra i. 25, with Vyasa's commentary, and Vachaspati-Migra's exposition. ness).' In the language of religion this detachment from the&#160;<a class="footnote-backref" href="#fnref:p234-3" title="Jump back to footnote 117 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-1">
+<p>Max Miiller, Six Systems, p. 419.&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 118 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-2">
+<p>xii. 307, 10-12. The number was afterwards mvich increased.&#160;<a class="footnote-backref" href="#fnref:p235-2" title="Jump back to footnote 119 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-3">
+<p>So, for example, xii. 301, 58 flf. ; cp. 236, 16-25.&#160;<a class="footnote-backref" href="#fnref:p235-3" title="Jump back to footnote 120 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-4">
+<p>XV. 30, 21. ^ xiii. 168, 2-9 ; Kdld perhaps in the sense of the course of time (i.e. eternity), or more personally as the " Ender,'' but also the Beginner of a new life. ^ Sutra iii. 54. As Tuxen remarks, Yoga, p. 204, the Soul (which is eternally the same) itself undergoes no change.&#160;<a class="footnote-backref" href="#fnref:p235-4" title="Jump back to footnote 121 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-5">
+<p>Sutra iv. 29. The Dharma-Megha was also the tenth and last bhiimi of the Buddhist Bodhisattva, "sending on creatures the good rain which lays the dust of passions and causes the growth of the harvest of merits." Cp. Poussin, in Hastings' ERE, ii. 748, and ante, p. 68.&#160;<a class="footnote-backref" href="#fnref:p235-5" title="Jump back to footnote 122 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-1">
+<p>Vyaaa on Sutra iii. 54.&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 123 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-2">
+<p>Cp. xii. 307, 18-25. In all the emphasis repeatedly laid on union with the Brahman or Most High, there seems no reference to the fellowship of the Eternal Purushas with each other in any common life of joy or praise.&#160;<a class="footnote-backref" href="#fnref:p236-2" title="Jump back to footnote 124 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-3">
+<p>Manu stood on one leg and hung head downwards for 10,000 years (iii. 187, 4 f.). Hopkins, [Skt.] xxii. (1901), p. 370, relates that there was a colony of devotees near Ajmere till some years ago who practised this inversion, and hung by their knees or ankles like bats from the trees.&#160;<a class="footnote-backref" href="#fnref:p236-3" title="Jump back to footnote 125 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-4">
+<p>Among many instances, cp. xii. 328, 8 (Vishnu practises austerities to get a son), and 23 ((Jiva stands on one foot for 1000 divine years). Cp. below, p. 233.&#160;<a class="footnote-backref" href="#fnref:p236-4" title="Jump back to footnote 126 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-5">
+<p>Colebrooke, Essays, i. p. 437, ed. Cowell (1873). On Vishnu and the Bhagavatas, see below, Lect. V.&#160;<a class="footnote-backref" href="#fnref:p236-5" title="Jump back to footnote 127 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>For indications of the origin of Vasudeva, cp. p. 245.&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 128 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-2">
+<p>Termed vyuhas. ' xii. 340, 33-40.&#160;<a class="footnote-backref" href="#fnref:p237-2" title="Jump back to footnote 129 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-3">
+<p>Bliandarkar, Vaisnavism, Saivism, etc. (1913, in Biihler's Qruvdriss), p. 50.&#160;<a class="footnote-backref" href="#fnref:p237-3" title="Jump back to footnote 130 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-4">
+<p>Colebrooke, Essays, i. p. 434.&#160;<a class="footnote-backref" href="#fnref:p237-4" title="Jump back to footnote 131 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>Madhava, Sarva-Dargana-Samgraha, tr. Cowell and Qougli, p. 107.&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 132 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-2">
+<p>Cp. Mbh., xii. 285, 123-125. It transcended the duties of the Four Castes, and was open to men of all modes of life. Like other philosophies, it provided a way of Liberation from rebirth.&#160;<a class="footnote-backref" href="#fnref:p238-2" title="Jump back to footnote 133 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-3">
+<p>Vaisnavism, etc., p. 119 f.&#160;<a class="footnote-backref" href="#fnref:p238-3" title="Jump back to footnote 134 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-4">
+<p>Essays, i. p. 284. ^ Max Miiller, Six Systems, p. 476.&#160;<a class="footnote-backref" href="#fnref:p238-4" title="Jump back to footnote 135 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-5">
+<p>/A0S(1911), p. 29.&#160;<a class="footnote-backref" href="#fnref:p238-5" title="Jump back to footnote 136 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-6">
+<p>Sanshrit Texts,'' iii. (1868), p. 133.&#160;<a class="footnote-backref" href="#fnref:p238-6" title="Jump back to footnote 137 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-7">
+<p>Cp. Madhava's Sarva-Dargana-Samgraha, tr. Cowell and Gough, pp. 172-176 ; KuBumdiyali, ed. Cowell, Calcutta, 1864.&#160;<a class="footnote-backref" href="#fnref:p238-7" title="Jump back to footnote 138 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-1">
+<p>Kusumdnjali, p. 29 f. ; cp. p. 84. ^ Great Epic, p. 96. It is actually named in one of the hymns to Krishna, xii. 48, 70.&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 139 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-2">
+<p>Cp. The Vaigeshika Aphorisms of Kanada, tr. A. E. Grough (Benares, 1873).&#160;<a class="footnote-backref" href="#fnref:p239-2" title="Jump back to footnote 140 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-iii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. LECTURE III">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. LECTURE III
+</div>
+</div>
+</a>
+<a href="lecture-v.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. LECTURE V">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. LECTURE V
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

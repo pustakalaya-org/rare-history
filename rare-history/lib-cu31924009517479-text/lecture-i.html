@@ -1,0 +1,915 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-cu31924009517479-text/lecture-i.html">
+<link rel="prev" href="table-of-contents.html">
+<link rel="next" href="lecture-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. LECTURE I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-lecture-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Theism in medieval India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theism-in-medieval-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THEISM IN MEDIEVAL INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON CHRISTIANITY IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-sanskrit-and-pali-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SANSKRIT AND PALI WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-names-and-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF NAMES AND SUBJECTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-lecture-i">Chapter 1: LECTURE I<a class="headerlink" href="#chapter-1-lecture-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-lecture-i">1.1 LECTURE I<a class="headerlink" href="#11-lecture-i" title="Permanent link">&para;</a></h2>
+<p>THEISM</p>
+<p>IN MEDIEVAL INDIA</p>
+<p>LECTURE I</p>
+<p>THE ORIGINS OF THEISTIC BUDDHISM In the year a.d. 629 a young Buddhist scholar named Yuan Chwang ^ arrived at Chang'an, in the province of Shen-se, in the north-west of China, the modern Sian or Singanfu, latitude 34° 17'. He was then about twenty-nine, and had already greatly distinguished himself as a student of the sacred lore. His family claimed descent from the ancient Emperor Shun, and counted magistrates and administrators, men of learning and genius, in its long line. In one generation its head was recognised as one of the "Three Reverends"; in a later day father and sons and grandsons were known a^ a cluster of " Stars of Virtuous Merit." Yuan Chwang's grandfather was Professor in the National College in the capital. His father, a strict Confacianist, entered the service of the State, but withdrew into seclusion when the public order was threatened with anarchy. Yuan Chwang, gentle and pious, caring little for the sports of boyhood, was early trained in the Confucian classics. But his<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">1</a></sup> youth fell in troubled days, and violence and disorder finally brought about the collapse of the reigning dynasty. In 626 the great Emperor known as T'ai Tsung succeeded to the throne, and restored peace and welfare to the distracted land. Meantime Yuan Ch Wang's second brother had sought tranquillity in a Buddhist monastery, and Yuan Chwang followed his example. He was admitted as a novice at thirteen, and at twenty received full orders.</p>
+<p>Travelling as a preacher from place to place, he sought and imparted instruction. The teachers at Chang'an, who were already famous, at once recognised him as a master ; but when the new-comer paid his respects to the celebrated doctors at the capital, he found that the sacred books differed greatly, and he knew not which system to follow. He then resolved to make the journey to India and consult the depositories of Buddhist learning in the midst of the places hallowed by the Master's life.^ There, round the Ganges, were the famous scenes of Buddhist piety ; the sacred spot where the Teacher had completed his quest of the Truth and attained supreme enlightenment ; the deer-park at Benares where he preached his first discourse, and laid the foundation of the Kingdom of<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">2</a></sup> Righteousness ; the hill known a^ the Vulture's Peak, near Rajagaha, overlooking the river, where he had sat to instruct the disciples ; the garden where he had been bom, the grove where he had died. And there, not far from Buddha-Gaya, was the great university of Nalanda, where Buddhist learning had been established for centuries. Yuan Chwang was not the first to make the journey to India from the north. In a.d. 399 Fah-Hien and a little company had left Chang'an on a similar errand ; ^ and in 518 Sung Yun and Hwui Sang had been despatched from the great temple of Lo-Yang by the Empress of the Northern Wei dynasty. In Yuan Chwang's own youth a mission of sixteen persons was sent from Tibet in 616 to investigate the Faith in its actual birthplace.^ Yuan Chwang himself was followed during the seventh century by a long train of pilgrims, moved by the same desire. Some went by sea and suffered shipwreck. Some, like Yuan Chwang himself, were robbed. Some perished of disease after they reached India. But with extraordinary persistence they pursued their way, and one of their number, I-Ching, afterwards recorded their devotion.^ For Yuan Chwang the journey was full of difficulty. An imperial rescript forbade foreign travel. The route lay through vast deserts to the west, over dangerous mountain passes, and among peoples of unknown tongues. The companions who had agreed to join him one by one abandoned the project. But obstacles and disappointments could not deter him. There were rivers to be crossed, frontier fortresses to be passed, orders for his detention to be evaded. On one occasion the truthful-<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">3</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">4</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">5</a></sup> ness of his answers excited such admiration that the governor who was examining him tore the warrant for his arrest to pieces with his own hands. At length the king of Kao Ch'ang/ a pious Buddhist, provided him with an escort, and a whole caravan of horses and servants was arranged, with boots and gloves and face-coverings for the dreaded transit of the range now known as the Ping-shang or " ice mountains." It took seven days to accomplish the passage ; " there was no dry place for a halt ; the pot must be hung for cooking, and the mat spread for sleep, upon the ice." Twelve or fourteen of the company died of hunger or cold ; and the number of oxen and horses which perished was still greater. But the undaunted pilgrim resolutely pressed on. From country to country he noted the hallowed spots and sacred monuments, the numbers in the monasteries, and the schools of doctrine and practice to which they belonged. In Kashmir he rested two years, the king placing the services of twenty scribes at his disposal for copying the sacred books. On his way into India his little company was attacked by robbers, who stripped them of their baggage and even of their clothes. The escort wept, but Yuan Chwang preserved his cheerfulness. " The greatest gift which living creatures possess," said he, " is life. If life is safe, what need we care about the rest .'' " But life, even, might be endangered. Starting from Ayudha,^ the travellers sailed down the Ganges, with about eighty countryfolk. The vessel was boarded by pirates, who brought it to the bank. They were worshippers of the unhallowed goddess Durga, who was propitiated every year with human sacrifice. The distinguished appearance of the Master of the Law led them to select him as their victim. Vainly did his fellowpassengers beseech his life ; some even begged to be allowed to die in his stead. The captain of the gang ordered an altar to be erected in an adjoining grove, and Yuan Chwang was bound and laid upon it. He showed no fear, but only asked that he might have a little time, and that they would not crowd around him painfully. "Let me with a joyous mind,"<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">6</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">7</a></sup> said he, "take my departure." Then he lifted his thoughts to the courts of the Tusita heaven, the dwelling of the future Buddha Maitreya, the Buddhist impersonation of charity,^ and prayed that he might be reborn there and receive from him the teaching of the Truth. So, having perfected himself in wisdom, — " Let me return and be reborn here below, that I may instruct and convert these men, and cause them to give up their evil deeds, and pi-actise themselves in doing good." With such meditations he seemed to rise into that land of bliss. Rapt into ecstasy, he knew nothing of the altar on which he lay bound with closed eyes, waiting the knife. He took no heed of a sudden storm, which lashed the river into waves, blew up clouds of sand, and tore the creaking branches from the trees. The terrified Thugs accepted it as a warning, and made obeisance round the altar. One of them accidentally touched the Master's person. He opened his eyes. " Has the hour come.?" he calmly asked. "We pray you," was the answer, "to receive our repentance." They unbound their victim, restored the property which they had taken from the passengers, threw their weapons into the river, and took on themselves the first obligations of disciples. Further and further east Yuan Chwang travelled, visiting the spots famous in Buddhist story. There had been many changes since the days of Fah Hien. In some places the monasteries were deserted and the faith was almost extinct. The city of Pataliputra (the modern Patna), where Asoka had held his famous council, was still prosperous in the time of the earlier visitor. Yuan Chwang saw only the splendid ruins, covering an area of fourteen miles. But at Buddha Gaya there still stood the hallowed tree beneath which the Teacher had attained Buddhahood. All round it were memorial shrines and monasteries ; and there rose the temple, already all but nine hundred years old, which, after more than another millennium, the British Government has recently restored. Thence the Chinese pilgrim proceeded on the tenth day to Nalanda. Four of the most eminent professors had been sent to escort him. At a farm on the way to the precincts he was met by a great procession. Some two hundred members of the<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">8</a></sup> Order and about a thousand laymen came forth to meet the distinguished traveller. They carried standards and umbrellas, garlands and perfumes, and surrounded him with joyous chants. He had spent seven years upon the journey, and thus was he welcomed as he reached his goal. This was the famous centre of Buddhist learning. Half monastery, half university, it had been a sacred place from immemorial tradition, though it had only recently attained the height of its prosperity. The Buddha had himself rested there occasionally, and so had his elder rival, Nataputta, the traditional founder of the community of the Jains.^ There as the centuries ran on the piety of generations had reared an immense establishment. Misfortune had indeed overtaken it from time to time. Since the days of Kanishka, at the end of the first century of our era, it was said to have been thrice destroyed.^ Five hundred merchants, so the story ran, had bought the original grounds and presented them to the Buddha. Successive endowments had created a vast pile, with towers, domes, pavilions, shady groves, secluded gardens, and deep translucent pools filled with blue lotus and crimson kanaka. The great entrance was approached under four large columns, and was surmounted by a tower which rose so high into the air that it made I-Ching giddy to look at it.^ There were eight temples with about a hundred relic shrines, many of them decorated with gold and precious stones which glittered in the sunlight. There were also a hundred lecture-rooms where the ten thousand clergy and students daily gave and received instruction, and six immense blocks of dormitories each four storeys high. There, for periods amounting in all to about two years. Yuan Chwang resided, devoting himself to the study of the Buddhist Scriptures,<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">9</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">10</a></sup> the Sanskrit grammar of Panini, and the books of the Brahmans with the varied lore founded upon them, philological, legal, philosophical, and religious. ' Meantime students for ever came and went. The spirit of the place was strenuous. The brethren, says Yuan Chwang, were renowned through all India for their strictness in observing the regulations of the Order; grave, earnest, decorous, "learning and discussing they found the day too short." Those who did not talk of the mysteries of the Canon were put to shame and lived apart. But the teaching included secular knowledge. There were professors of arithmetic and mathematics (perhaps also astronomy), geography and medicine.^ The teaching was conducted partly by recitation of the sacred texts after the mode of Vedic study, partly by expository lectures and disputations. Yuan Chwang reckoned a thousand brethren who could explain twenty collections of Sutras ; five hundred who could teach thirty ; perhaps ten (including himself) who could explain fifty ; the venerable President, ^Tlabhadra, alone had mastered the entire number. - The Buddhism of Yuan Chwang''s time in the twelfth century of the Buddha was no more homogeneous than the Christianity of the twelfth century of our era. In some respects, indeed, it was far less so. Like the Hinduism in the midst of which it had been developed, it was in fact a complex of many different elements. Beneath a common moral ideal room was found for the widest possible diversity of philosophy and religion. These varieties coexisted within an ecclesiastical discipline which was itself not absolutely identical from school to school, and permitted opposite modes of devotion, while it possessed sufficient coherence to embrace all antagonisms within one unity. At an early date after the Founder's death diflferences of view and still more of practice had begun to appear ; and two hundred years later, in the middle of the third century b.c, under the great Buddhist emperor Asoka, whose inscriptions supply the first<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">11</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">12</a></sup> monumental evidence in Indian history, there were already reckoned eighteen sects. The primitive Buddhism of Gotama had really consisted in a system of ethical culture which would enable the disciple to reach the goal of perfect wisdom and holiness, and set him free from the necessity of rebirth. This famous Eightfold Path of moral progress, however, was quite compatible with various interpretations of the world and its reality. Surrounded by eager disputants, the teaching of the Order began to reflect the influences of alien modes of thought. The Pali Canon of the Scriptures itself bears witness to opposite movements of feeling, imagination, and reflection, which were destined to acquire more and more importance. They finally issued in different schools with their own sacred books, and a scale of doctrine ranging all the way from a nihilistic psychology and an atheistic interpretation of the universe, at one end, to an ontological idealism at the other which affirmed that every phenomenon throughout the infinite worlds was a manifestation of Mind.i A profound theological cleavage had thus been introduced into the early doctrine, leading to contradictory conceptions of the Buddha's nature and his relation to the disciple. These led in their turn to a complete transformation of the believer's aim, and generated the two main divisions known respectively as the Hina-Ydna, the "low" or Little Vehicle, and the Mahd- Ydna or Great Vehicle.^ Both of these modes were studied and taught at Nalanda. It was even possible for their adherents to sing the same hymns to celebrate the perfections of the Buddha.^ No exclusive orthodoxy impugned the piety of either group, or threatened to drive their members out of the fellowship. What, then, was the type of theism thus generated, and by what process had it emerged out of the original Dhamma ?<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">13</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">14</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">15</a></sup> The thinkers of the Middle Ganges valley had very early formulated some of the great philosophical problems which will never cease to interest human thought. As they contemplated the world of nature without them and the world of mind within they reached an imaginative conception of the ultimate Unity which absorbed the manifoldness at once of the universe and of man. The gods of popular theology were no longer adequate. There were various ways in which they might be treated. They could be amalgamated or identified in attribute and function with one another. They might be regarded as the delegates among whom the Supreme distributed his powers. Or they might be conceived as multiform manifestations of the One who lay behind. All kinds of hints, of insights, gleams of speculation, penetrating philosophical intuitions, along with the crudest physiology and psychology, run through the later Vedic hymns and the early literature founded upon them. The days of systematised thought, organised in the famous six Dar^anas,^ were yet to come. But in the interval between the discussions reported in the oldest Upanishads and the preaching of Gotama as it is portrayed in the Pali texts a great development had taken place. The main conceptions had been already reached by which the religious life of India has been moulded ever since. The presentation of the world has undergone an immense expansion, and new features have been added unknown to the Vedic literature. Fancy could, indeed, conduct the soul on a pilgrimage through various realms belonging to the different deities ; but no coherent cosmography combined them into an ordered whole.^ The Buddhist scheme for the first time introduces the great central mountain Meru, 84,000 yojanas in height, on whose south side lies the favoured land of India<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">16</a></sup> (in the continent of Jambvdlpa). On its four sides are the dwellings of the Four Great Kings, rulers of the four quarters of the world.i Upon the north is the Kuru-land, where the dwellers do not need to plough or sow, for the ground produces food spontaneously and the fruit-trees are always green.^ At the summit is the city of the Thirty-Three gods of the ancient Vedic reckoning under the sovereignty of Indra, better known as Sakka (Sanskr. ^akra).^ He holds the same place in later mythology, and the poets loved to describe the heavenly capital with its thousand gates, its jewelled walls and wondrous fruit-trees, where the sun did not scorch, cold and weariness were unknown, and grief and despondency, anger and covetousness, could never enter.* Far, far above this rose the heaven of the great Brahma. Its numerous tiers, and the series of deities who occupied them, culminated in four realms of immaterial beings, made only of mind, who shone as radiances and were fed on joy.* These are the peculiar product of pious Buddhist imagination, demanded by the requirements of the moral order to provide for every grade of merit. But the figure of the Great Brahma which crowns the whole reveals him as the god of popular theology. In a frequently recurring formula he is described as " the Supreme, the Mighty, the All-seeing, the Ruler, the Lord, the Maker, the Creator, Chief of all, appointing to each his place, the Ancient of Days, Father of all that are and are to be." * Here is a figure of contemporary theism ; to him alone belonged<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">17</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">18</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">19</a></sup><sup id="fnref:p26-4"><a class="footnote-ref" href="#fn:p26-4">20</a></sup><sup id="fnref:p26-5"><a class="footnote-ref" href="#fn:p26-5">21</a></sup><sup id="fnref:p26-6"><a class="footnote-ref" href="#fn:p26-6">22</a></sup> Self-Existence or eternal being above the crowd of lesser deities who, after periods of varying length of life, passed on to some other scene, and had no claim to immortality. While the universe is thus conceived upon an enormously extended scale, the analysis of the human being has made advances which must have required generations of observation and reflection. The early thinkers whose teachings are reflected, for example, in the " Brahmana of a Hundred Paths " and the older Upanishads, had busied themselves with the conception of the soul or self, and its relation to the soul or self of the world.^ Many penetrating glances flash out in question and answer between laymen and women on the one hand, and distinguished Brahmans on the other, sometimes one and sometimes the other tailing the lead. But the terminology is extraordinarily fluctuating, confused, uncertain, inexact. The same document may contain a bewildering medley of figures and speculations which cannot be reduced into psychological or metaphysical coherence. Thus in the long conversation of King Janaka with the Brahman Yajnavalkya the latter describes what happens at the approach of death through sickness or old age. The Purusha (spirit)- separates himself from his body like a mango or pipphala-fruit from the stalk, and the Prdnas all gather round the departing Atman (soul or self) like the court functionaries round a departing king.^ What, then, are the Pranas .'' The word has the common meaning of " breath," and could thus be applied to the essential element of human life, and extended even to the ultimate energy of the world, so that a Vedic poet could sing " Homage to Prana, in whose control is this All, who hath been Lord of all, in whom all<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">23</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">24</a></sup><sup id="fnref:p27-3"><a class="footnote-ref" href="#fn:p27-3">25</a></sup><sup id="fnref:p27-4"><a class="footnote-ref" href="#fn:p27-4">26</a></sup> exhaled, and might be even viewed as triple or fourfold,^ the word was extended to cover the senses. The quarrelling Pranas, each desirous of supremacy, repair to Brahmjin for a decision. He awards the palm to that one whose departure injures the body most. So they successively go forth and return after a year's absence, speech, eye, ear, mind, seed, but on re-entry find the body, though inconvenienced, still alive. At last it is the turn of the vital breath (prdna) which tears up the other pranas as a fine horse from the land of the Indus might tear up the pegs which tethered him.^ Here the activities of thought and utterance are included with the organs of sight and hearing under the common head of " breaths."' Elsewhere Jaratkarava Artabhaga sets forth the common view of the dispersion of the human elements at death, speech into the fire, breath into the air, the eye into the sun, the mind into the moon, the body into the earth, the self into the ether. But Yajiiavalkya, in contradiction of the doctrine that the pranas depart, affirms that they do not leave the frame, but are gathered up within it.^ And (to sum up these illustrations) he tells King Janaka that the self consists of " consciousness (vyndna), mind, prdna, eye, ear, earth, water, wind, ether, light and no light, desire and no desire, wrath and no wrath, righteousness and no righteousness, and all things." « To pass from these random imaginative combinations to the careful analyses of the Buddhist texts is like the transition from the poetry of the forest, with its sunshine and gloom and its sound of the wind among the trees, to the orderly arrangement<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">27</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">28</a></sup><sup id="fnref:p28-3"><a class="footnote-ref" href="#fn:p28-3">29</a></sup> of the piofessor''s lecture-room. Here is an attempt to express the facts of conscious experience in the fields of sense and thought. The language is, naturally, not entirely new. Some of the old terms reappear.^ Others are occasionally employed in new meanings.^ The distinction between sensation {vedana) and perception (sanna) is clearly marked. The confusion of the pranas has vanished. The incongruous enumerations of the mental and the material, of inward states and outward objects, are replaced by careful classifications.^ And the conspectus of wrong theories of the Self which occupies the second chapter of the discourse of " the Pei'feet Net," * implies a range of speculation far exceeding that of the debates in the Upanishads, and requires a corresponding lapse of time for its extension. But the most significant advance to which the early Buddhist texts bear witness lies in the development of the idea of transmigration under the law of Action or the Deed, familiarly known as Karma. This great doctrine, which has ever since ruled the thought of India, and has exercised so profound an influence even over China and Japan, first comes dimly into view in the later Vedic literature. That it cannot be traced in the ancient hymns is now generally conceded.* Its speculative origins begin to appear in the apprehension that the life of the departed in the worlds of bliss may, after all, not be enduring. The ritual of sacrifice was designed to secure for the believer admission to the sphere of the deity whom he served, Agni, Varuna, Indra, Prajapati, even Brahma, each in his own realm. " A man," it was said, " is born into the world that he has<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">30</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">31</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">32</a></sup><sup id="fnref:p29-4"><a class="footnote-ref" href="#fn:p29-4">33</a></sup><sup id="fnref:p29-5"><a class="footnote-ref" href="#fn:p29-5">34</a></sup><sup id="fnref:p29-6"><a class="footnote-ref" href="#fn:p29-6">35</a></sup> made,"^ and in the mystical interpretation of the act of sacrifice it was supposed that a new body was prepared to fit him for ascension to the world above. ^ There he dwelt in blessed fellowship with the glorious object of his devotion ; he shared the radiant scene of his existence ; he was united even with his very Self.^ Such was the privilege of rebirth on high. But the suspicion could not be kept out— Might not rebirth after all involve redeath ? Imagination had striven in one of the most famous hymns to picture a far-off condition when there was neither being nor no-being, neither death nor deathlessness.* The great contrast between the mortal and the immortal was unknown. What brought Death into the world, and when he had appeared what were the limits of his power? There were various answers to such questions, and the course of nature supplied its own analogies. Night and morning were for ever successively reborn ; ® to the discerning mind existence presented itself as a continuous process ; but each new beginning implied also another end. There might, indeed, be a scene beyond Death's reach, and to attain it was the purport of a special rite.^ Such was the efficacy of sacrifice that it would enable the worshipper to conquer recurring Death,' and even the proper reading of the Veda would lift him into union with Brahma's own Self.* Redeath would in its turn involve rebirth, and the recluses of the forest had already pictured the soul whose term in the spheres of sun and moon had come to an end, as descending to earth once more in the rain, and there, through incorporation in herb and grain, passing into new forms of animal or man.® What was it that regulated this succession ? Some cause there must be for its innumerable varieties. They could not be<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">36</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">37</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">38</a></sup><sup id="fnref:p30-4"><a class="footnote-ref" href="#fn:p30-4">39</a></sup><sup id="fnref:p30-5"><a class="footnote-ref" href="#fn:p30-5">40</a></sup><sup id="fnref:p30-6"><a class="footnote-ref" href="#fn:p30-6">41</a></sup><sup id="fnref:p30-7"><a class="footnote-ref" href="#fn:p30-7">42</a></sup><sup id="fnref:p30-8"><a class="footnote-ref" href="#fn:p30-8">43</a></sup> permanently ascribed to chance. Outside the ceremonial practice lay the whole field of the moral life, and its collective expression in the social order. There was a mysterious reservoir of powers to which each thought, each word, each act contributed. " The Deed," said the early lawgivers, " does not perish."^ At every moment every conscious being still involved in liability to death was laying up secret forces of good or evil which time would never fail to bring into operation. Their activity might be postponed for thousands of years, but it could never be escaped. At first the new doctrine was only whispered in secret. When Jaratkarava Artabhaga inquired of Yajnavalkya what became of a dead man when his constituent elements were dispersed,^ the Brahman replied, " Take my hand, my friend ; we two alone shall know of this. Let this question of ours not be discussed in public." So they went out for private talk, and the teacher unfolded the profound principle of the results of action ; what is permanent is Karma ; a man becomes good by good Karma, evil by evil Karma. To apply this conception in all directions must have been the task of centuries. It provided the form in which every problem of human destiny was set and answered. The whole scene of existence was shaped to match it, and the universe was arranged on a scale suited to its demands. This immense transformation has already taken place when Gotama begins to teach. The principle of " fruit " has generated a complete vocabulary for its expression, and previous thinkers have elaborated an intricate system of rewards and punishments appropriate for different kinds of conduct in the four great castes, for the secular life of the householder, for the religious life of the ascetic and the devotee. Nor was this all. The spectacle of an incessant round of births in various forms of being from hell to heaven had filled some minds with an intolerable sense of pain. Was there no escape from the weariness of this unending succession ? The question begot<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">44</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">45</a></sup> many answers, and divers means of deliverance were suggested along alternative paths of knowledge, of emotional concentration, and mysterious trance. ^ When a new preacher appeared he had at hand a vast body of doctrine and experience from which to start. A common interpretation of the vicissitudes of life was already widely received. What men wanted to know was the best mode of emancipation from the necessity of continual rebirth. The doctrine was not, indeed, universally adopted without protest. It might be neglected and ignored, but it became important enough to evoke active denial. In Gotama's day it was challenged by various teachers, whose views attracted groups of followers as they travelled through the country for exposition and debate. Such was Purana Kassapa, who is represented as rejecting all distinctions of merit or of guilt ; no charities or sacrifices would be followed by rewards ; no robbery, falsehood, or murder, would entail punishment. The theory bore the name of akiriya or "no-action,'" and was attributed, curiously enough, to Gotama himself by the Jain leader Nataputta.^ Makkhali of the Cow-pen repudiated the notion that there was any cause for depravity or purity of character in human action or effort. All animated existence upon earth fell into classes each of which possessed a distinctive nature. This intrinsic constitution determined their several modes, and no further reason could be assigned for it. In the absence of any moral grounds the law of the Deed did not operate. This type of explanation was designated ahetu, " no-cause." A third teacher, Ajita of the garment of hair — no prophet of coming doom like the austere Baptist — confined himself to plump denial of any issue from good or evil deeds. There is no "• fruit," there is no " world to come." When the bier has been carried to the burning ground, all ends in ashes. The fool and the wise are alike cut off. It was a doctrine of sceptical materialism, known by the simple formula Vatthi, "there is not."<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">46</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">47</a></sup> The adherents of this view are to be found all through succeeding centuries under the Sanskrit name of Ndstikas.^ But many generations must have elapsed before the Karnia theory could have been established over a sufficiently wide area, or have gained adequate hold upon the common thought, to arouse such opposition. Most significant of all, perhaps, was the combination of this great conception with a new view of the constitution of the universe. It became the visible scene of the operation of the Moral Order; and its forces were the instruments by which the indissoluble sequence of recompense and retribution for good or evil was continuously maintained. But as all existence beneath the sovereign sway of the Great Brahma, and those who had attained fellowship with him, lay under the doom of impermanence, the world itself must in time succumb to the forces of dissolution. The mighty sphere with its myriad fellows in the ten-thousand world-system had once been unrolled from a vast abyss of gloom. It was destined to be again rolled up with all its unexhausted potencies of unfulfilled Karma, ready in due course to produce anew the persons and the conditions needful for their discharge. The history of the world was thus a mighty rhythm of evolution and involution without beginning or end. With the establishment of Mount Mem as its central support came also, it would seem, the notion of cosmic periods terminable by fire or water. They correspond in the later theology to the slumbering and waking of Brahma. Already in the Buddhist texts the dreadful conflagration is described in detail.^ Mount Meru with its gigantic mass, eighty-four thousand leagues beneath the ocean and eighty-four thousand more above it, must pass away. A time will come when it will rain no more, and all vegetation will wither away. A second and a third sun up to seven will successively appear, drying up<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">48</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">49</a></sup> rivers, lakes, and ocean ; till at length the whole fabric of the world up to the Brahma heavens will burst forth in flames, and the entire universe will be consumed.^</p>
+<p>Ill</p>
+<p>In a scene thus conceived, amid the clash of speculations, theories, affirmations, and denials, Gotama launched his bold endeavour to win men from selfishness by persuading them that they had no Selves. The Indian mind had been concentrated on its own interior processes, it had little interest in the external world. The path of Greek science was already opened by Thales, but no traveller from the Ganges valley had begun to gather observations on which to found the demonstrations of geometry, or watch the heavens so as to predict eclipses. Gotama's picture of the evolution of the heavens and the earth from chaos at the beginning of a new cosmic period is childish and confused compared with the attempt to conceive the stately march of creation in the first chapter of Genesis.^ Those who only sought to escape from Nature could not be expected to love her.' Over all her beauty brooded the shadow of pain; life began and ended with suffering. Popular Brahmanism might promise happiness in the next world to those who trod the appointed round of ritual and sacrifice, performed the householder's duties, and paid their debts to the fathers and the gods. But philosophy found no satisfaction in such pleasures. The trail of cupidity lay over them all. The true teaching must aim at lifting men out of the ever-flowing stream of birth, death, and rebirth, and cutting off" the roots of the craving for life. Who would wish to be for ever entangled in existence when he realised the impurities of the body,*<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">50</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">51</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">52</a></sup> or confessed that the tears shed in traversing the age-long road of transmigration exceeded the waters of the Four Great Oceans?^ The sources of suffering lay in two spheres, without and within. Man dwelt in a scene of incessant change. His person was subjected to birth and decay, to old age and death. He must constantly bear the presence of conditions and objects which he did not like ; he must submit to the deprivation of those for which he longed. He was exposed to all " the slings and arrows of outrageous fortune " ; he was incessantly tormented with the burning pangs of unfulfilled desire. Like the Hebrew Preacher, Grotama saw " Vanity of Vanities " inscribed over the entry into every field of existence. But he would have scorned to draw the Preacher's conclusion, " There is nothing better for a man than that he should eat and drink."- He opens his career as Teacher with the announcement that he has discovered a Middle Path between two extremes : the life of sensual pleasure, low, vulgar, and unprofitable ; and the life of self-mortification, equally ignoble and profitless.^ And he closes his ministry with the solemn warning to his disciples, " Behold now, I exhort you, all that is compound is liable to decay, with diligence do ye attain."^ The Brahmans had elaborated a scheme of discipline for the religious student or Brahmacharm, and the teachers outside their ranks had their own methods for realising their different aims. Gotama, also, devised a special type of devout practice, a hrahmachariya or holy life ; and he invited the five mendicants whom he first addressed to join him in this life, in order to make a complete end of suffering.^ Surrounded by various theories in the Brahmanical schools and the separatist doctrines of the Wanderers, Gotama formulated his own conceptions with the aid of the current vocabulary. The brief summaries of heretical views presented in the<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">53</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">54</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">55</a></sup> Scriptures were no doubt made intelligible in oral exposition, but in their condensed form their differences necessarily remain obscure. They might, however, be divided into two main groups.! There were those who affirmed the real existence of a Self both in this world and in the world to come. This was the heresy of the Eternalists, who had their own varying notions as to its constitution, material or immaterial, conscious or unconscious, finite or infinite. In stark antagonism to this principle of perpetual being was the heresy of the Annihilationists, who indeed affirmed the real existence of a Self in this world, but denied it for the world to come.'^ If the Self perished with the body, there was of course no " fruit " of good or evil in another life. The Moral Order of the world was shattered. The Law of the Deed lost its field of operation. The issues of action were cut off by death. Against this sweeping rejection of what he regarded as the fundamental principle of the universe, Gotama threw the whole weight of his authority. With an ethical passion strong enough to bear the burden of the repudiation of a permanent personality, he upheld the conception of an endless succession of rebirths, of recompense and retribution, of heaven and hell. But at the same time he proclaimed that individuality was an illusion, the craving for pleasure was vain, and the only worthy aim of life was to get rid of it by the suppression of the ignoble thirst for continuous transit in search of happiness. Gotama sought, therefore, to cure men of selfishness by convincing them that they had no Selves. But that involved the necessity of explaining how a man could subsist at all without one. And it was faced by the further difficulty that if there was no Self to pass from world to world, there was no person in whom the "fruit" of the past could ripen, and the principle of Karma was annulled. How were these apparent contradictions to be overcome.^ There are strange hints of opposite answers in the early texts, which show that the disciples who compiled them found their Master's doctrine sometimes too difficult, and instinctively admitted language out of which new metaphysical developments might proceed. What explanation, then, did Gotama offer to the question,<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">56</a></sup> " What makes an ordinary human being ? " The natural dualist sums him up as " body and soul," and the Brahgianical teachers had already on this ancient basis worked out a rough psychology, and laid down the lines of a metaphysical unity between the self of our common experience and the universal Self. From such transcendental topics Gotama turned resolutely away. Such speculations only encouraged the disputatious temper, and no great moralist has left more impressive warnings against the perils of the over-confident controversialist. His own doctrine is repeated over and over again in curt summaries which could be preserved in memory, and tradition assigned its first statement to the scene in the deer-park at Benares, when the declaration of the Four Noble Truths to the five mendicants had been rapturously welcomed by the devas from earth to the topmost heavens as the foundation of the supreme Kingdom of Truth.i In one after another the mysterious insight known as the " Pure and Spotless Eye of the Truth " arose within them, the principle of no-permanence, the law of incessant flux, the discernment that whatever has a beginning must also have an end. This conviction is not dependent on the authority of the Buddha ; it is no act of faith in his wisdom, still less in his omniscience. It is an immediate vision, an apprehension of an ultimate fact, a direct perception of an intrinsic reality. It thus constitutes the foundation of the higher life, the initiation into the pathway which will lead to deliverance.^<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">57</a></sup> The rise of the "Eye of the Truth" prepared the disciple to realise the constituents of his own person. (1) He had a bodily form {rupa). (2) He experienced sensations (vedana)} (3) He converted these into perceptions {sanna) of sight, hearing, smell, taste, touch, through which he came into contact with the external world. (4) To these was added the complex group known as sankhdras, a term of very wide application to all compounds.^ It implies a process of preparing or constructing, and then denotes what is so prepared. Later elaborations sought to define their number ; earlier formulae assembled them under three heads. In the first place, they affected the body (kayo), and constituted the sum of the conditions of corporeal existence on earth, in hell, or in heaven ; secondly, they covered the whole field of speech {vacM) ; and, thirdly, they bore a similar relation to thought (chitta). They did not include the physical organs themselves, they were the mental and moral antecedents (or, as Mrs Rhys Davids has happily termed them, the "coefficients") which brought about birth in a particular sphere. They were the tendencies arising out of the past to right or wrong activities of utterance or mind. In this aspect they were very nearly identical with Karma. Only two entities lay outside their range, space (okdsa) and Nirvana. (5) Lastly, in curious vagueness above the experiences of sensation and perception and the whole multiform collection of determining influences, rose consciousness {vmndna), including, it would seem, the whole sum of mental activities, from the most concrete elements of sight or touch to the most abstract processes of reason or meditation. But neither the external world nor the realm of consciousness existed in itself. They<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">58</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">59</a></sup> constituted a relation which was for ever liable from either side to incessant change. All objects might be included under the head of rupa or " form " ; all modes of thought and feeling were summed up in the word nama, " name." And the relentless conclusion was that if consciousness ceased ^ " name and form " would disappear together. These five groups went by the name of the Khandhas or " supports." ^ Concerning each of them Gotama asked in turn if it could be identified with the attan or Self, and in each case the equation is denied. He had thus accounted for the whole product of a given person by the union of the Five Supports, without any connecting or ruling Self. No permanent imperishable Soul was needed. The Supports came together in temporary combination, and a man-child was born. In his old age they separated and fell away, their junction was dissolved, and the man died. Of this doctrine one of the most famous illustrations occurs in a post-canonical work entitled the Questions cf Milinda.^ This striking book, preserved in Pali by the Buddhists of Ceylon, Siam, and Burma, professes to record a series of dialogues between the Greco-Bactrian king Menander (probably reigning 140-115 b.c.) and a Buddhist sage named Nagaseaa. The king courteously introduces himself, and inquires his nane.* " I am known as Nagasena," he replies ; but he warns the royal inquirer against supposing that such personal names covered any permanent individuality (pvggala). " Then who," retorts the astonished monarch, " gives to you members of the Order ycur robes and food and lodging and necessaries for the sick? Who is it who follows righteousness or sins.?" The puzzled sovereign sees the whole " fruit " of Karma vanish. He<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">60</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">61</a></sup><sup id="fnref:p39-3"><a class="footnote-ref" href="#fn:p39-3">62</a></sup><sup id="fnref:p39-4"><a class="footnote-ref" href="#fn:p39-4">63</a></sup> proceeds to enumerate one after another of the Five Supports, and asks whether each in turn is Nagasena. The answer of course is always in the negative, and to suit the Buddhist dialectic Nagasena is made to reject the suggestion that the whole Five together constitute the learned Elder. The indignant king feels that he is being played with, " Nagasena is a mere empty sound, who then is the Nagasena that we see before us?" and roundly charges the famous teacher with falsehood. It is then Nagasena's turn to ask questions, and he challeiges Milinda to explain what was the carriage in which he had driven to the hermitage where Nagasena was staying : was it the pole, the axle, the framework, the yoke, or the spokes of the wheels, or all the parts together that was the chariot ? and the royal inquirer in each case answers "No." "Then chariot is a mere empty sound, and you, too, speak untruth." The king gently replies that it was on account of its having all those items that it came under the generally understood term " chariot." " Just so," says the Sage, quoting a Scripture verse from a dialogue between a holy sister, Vajira, and the Prince of Evil, Mara</p>
+<p>" For just as, when the parts are rightly set.</p>
+<p>The word ' chariot ' [ariseth in our minds].</p>
+<p>So doth our usage covenant to say</p>
+<p>' A being ' when the Five Supports are there." ' It followed, of course, from this analysis that human experience could only be interpreted as a succession of states of consciousness, without any permanent "subject" in which they ihhered.^ Gotama accordingly described thought (chitla), mind (manas), and consciousness (vinndna) as rising up by right and day as one thing and perishing as another.^ To this position the Sinhalese tradition remained constant. No writer has faced it with more boldness than Buddhaghosa in his Path of Purity<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">64</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">65</a></sup><sup id="fnref:p40-3"><a class="footnote-ref" href="#fn:p40-3">66</a></sup> " Strictly speaking, the life of a living being is exceedingly brief, lasting only while a thought lasts. Just as a chariot-wheel in rolling rolls only at one point of the tire, and in resting rests only at one point ; in exactly the same way the life of a living being lasts only for one thought. As soon as that thought has ceased', the being is said to have ceased. As it has been said 'The being of a past moment of thought has lived, but does not live, nor will it live. 'The being of a future moment of thought will live, but has not lived, nor does it live. 'The being of the present moment of thought does live, but has not lived, nor will it live.' " ^ The Heraclitean doctrine of flux, wavTa pel, applied to consciousness, can go no further. But though the doctrine of No-Self thus lay at the heart of Gotama's teaching, the disciple was as strenuously forbidden to dwell on the view " I have not a Self" as upon its contrary " I have a Self.''^ He would only involve himself the more deeply in the jungle of delusion. At a higher stage of inward culture he might, indeed, attain to the anatta-sanfid,^ the perception of No-Self, following on that of aniccha, the perception of Impermanence.* That was, after all, essential for anyone who would tread the path that led to Nirvana. He must be weaned from attachment to this world, he must suppress wrath and ill will. And the angry man might well be asked with what he was angry ? Wa-s it with the hair of the head or the body, or their elements of earth, water, fire, and air .-' The Venerable N. N. was only the Five Supports, remarks Buddhaghosa, " with which of their groups are you angry, form, sensations, perceptions, . .. an organ of sense, or an object of sense, or a sense-consciousness ? For a person who has made the above analysis," he concludes,<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">67</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">68</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">69</a></sup><sup id="fnref:p41-4"><a class="footnote-ref" href="#fn:p41-4">70</a></sup> It was a dangerous argument. The plea for charity, which occupies so splendid a place in Buddhist ethics, might have been subverted on the same grounds.</p>
+<p>In such a view of existence there was no room for an Absolute, eternal and immutable, like the ultimate Being of Greek philosophy. When Megasthenes, the ambassador of Seleucus Nicator, was resident at the court of Chandraguptaat Pataliputra (the modern Patna), he observed that the opinions of the Brahmans on many subjects coincided with those of the Greeks, for they also affirmed that the world had a beginning and was liable to destruction, that it was spherical in shape, and that the Deity who made and governed it was diffused through all its parts.'^ It was a crude summary of one type of Brahmanical philosophy, to which Gotama appears to have been completely indifferent. The polemic against the notion of a permanent Self as a necessary element in a human being was never advanced against the further conception of an Everlasting Self as the indispensable foundation of the universe. Gotama leaves on one side the doctrine of the Brahman, developed by the forestteachers of the Upanishads, as completely as if he had never heard of it. The gods of popular mythology are, of course, involved in the round of births, and must tread the Noble Eightfold Path if they would escape their transference in due course to some less happy lot.^ This was only the Buddhist form of the current application of the Law of the Deed to the occupants of the successive heavens. The throne of Indra had already seen a series of rulers. But above the deities who played their part, enjoyed their privileges, and passed away, rose the real Lord of all beings, past, present, and to come. The goal of aspiration was to win fellowship with the great Brahma.^ Two young Brahmans, disputing about the way, agree to refer the difficulty to the Samana Gotama.* A series of questions in Socratic style draws out the fact that no contempoi-ary or<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">71</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">72</a></sup><sup id="fnref:p42-3"><a class="footnote-ref" href="#fn:p42-3">73</a></sup><sup id="fnref:p42-4"><a class="footnote-ref" href="#fn:p42-4">74</a></sup> preceding teacher in the Brahman ranks, nor even the Rishis of old, had ever seen Brahma ; how then could they, know how to attain union with him ? The argument then takes an unexpected turn. The Buddha claims to have himself entered the Brahma world, and been reborn in it. He therefore is aware of its conditions, and can declare the means for their fulfilment. So he sets forth the type of character by which it may be reached, the method pad achievement of self-conquest, the resultant joy and peace of the believer, the love, the pity, the sympathy, the equanimity with which he will pervade the whole wide world, above, beneath, around. Brahma himself is deeply concerned for the world's welfare. When Gotama has solved the secret of existence and seen and learned the Truth, he realises the difficulty of making it intelligible to those who are lost in lust and hatred. Why should he undertake a task which could only result in weariness and annoyance ? Then Brahma, perceiving his hesitation, and apprehending that the world will be undone if he keeps silence, presents himself before him, and with lowly homage thrice pleads for perishing humanity. And the Blessed One, casting his compassionate Buddha-eye over all sentient beings, yields to Brahma's entreaty, and opens the door of the Deathless to all who have ears to hear.^ Elsewhere, however, the figure of Brahma is treated with daring irony,^ and his appearance on the evolution of a new world-system has to be explained.^ He is the first to come into being in the Palace of Brahma through the operation of the Law of the Deed, and when after a long time he yearns for companionship and others are reborn at his side, he supposes himself their creator, and they in their turn accept him in that capacity.* But the claim to be " the Lord of all, appointing to each his place," did not pass without protest. In a long poem in the Jataka book ^ on the worthlessness of the Brahmanical sacrifices, put into the mouth of the future Buddha,<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">75</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">76</a></sup><sup id="fnref:p43-3"><a class="footnote-ref" href="#fn:p43-3">77</a></sup><sup id="fnref:p43-4"><a class="footnote-ref" href="#fn:p43-4">78</a></sup><sup id="fnref:p43-5"><a class="footnote-ref" href="#fn:p43-5">79</a></sup> the whole caste-system is denounced, and the divine beneficence is bitterly impeached.</p>
+<p>"He who has eyes can see the sickening sight;</p>
+<p>Why does not Brahma set his creatures right ?</p>
+<p>If his wise power no limits can restrain,</p>
+<p>Why is his hand so rarely spread to bless ?</p>
+<p>Why are his creatures all condemned to pain ?</p>
+<p>Why does he not to all give happiness ?</p>
+<p>Why do fraud, lies, and ignorance prevail ?</p>
+<p>Why triumphs falsehood — -truth and justice fail ?</p>
+<p>I count your Brahma one th' unjust among.</p>
+<p>Who made a world in which to shelter wrong." The implication is that all the phenomena of the human lot, its inequalities of happiness and misery, of social distinction or oppression, of good and evil dispositions, tempers, impulses, and acts, are the result of past conditions which cannot be changed or evaded. In such a sequence no interference by a Deity claiming to be outside or above it can be allowed. The solemn law of moral causation cannot be broken. It will be one of the problems of later Hindu theology to show that Karma is no self-acting energy, but the mode or instrument through which the righteous will of God for ever works. Karma will then be incorporated into Theism. The doctrine of No-Self has its natural counterpart in a doctrine of No-God. But it was not accepted without difficulty. Was it really the case that the man who had attained the Truth ^ would wholly pass away and cease to be .'* Gotama wound up his first sermon to the Five Mendicants at Benares with a formula of constant recurrence : " Rebirth has been destroyed, the higher life has been fulfilled, what has to be done has been accomplished, after this present life there will be no beyond." ^ As long as the body lasted he was, of course, there for gods and men to see. But when death broke up the union of the Supports, the bond to rebirth was severed as completely as the cutting of a mango-<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">80</a></sup> stalk separated the bunch of fruit from the tree,^ and gods and men would see him no more. It sounded like a doctrine of annihilation. Among the stock questions of the Wandering Mendicants, known as the Ten Indeterminates,^ was the destiny of the Tathagata after death. Would he live again or not ; would he both live again and not live ; would he neither live again nor not live? To none of these queries would Gotama vouchsafe an answer. They did not aid right conduct, peace of heart, or the higher insight. Dr Oldenberg first pointed out the indications of dissatisfaction with this silence on the part of his followers.^ The monk Malukya demanded a straightforward confession of ignorance if the Teacher did not really know.* Grotama replies by asking whether he had ever undertaken to decide these topics as a condition of instruction concerning the religious life, and Malukya admits that he had not. The problems of the eternity and infinity of the world, or its limits in time and space, of the identity or difference of soul and body, of the existence or non-existence of the Tathagata after death, are all waived aside as irrelevant for progress in holiness : " Keep what I have not determined undetermined." King Pasenadi of Kosala is troubled with the same metaphysical uncertainties, and on meeting with a nun named Khema as he travels from Saketa to Savatthi, he pauses to ask her whether the Tathagata will live again.^ She only assures him that his alternatives are not apposite. Death releases the Tathagata from being measured by the Five Supports. They are cut off from the root as the palm-tree is hewn down. The Tathagata is like the great ocean, deep, unfathomable.* There the canonical texts leave the departed Teacher. Devotion covdd not be satisfied without acts of piety and affection,<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">81</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">82</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">83</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">84</a></sup><sup id="fnref:p45-5"><a class="footnote-ref" href="#fn:p45-5">85</a></sup> and a cultus gradually arose which at length demanded some explanation. The Tathagata was supposed to have himself prescribed four places for reverent pilgrimage : the scene of his Birth, the sacred spot where he attained Supreme Enlightenment, the deer-park at Benares where he had preached the discourse on the Foundation of the Kingdom of Truth, and the Sala grove where he died.^ Memorial mounds should be reared where four roads met, and garlands and perfumes and paint laid there as gifts. After his solemn cremation the relics unconsumed were carefully gathered and distributed, and hallowed cairns preserved them for the homage of succeeding generations. Festivals of commemoration followed each other in the annual round, and art was summoned to present the leading incidents of the long series of the Buddha's previous lives. "If the Buddha accepts such gifts," argued King Milinda, "he cannot have entirely passed away, he must be still in union with the world. But if he has escaped from all existence, he is no longer there to accept these honours, and such acts are vain." ^ Nagasena replies that the Blessed One was certainly entirely set free, and no gifts could reach him. But the treasure of his wisdom remained ; had he not himself laid it down that the Truth and the Rule of Discipline should still survive, and be the Teacher of those whom he had left ! ^ The concentration of the believer's thought on the great aim of the Buddha's long career would thus produce a kind of communion with him through the medium of the past. Acts of commemoration had consequently a faint semblance of sacramental efficacy. But no prayer carried the confession of sin or the aspiration after holiness into the realm which was deathless, because in it there was no rebirth.* The fellowship which was possible with Brahma could not unite the disciple with a leader who had not only passed beyond his ken but ceased to be. The power of the relic might, indeed, work wonders. " If we behold the relics, we behold the Conqueror," said Prince Mahinda (sent<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">86</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">87</a></sup><sup id="fnref:p46-3"><a class="footnote-ref" href="#fn:p46-3">88</a></sup><sup id="fnref:p46-4"><a class="footnote-ref" href="#fn:p46-4">89</a></sup> on a mission to Ceylon by his father, the Emperor Asoka) to King Devanampiyatissa.'^ And when the sacred collar-bone relic had been fetched from India, and a vast assembly gathered to see it deposited in a mighty mound prepared for its reception, it rose in the air, assuming the Buddha's form, and wrought the mysterious " Double Miracle." ^ But this was not due to the immediate presence or will of the Tathagata. It was the issue of a resolution made by his foresight on the couch of death, imparting this wondrous energy to a portion of the frame he was about to quit for ever. Thus was the preparation made for the first great mission beyond the bounds of India. But in that enterprise the departed Gotama had no living share. Earnestly as Gotama sought to withdraw the doctrine of No-Self from controversial discussion, he could not avoid using language which frequently seemed to imply its contrary. It has been already pointed out that the canonical texts declared it to be as heretical to deny the possession of a Self as to affirm it. Among the later sects was one which did actually affirm it, and their teachers relied (amongst other reasons) on a discourse on the " Burden " and its " Bearer " attributed to the Buddha at Savatthi.' The Burden is the group of the Five Supports, the Bearer is the Puggala; to take up this burden in the world is pain, to lay it down is bliss. Who or what, then, is the Puggala ? It is the individual or person, born in a particular family, known by a special name. Are we, with Prof. Hardy, to declare the Burden and the Bearer identical ? Why, then, should they be distinguished? Language, at any rate, which is the involuntary deposit of age-long experience, protests against this equation of the active and passive, the subjective and objective. That which generates the Burden, the union of the Five Supports, is the well-known energy of tanha, " desire,"<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">90</a></sup> the craving for existence, for the gratifications of sense, and the pleasures of power and prosperity. How this remained at death among the factors of Karma, ready to produce a new being, was one of the mysteries which the Teacher never explained. But it is worth while to notice how the vocabulary of the doctrine of " fruit,"" which Gotama so resolutely maintained, led easily to the interpretation of the origin of a new person by the transmission of some form of consciousness. " Ananda has committed such and such an act ; who but he," inquired the Buddha, " will eat its fruit ? " ^ The higher insight, of course, enabled him to tell the conditions of rebirth for those who quitted this world, just as it also enabled him to retrace their previous lives.* The passage from one condition to another might be regarded as a " fall," or a " rise." The term " fall " (cuti) implied first of all a descent from a higher condition to a lower, but it came to be employed (with its associated verb cavati) more generally for the transit from one world to another.^ A similar process was expressed by another verb, okkamati, to "descend." These words doubtless belonged to the current usage in the sphere of transmigration, and enter Indian literature in its existing deposits for the first time in the early Buddhist texts. They were originally coined to express the ancient notion of a Self which, as in the elder speculations of the forest-sages, travelled by different paths to the realms of the Fathers or the Gods and back again to earth. In the Buddhist theory of man's constitution what was there to " descend " ? It is with surprise that we read in the discourse which traces the origin of a human being,* " If consciousness did not descend into the mother's womb, would name and form [a new person] consolidate therein .'' " " The descending element is vinndna, the last and highest of the<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">91</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">92</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">93</a></sup><sup id="fnref:p48-4"><a class="footnote-ref" href="#fn:p48-4">94</a></sup> "cognition." But an important passage in the Path of Pit/rity, by the great commentator Buddhaghosa, shows that he understood by it much more than the activity of knowledge.'- As death approaches consciousness continues to exist by the force of previous Karma ; it includes desire, and is blinded by ignorance; desire inclines it towards new objects, and Karma impels it towards them. Under the figure of a man who swings himself from one side of a ditch to another, by means of a rope hanging from a tree on the hither bank, consciousness apparently crosses the stream of death for a new resting-place, with the help of Karma. It is quite true that Buddhaghosa declares that this latter consciousness did not come into existence from the older one.^ But in that case the whole point of his parallel is lost. The compilers of the Discourses, having thus unexpectedly admitted the conception of " descent," ascribed to the Buddha a four-fold exposition of its mode. Among the various "superiorities" which upheld the disciple's faith was his laborious analysis of its quadruple form, according as the entry into the womb, the residence there, and the departure from it, were or were not accomplished with complete self-possession. In the fourth case the entrant passed through all three stages with evety mental faculty alert.* This was the condition of the future Buddha, when he " descended " from the Tusita heaven<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">95</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">96</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">97</a></sup> to be bom in the womb of the wife of the Sakyan prince Suddhodana. It had been the condition of each of the preceding Buddhas, and was generalised in a discourse descriptive of the marvels of a Buddha's birth.^ What, then, was a Buddha, and why should this special privilege be his ? Readers of the early texts are constantly bewildered by the difficulty of combining contradictory impressions. On the one hand is a vast mass of moral experience, carefully analysed, classified, organised, on the basis of a special view of human life, its scene, its trials and dangers, and its powers. When all allowance is made for elements that were common to the ethical culture of the time, and for the scholastic activity of the Elders in reducing traditional material into elaborate technical schemes, it seems impossible to resist the conclusion that the movement described in the Canonical Scriptures, the foundation of the Order and the main outlines of the Teaching, were the issue of a single mind of no ordinary force and elevation. The evidence for the existence of the Pitakas substantially in their present form ^ in the days of Asoka, 250 B.C., and the results of recent archaeological investigation in the discovery of what may be safely regarded as actual personal relics, suffice to justify the belief in the historical character of the Sakyan Sage.* But this remarkable personality is enveloped in a haze of pretensions which strike the Western mind as preposterous and grotesque. Not only are the most exalted powers ascribed to him, but he is himself represented as claiming them. Indian imagination had dwelt for centuries in a world of strange anomalies, conflicts, defeats, and victories, where ascetic practice<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">98</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">99</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">100</a></sup> could secure mysterious control over the forces of nature, and violences of austerity could raise a successful devatee above the gods. The ancient sages had been able to ride through the air, and magic skill added further wonders to their successors. The possessor of the proper iddhi could multiply his own appearances, become invisible, pass through a wall or a mountain, walk on the water, touch the sun or moon, and ascend through the realms of the gods to the heaven of Brahma.^ In suoh a world a Teacher who was believed to have discovered the secret of existence might easily be regarded as superior to gods as well as men. "He who had attained the Truth" (TathAgata), who was " Perfectly Awakened," must not only abound in wisdom and goodness, he must possess the knowledge of the whole universe, and be a guide to all beings, divine and human, who were involved in the round of the samsara.^ This amazing claim is not only raised on his behalf, it is placed on his own lips at the very outset of his public career. When the Five Mendicants in the deer-park at Benares salute him familiarly as "Friend,'" he rejects it as unsuited to his dignity, for "the TathS,gata is the holy Perfectly Awakened."^ The whole terminology of this character appears to be familiar ; it needs no explanation ; when the report of his appearance goes forth the only question is — not what does it mean? — but can the ascetic GotamA justify the pretension? Whatever were the contents of the title in the minds of his disciples, its use does not appear to have been unique. Among the groups who gathered round rival leaders were the followers of an older contemporary, Mahavira, the head of the community of the Jains.* He, too, had instituted a special discipline with the same object, release from the samsdra. But his psychologi-<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">101</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">102</a></sup><sup id="fnref:p51-3"><a class="footnote-ref" href="#fn:p51-3">103</a></sup> Sankhyan school,^ he held the doctrine of a fixed number of eternal souls for ever passing through the round of births until some seer arose to show them the way out. This was the work of Mahavira (the "Great Hero"), this was what made him " Victor " (Jina) over ignorance and sin and death. He, too, was a Saint (Jrahat), Awakened (Buddha), Blessed {Bhagavcd); he, too, was Happy {Sugata), and Omniscient {Sabbannu), for he, too, had reached the Truth (Tathdgata).^ In like manner the Sakya-son could also bear the titles " Conqueror " and " Great Hero." The Jains no less than the Buddhists regarded their leader as one of an immense succession ; but they never reached the conception that these innumerable Heroes (they knew the names, like the Buddhists, of the last twenty-four) were the manifestations of an ultimate Unity. They might pay some kind of homage to the Tirtha-karas (the " ford-makers " across the stieam of existence) of old time. By the first centuries of our era there were temples and images, with a ritual to match.' How far the Canonical Texts supported any kind of cultus we do not yet know.* But among the eternal souls none rose into single eminence above the others.^ The Jains decisively repudiated the ancient forms of Theism. The list of false views includes the opposite types of Materialists, Buddhists, and Ved^ntists, believers in the creation and administration of the world by Svayambhu (the " Self-Existent " or Absolute), Brahma or igvara ("Lord");* and there are special arguments against the inference that the production of the world demanded an<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">104</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">105</a></sup><sup id="fnref:p52-3"><a class="footnote-ref" href="#fn:p52-3">106</a></sup><sup id="fnref:p52-4"><a class="footnote-ref" href="#fn:p52-4">107</a></sup><sup id="fnref:p52-5"><a class="footnote-ref" href="#fn:p52-5">108</a></sup><sup id="fnref:p52-6"><a class="footnote-ref" href="#fn:p52-6">109</a></sup> intelligent cause.* But at the same time the desire to seek a support for the sustained moral effort which the attainment of moksha demands is plainly at work. The Jina, who is absolutely free from all passions and delusions, who has gained the supreme insight and has reached perfection, has passed out of the world of change and dwells at the summit of the universe. Devoid of all emotion, he resembles the gods of Epicurus in his indiflFerence to the events and persons of the world below. As such he is superior to the devas who can still concern themselves with the affairs of men, and he may consequently be designated paramadevatd, " the highest Deity." The believer who placed himself in thought before him, meditating on his exaltation and aspiring after his holiness, was invigorated and purified; there was, indeed, no communion of spirit with spirit, no strength flowed in from on high to sustain the shrinking flesh ; but the act of concentration was itself a significant moral exercise. When Mahavira descended from heaven to become incarnate in the womb of the lady DevS,nanda, the great god ^akra performed a solemn act of "Reverence to the Arhats and Bhagavats, the perfectly enlightened ones, to the highest of men, the guides, benefactors, and enlighteners of the world, the saved and the saviours.^ ... I here adore the Revered One yonder." The religious tendency is plain. Jainism is a case of arrested development. In Buddhism, on the other hand, this movement will attain much fuller expression. Both disciplines make their way amid the same environment of thought and practice. Both are confronted with the older metaphysic of Brahmanism, with the Vishnu-Krishna cult, with the devotion of the Bhagavatas,^ The presuppositions of Buddhism, with its rejection of any permanent subject, might seem in some respects less favourable to the advance towards any form of Theism than those of its rival. Both the Jina and the Buddha are represented as only<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">110</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">111</a></sup> the last of a long series of twenty-four predecessors all known by name, with an endless unnamed succession stretching back through all the ages of unbeginning time. These Jinas were all separate and independent : they all possessed eternal souls; they could not be amalgamated as manifestations of an ulterior unity, because they all coexisted together for ever and ever, and there was no superior conception which could embrace them in a real identity. What was there, then, in Buddhist doctrine which rendered this possible ? How was it that in spite of its nihilistic psychology Buddhism culminated in a doctrine of Igvara (God), who from time to time appeared among men, like Vishnu-Krishna, to teach and save ? The causes were no doubt complex. Prominent among them was the greater intensity of moral passion which marks the Buddhist literature compared with the Jain. True, the legend of Mahavira relates that the orders of the gods reached him ■with the command, " Arhat ! propagate the religion which is a blessing to all creatures in the world." ^ Gotama, however, is filled with an intense compassion for the world's suffering, its ignorance, and sin. He sends out his disciples to teach, as he himself teaches, in the oft-repeated formula, " for the good, the gain, and the welfare of gods and men." ^ This ethical energy is expressed in the story of the Temptation and the great conflict with Mara, to which the biography of Mahavira presents no counterpart.^ And it pervades the ideal history of Gotama's previous lives, which is traced back through the long practice of the Ten Perfections to the great moment when, as the hermit Sumedha under the Buddha Dipankara, he made the solemn act of renunciation, and instead of immediately attaining his own deliverance and crossing the ocean of samsdra by himself, resolved to become a Buddha and guide men and devas to the<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">112</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">113</a></sup><sup id="fnref:p54-3"><a class="footnote-ref" href="#fn:p54-3">114</a></sup> other side of the mighty flood.^ This resolve not to enter final peace alone, but to devote himself to the world's liberation, enables him to sustain innumerable trials, and with a strength that never falters to pace unweariedly the round of births which leads him at last to the secret of all existence. The immense force which generated this idea of an age-long pilgrimage through successive births, bearing the burden of perpetual pain for the release of all conscious existence, must have proceeded ultimately from Gotama himself. The imaginative forms in which it was expressed were no doubt at hand in many an ancient tale. But their embodiment into the scheme of the Buddhahood was due to the same enthusiasm which demanded that love should pervade all quarters of the world, sent forth the disciples to carry their Master's teaching through the length and breadth of India, and afterwards generated the splendid foreign missions which the Jains do not seem ever to have attempted. The caU to labour " for the welfare of gods and men " plays a constant part in the evolution of Buddhist doctrine. But the moral demand implicit in the disciple's vow would not of itself have generated the new conception of the Buddha's person. It could not have overcome the consequences of the psychology of No-Self without the aid of a metaphysic. Gotama might refuse to reply to the inquiry whether the Tathagata would or would not exist after death. He might veil the future in mystery, and hint that it lay beyond the categories of the phenomenal world. " There is an unborn, an unoriginated, an unmade, an uncompounded ; were there not, O mendicants, there would be no escape from the world of the born, the originated, the made, the compounded." ^ How are such words to be interpreted .'' Are they merely negative, a declaration of release from an existence of ceaseless change into a void where there is no birth or death, composition or dissolution ? Or do they point to a dim ontological background where there was something that endured beneath the ever-shifting appearances of the visible scene, and remained stable amid all vicissitudes of<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">115</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">116</a></sup> growth and decay ? That primitive Buddhism understood them in the first sense seems clear. That subsequent generations might put new meanings into them was quite possible, if any imaginative objects rose into view above the sphere of phenomenal causation. At a very early date, probably in the lifetime of Gotama himself, the disciple who entered the Order declared his faith in " the Buddha, the Dhamma, and the Sangha." The " Dhamma " was a comprehensive term for the Teaching, embracing all the facts and conditions of existence and of escape from it, summed up in the Four Noble Truths. To realise these Truths, to see them with the inward vision of the alert mind and the pure heart, was to possess the "Eye of the Truth." ^ Under the powerful impulse of the Buddha's personality this insight is said again and again to arise in the hearer's mind. The Buddha himself was designated chakkhumd, " possessed of the Eye " ; and as the hour of death approaches on the last night, the devas who gather unseen above him weep and lament, " Full soon will the Eye of the world disappear." Among his parting counsels to his followers the dying leader warns them against supposing that they no longer had a Teacher; the Dhamma and the Yinaya, the Truth and the Rule, which he had set forth, should be their Teacher after he had gone.* They called themselves " Sons of the Blessed One," they were " Dhamma-hoin, Dhammaformed, DAawima-heirs,"^ just as the Brahmans were "Sons of Brahma," " Brahma-born, Brahma-formed, Brahma-heirs." For the Tathigata might be designated "Dhamma-body Brahmabody, Dhamma-being Brahma-being."* The Dhamma, then, formed a kind of body for the departed Teacher, through which piety could still realise an inward fellowship with him.^ Here was a new order of unseen reality. The Dhamma had a being of its own, independent of any particular Buddha. Each member of the long succession in the past had taught<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">117</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">118</a></sup><sup id="fnref:p56-3"><a class="footnote-ref" href="#fn:p56-3">119</a></sup> the same Dhamma ; each of those yet to come would do so likewise. So the " Reed- Picker " Sarabhanga sang —</p>
+<p>" The self-same Path by which VipassI went,</p>
+<p>The Path of Sikhi and of Vessabhu,</p>
+<p>Of Kakusandha, Konagamana^</p>
+<p>And Kassapa, e'en by that very Road</p>
+<p>Lo ! now to us there eometh Gotama.</p>
+<p>And all these seven Buddhas, — they for whom</p>
+<p>Craving was dead, and nought was grasped, and who</p>
+<p>Stood planted on Abolishing of 111,</p>
+<p>They taught this Norm (dhamma), ay, even such as they.</p>
+<p>Who were themselves the body of the Norm." ^ The Dhamma, therefore, which was seen by one after another in the successive ages of an endless world-process, belonged in some way to the realm of the Unborn, the Uncompounded. In one of the latest books of the Pali canon, said to have been first published at Asoka's great Council at Patna about 246 b.c, entitled the Kathd- Vatthu,^ there is a discussion whether certain terms do not belong to unconditioned realities. Among them are Space, Nirvana, and the Four Truths.^ They are all described as asamkhata, " uncompounded." They are uncaused; they do not belong to the realm of time and change ; they are not involved in the phenomenal order; the Four Truths are not occasional, fetched out of the vicissitudes of experience, they are permanent ; like Plato's elSrj, they are eternal. Just so the ancient Rishis were said to have seen the hymns of the Rig Veda in the sphere of the Deathless and the Infinite ; and the belief arose in their transcendental existence in the eternal world, while elaborate explanations were devised to account for their inclusion (for example) of the names of a country, a city, or a king.* The Four Truths, then, had an independent being of their own, and the Dhamma thus constituted a mystical body for the Buddha when his actual person had disappeared. In<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">120</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">121</a></sup><sup id="fnref:p57-3"><a class="footnote-ref" href="#fn:p57-3">122</a></sup><sup id="fnref:p57-4"><a class="footnote-ref" href="#fn:p57-4">123</a></sup> the "Questions of Milinda" Nagasena lays it down that whe his material form (rupa-kdya) had been dissolved, his Dhamrru body remained. 1 Here was the beginning of a spiritual coi tinuity. The Buddha lived in his Truth. But that had bee the same for all the Buddhas, and bound them into a myster ous unity. If all the Dhammas were really one and tl same Dhamma, might not all the Buddhas be one and tl same Buddha.? Of such a conclusion there is, of course, no hint in the Pa texts. But there is a conception allied with the Buddha person which contained large possibilities of development. ] was apparently a current expectation among the Brahmai that an exalted being named Maha-Purusha ^ would appea and in conformity with ancient prophecies {mantras) he wou] assume one of two characters : he would become a Universi Monarch ruling in righteousness, or a Blessed Buddha. Thi on the news that Gotama is reported to be a Buddha, tl Brahman Pokkharasadi directs his pupil Ambattha to go an see if the reputation noised abroad regarding him is correc Ambattha inquires how he is to know, and his teacher replies :— " There have been handed down in our mystic verses {mantra thirty-two bodily signs of Maha-Purusha — signs which, if a man ha he will become one of two things, and no other, if he dwells i home he will become sovran of the world, a righteous king, beariti rule even to the shores of the four great oceans . . . without tl need of baton or sword. But if he goes forth from the househol life into the houseless state, then he will become a Buddha wl removes the veil from the eyes of the world." ^ The knowledge of the mantras is represented as part of tl sacred lore of a Brahman, in which Ambattha has been du instructed ; ^ he is aware of the marks which will prove the clai<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">124</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">125</a></sup><sup id="fnref:p58-3"><a class="footnote-ref" href="#fn:p58-3">126</a></sup> of Gotama to the Buddhahood, and after being very rude to him he is duly convinced that the wandering Samana possesses them. What the mantras descriptive of these 'signs actually were no one can tell. The science of the marks was contained, we are informed by Buddhaghosa,^ in 12,000 treatises, and the mantras extended through 16,000 verses. This part of Buddhist doctrine had been irrecoverably lost. There is a rough parallel with the Jewish Messianic expectation which had already bifurcated before our era into the regal and the teaching or prophetic types. The foundations of Israel's hopes lie open in the Old Testament, but the sources of the Brahmanical verses are hidden in inaccessible obscurity. The figure of Maha-Purusha, however, is not equally obscure. Far, far back out of the recesses of the Vedic cultus he emerges as the symbol of creation by sacrifice.^ A vast cosmic Man, human in person but divine in nature, submits to be offered up by the gods. To whom the oblation was made, what deities were engaged in the rite, where the altar was built, how long the ceremony lasted, we are not told. It was apparently connected with the three seasons of the year which in later speculation became the unit of time, for the spring was its ghee, the summer its fuel, and the autumn its accompanying offering. The poet's attention is concentrated on the victim and the issue of the solemn mystery. The Purusha has a thousand heads, a thousand eyes, a thousand feet, expressive of omniscience and omnipresence. He envelops the earth and transcends it ; he is identical with the whole universe ; he is the sum of all existence; he includes all that is and all that shall be. From this exalted Person spring all the objects and beings of the world. It is a strange haphazard catalogue. First came curds and butter, the adjuncts of the sacrifice itself; then animals, both wild and tame. The verses of the Rig Veda followed, with their metres and sacrificial formulae. Horses came next, and all animals with two rows of teeth. From the divine mouth sprang the Brahmans, from the feet the ^udras ; and last of all appeared<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">127</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">128</a></sup> limitation of a transcendent Person, who manifests himself in the realm of our experience, and thereby surrenders other modes of action, pledging himself to one fixed order for his creatures' good.^</p>
+<p>Purusha thus becomes one of the names of the ultimate Reality which early Indian philosophy discerned within the sphere of incessant change. He was the lord of the Deathless, and in that character was practically equated on the speculative side with the ground of all existence, the universal Spirit or Self, the A tman or Supreme Spirit {Paramdtman), the Brahman. Here is the repeated theme of the dialogues of the forest thinkers, summed up in the famous doctrine of ^andilya.^ Purusha is the essence of all human consciousness ; only through him can we think and feel and be ourselves. He dwells in the heart, smaller than the small,* yet he transcends all and is greater than the great. Like the Pythagorean or Platonic Monad, he is a point without parts or dimensions, and withal he is boundless as space. He is mano-maya, " made of mind," and thus grasps without hands, runs without feet, sees without eyes, hears without ears, the infinite Knower, yet is known of none.* He is the goal, and also the highest way.^ But the first object with which he is identified is the sun, and metaphysic passes over into mythology ; he is " the golden " who knows all things. He shines beyond the darkness, and like the sun he fills the world.^ He has golden hair and a golden beard; he is golden to the tips of his nails.' Among the mysterious and elusive figures which enter the early literature is Narayana,' who is already identified with Purusha in the " Brahraana of a Hundred Paths," * and by sacrifice is said to have become the<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">129</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">130</a></sup><sup id="fnref:p60-3"><a class="footnote-ref" href="#fn:p60-3">131</a></sup><sup id="fnref:p60-4"><a class="footnote-ref" href="#fn:p60-4">132</a></sup><sup id="fnref:p60-5"><a class="footnote-ref" href="#fn:p60-5">133</a></sup><sup id="fnref:p60-6"><a class="footnote-ref" href="#fn:p60-6">134</a></sup><sup id="fnref:p60-7"><a class="footnote-ref" href="#fn:p60-7">135</a></sup><sup id="fnref:p60-8"><a class="footnote-ref" href="#fn:p60-8">136</a></sup><sup id="fnref:p60-9"><a class="footnote-ref" href="#fn:p60-9">137</a></sup> universe. Narayana is the central Deity of a strange episode in the twelfth book of the great epic, the Mahdbhdrata,^ where he is identified with Maha-Purusha. He is golden in colour, with a thousand eyes, a thousand arms, a hundred heads, a hundred feet.^ His praises are sung in a long list of two hundred names, where he is equated with Brahman,^ as he is elsewhere with Vishnu.* When Narada returns from the distant White Island beyond Mount Meru to the hermitage of Badari, he finds Narayana with a peculiar double, named Nara, in the form of two Rishis or sages, performing devout austerities. They are more brilliant than the sun, and they are endowed with the sacred marks of Maha-Purusha. Upon the soles of their feet, for instance, are the circles or wheels which are the emblem of the solar disc ; their fingers and toes are united by a delicate membrane ; they have sixty teeth.^ Now the marks of Maha-Purusha upon the person of the Buddha are described in a special discourse, with elaborate explanations of the moral characteristics in his previous lives to which they were due.^ The soles of his feet bear the sacred wheels with a thousand rays, because he had laboured for the welfare of the world, dispelling anxiety, terror, and fear, and providing righteous protection, defence, and guard.^ His hands and feet displayed the network between fingers and toes, because he had gathered people together by gifts and gentle words, by the practice of good, and by indifference to pain or pleasure.^ He was golden-hued ^because he had been free from anger, hate, or discontent, and had given away soft coverlets and garments of linen, cotton, silk, or wool.® Inasmuch as he<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">138</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">139</a></sup><sup id="fnref:p61-3"><a class="footnote-ref" href="#fn:p61-3">140</a></sup><sup id="fnref:p61-4"><a class="footnote-ref" href="#fn:p61-4">141</a></sup> had abstained from slander, had not caused discord by repeating gossip, but delighted in bringing the divided together and encouraging the united, he had forty teeth.^ It is needless to pursue the parallel. The story of the wondrous Signs goes sounding on, and in the Lalita Vistara the Buddha is formally assimilated with Nar§,yana ; he is endowed with his might ; like him he is invincible ; he has the very being of Narayanans Self ^ What process of thought led to the precise form of expectation described in the Buddhist texts it is no longer possible to determine. There are earlier traces of the mysterious production of Purushas, five or seven in number, by creative energy. But no figures corresponding to the Universal Monarch ruling in righteousness, or to the All-Wise Teacher of gods and men, appear in antecedent literature.^ This dual type first comes clearly into view in connection with Gotama ; and his identification as Buddha with this exalted personality was so close that the earliest symbolic representations of him as an object of devout homage took the form of so-called " footprints," where the wheels were traced u^on the soles of his feet.* Here then was a possible starting-point for the development of a new doctrine of the Buddha's transcendent personality. If later generations of disciples should feel themselves impelled to seek for a permanent object of faith and worship, the mysterious figure of Maha- Purusha, capable of interpretation in so many different ways, provided a form of thought by which the Buddhas could be unified and grow into the likeness of God.<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">142</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">143</a></sup><sup id="fnref:p62-3"><a class="footnote-ref" href="#fn:p62-3">144</a></sup><sup id="fnref:p62-4"><a class="footnote-ref" href="#fn:p62-4">145</a></sup></p>
+<p><em>Scan pages 17–62 of the <a href="https://archive.org/details/cu31924009517479">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p17-1">
+<p>On the spelling of the pilgrim's name, see Prof. T. W. Rhys Davids in Watters' commentary On Yuan Ghwang's Travels in India (1904), I. p. xi. The Chinese documents have been translated by Julien, Histoire de la Vie de Hiouen Thsang (1853), and Memoires sur les Contre'es Occidentales, etc. (1857) ; and by Beal, Buddhist Records of the Western Wo/rld (1884), and Life of Hiuen Tsiang (1888). The " Life " was compiled by Hwui-li, who assisted Yuan Chwang after his return from India in the translation of the sacred books (Julien, Histoire, p. Ixxvii), and was completed by another disciple.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Buddhism had been introduced into China a.d. 67 ; and a long series of missionary teachers had carried its literature into the Flowery Land. Some came from India, others from Parthia or Tibet, " moved by desire to convert the world," princes, ex-cavalry oflScers, holy and humble men of heart of varying rank, calling, and nationality, besides unknown translators who busied themselves with the huge difficulties involved in rendering the gigantic compilations of Buddhist piety into a language so different in genius as Chinese from Sanskrit. A private catalogue by a Chinese monk, Sang Yiu, in the reign of the Emperor Wu, 502-549, mentions 2213 distinct works, whether translations or native productions, of which 276 may be identified with those of the present day. The first imperial catalogue, made in the same century, arranged a still larger number in twenty classes. This copiousness far exceeds in magnitude anything in Christian history. The labours of Jerome on the Old Testament in his cell at Bethlehem were light compared with the task which Yuan Chwang undertook after his return in turning the Prajna Paramita or "Perfect Gnosis " into Chinese. The treatise is estimated at eighty times the length of the New Testament, or twenty-five times that of the whole Bible and its translation occupied four years (Beal, Catena of Buddhist Scriptures, 1871, p. 278 f.). Cp. Bunyiu Nanjio, A Catalogue of the Chinese Translation of the Buddhist Tripitalca (1883), p. xvii.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>See Dr Legge's translation of his Record of Buddhistic Kingdoms (Oxford, 1886).&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>Thon-mi was studying at Nalanda during Yuan Ohwang's visit ; cp. Sarat Chandra Das, Indian Pandits in the Land of Snow (Calcutta, 1893), p. 47.&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>See the translation by Edouard Chavannes, Memoire composi a l'i:poque de la gra/nde Dynastie Tang sur les Religieux eminents qui alUrent chercher la Lai dans les pays d'Occident, par I-tsing (Paris, 1894). The modern spelling transliterates the name I-Ching. His own observations will be found in A Uemrd of the Buddhist Reliaion, translated by J. Takakusu (Oxford. 1896&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>In the district which is now called Turfan (Watters, i. 44).&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>Watters, i. 354, accepts the identification with Ayodhya, the old capital&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Pali metteyya, from mettd, love, goodwill. See below, p. 59 f.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Op. Majjhima Nikaya, i. 371 ; Digha N., ii. 81 {Dialogues of the Buddha, tr. Prof. Ehys Davids, pt. ii. p. 87). On the Jains see below, p. 35 f. ^ Beal, Catena, p. 371 ; Vassilief, Le Bovddhisme (Paris, 1865), p. 203. Yuan Chwang has his own tales of the injury done to the sacred Bo tree at Gay a and the adjacent monasteries, by a hostile king Ca9anka, in an invasion from Eastern Bengal not long before his visit, but he does not mention any attack on Nalanda. Cp. Beal, ii. 91, 118 ; Waiters, ii. 115.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>Hwui Lun described the whole mass of buildings as four-square, like a city, with four large gateways, each three storeys high, the chief being&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Many pioue kings had established hospitals ; others appointed medical officers at the rate of one doctor for ten villages, whose duty it was to look after the sick.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Beal, Records, ii. 170 ; Life, p. 112. For the early history of (Jilabhadra, Beal, Records, ii. HO ; Waiters, ii. 109.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Cp. the Surangama Siitra, Beal, Catena, pp. 285, 303. Fa Hien, Record, xxix. (tr. Legge, p. 83), mentions a Svitra of this name, delivered by the Buddha on the hill known as the Vulture's Peak, not far from Eajagaha, the capital of the kingdom of Magadha. Cp. Nanjio, Catalogue, No. 446 p. 107.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>Cp. below, p. 93, Lect. II.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>See I-Ching's account of the hymns of Matriceta, which were taught to everyone becoming a monk as soon as he could recite the five and ten Commandments (Record, p. 157).&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Literally " seeings," theories, or views, the term applied to the recognised schools of a later age. Gotama uses the word ditthi, from the same root, designating under different conditions right or wrong views or beliefs, true or false. ^ Thus compare the Brahman heaven, "the third from hence," Ghhdndogya Upanishad, viii. 5, 3 {SEE, i. p. 131), with the fuller series in KaushUaki Up., i. 3 (ibid., p. 275), where the Brahman world is sixth, above five Vedic deities.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>On the Babylonian analogue, ep. J. E. C. in Studies in the Hist, of Religions, edd. Lyon and Moore (New York, 1912), p. 75 ff. ^ Atanatiya Suttanta, [Skt.] 7, Dtgha Nihdya, xxxii. The inhabitants do not claim any personal rights or private property ; they are amamd apariggahd. See the more elaborate description in the Mahdbhdrata, vi. 254.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>Sakko devdnam Indo, the Strong or Mighty One.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>See below, Lect. III., p. 169.&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-4">
+<p>For the enumeration, cp. Kevaddha Suttanta, in Digha Nikaya, xi. 69-79 ; Khys Davids, Dialogues, i. 280. It is often repeated, e.g. D., xxxiii. 3, 1 (vii). With the hells beneath the earth a single world was complete in spherical form. The ordinary universe was conceived as a system of ten thousand of such worlds, a vast increase upon previous notions.&#160;<a class="footnote-backref" href="#fnref:p26-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-5">
+<p>Brahmajala Sutta, ii. 5, Rhys Davids, Dialogues, i. 31. The term&#160;<a class="footnote-backref" href="#fnref:p26-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-6">
+<p>lord," issara (Sanskr. Igvara), gains the recognised meaning of " God," and ia so employed in the translation of the Bible into Sanskrit. In later days it is an especial title of Qiva as Mahe9vara, " Great QtoA." See below, p. 225. stands firm."* But while the breath might be inhaled or&#160;<a class="footnote-backref" href="#fnref:p26-6" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Op., for different points of view, Prof. Rhys Davids, "The Theory of Soul in the Upanislxads," in [Skt.] xxxi. (1899), p. 71 ; Deussen, The Philosophy of the Upanishads, tr. Geden (1906), p. 256 ff. ; Mrs Rhys Davids, Buddhist Psychology (1914), p. 57 ff. ^ One of the terms employed for the principle of personality ; literally&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>man." See below, p. 44.&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-3">
+<p>Bnhaddranyaka Upanishad, iv. 3, 36, [Skt.] xv. p. 173.&#160;<a class="footnote-backref" href="#fnref:p27-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-4">
+<p>Atharva Veda, V. xi. 4, tr. Whitney-Lanman (1905). Cp. Yajnavalkya's reply to the questions of ^akalya, &lt;^atap. Brdhm., xi. 6, 3, 10-11, [Skt.] xliv. p. 117, and the later form of the story in Siihad. Up., iii. 9, 26.&#160;<a class="footnote-backref" href="#fnref:p27-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Biihad. Up., iii. 1, 10 ; iii. 4, 1.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Bvihad. TTp., vi. 1, 7-14 ; cp. Chhdndog. Up., v. 1, 5-15. In another story of a dispute between the younger Devas and the elder Asuras, the super-</p>
+<p>human powers of good and evil, the Devas invoke successively speech, ■prdna (here identified with smell), eye, ear, mind, and the prdna in the Tsiaxt)i{dsa/n'ga-prdMa),Bvhad. Up.,i. 3, 1-7 ; mukhya-prdna, Ghhdndog. Up., i. 2, 1-7. ^ Biihad. Up., iii. 2, 11-13. He has just analysed human activity into eight grahas, "seizers" or " apprehenders," and eight atigrahas, objects thus apprehended. The eight grahas are prdna, speech, tongue, eye, ear, mind, arms, skin ; and the corresponding atigrahas, smell, name, taste, form, sound, desire, work (or action, karma), and touch.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-3">
+<p>BrUiad. Up., iv. 4, 5.&#160;<a class="footnote-backref" href="#fnref:p28-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Thus buMhi, indriya, manas, vijnana.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Cp. sanna in Biihad. Up., ii. 4, 12-13; iv. 5, 13, with its Buddhist use. Vedana does not occur.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>Cp. the doctrine of the six dyatanas, internal and external ; on the one hand the organs of sight, hearing, smell, taste, touch, and manas (the&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-4">
+<p>common sensory " where sensations are converted into perceptions), and objects or forms (? colours, Mrs Rhys Davids), sounds, scents, tastes, tangibles, and dhammas (mental states) : Rhys Davids, Dialogues of the Buddha, ii. 336. The enumeration frequently recurs, e.g. Dlgha Nikaya, iii. pp. 102, 243, 280 ; and in the long section " Salayatana " in Samyutta Nikaya, iv. 1 S.&#160;<a class="footnote-backref" href="#fnref:p29-4" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-5">
+<p>Brahmajala Sutta, in Dialogues, i. 30.&#160;<a class="footnote-backref" href="#fnref:p29-5" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-6">
+<p>Cp. A. Berriedale Keith, Taittiriya Sanhitd (Cambridge, Mass., 1914), vol. i. p. ccixviii f.&#160;<a class="footnote-backref" href="#fnref:p29-6" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Kritam loham purusho 'bhijayate, in the ^atap. Brdhm., vi. 2, 2, 27.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>He was thus complete in all his limbs, sarvdnga, with a whole body, swrvatanu ; cp. ^atap. Brdhm., xi. 1, 8, 6 ; xii. 8, 3, 31.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>Sdyujya, salokatd, sdtmatd. Cp. ^atap. Brdhm., ii. 6, 4, 8 ; xi. 6, 2, 2-3.&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-4">
+<p>Big Veda, x. 129 ; sat, asat, mrityu, amrite. ^ Punarbha, cp. B. V., i. 628, 1232.&#160;<a class="footnote-backref" href="#fnref:p30-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-5">
+<p>gatap. Brdhm., ii. 3, 3, 7-9.&#160;<a class="footnote-backref" href="#fnref:p30-5" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-6">
+<p>fatop. Brdhm., x. 1, 4, 14 ; x. 2, 6, 19 ; 5, 1, 4 ; xi. 4, 3, 20.&#160;<a class="footnote-backref" href="#fnref:p30-6" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-7">
+<p>Ibid., xi. 5, 6, 9, sdtmMd.&#160;<a class="footnote-backref" href="#fnref:p30-7" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-8">
+<p>Ghhdndog. Upanishad, v. 10, 5-7.&#160;<a class="footnote-backref" href="#fnref:p30-8" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Gautama, xii. 5, SEE, ii. 271. The principle formulated by the "Brahmana of a Hundred Paths" (in the sphere of sacrifice, ante, p. 13) was capable of much wider application, " A man is born into the world that he has made."&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>See ante, p. 12.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Cp. Mrs Rhys Davids on " Moksa," in Hastings' [Skt.] The succession itself was designated samsdra.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>See the mode in which the Buddha deals with the charge in the Vinaya Pitaka, Mahd-Vagga, vi. 31, 2, 5, 6 ; [Skt.] xvii. 109. For akriyavada in the Jain books, cp. [Skt.] xlv. 83, 315, 385.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>From na asti. See the famous recital by Ajatasattu, King of Magadha, of the views of six contemporary philosophers, SaTnaiina-Phala Sutta, [Skt.] 17 ff. ; Dialogues of the Buddha, i. 69-73, with the notes of Prof. Rhys Davids. The three doctrines are summarised as akiriya-vada, ahetu-vdda, and natthika-vada, in Samyutta Nikaya, iii. p. 73, and Afiguttara N., iL p. 31. Makkhali's followers were known as Ajivakas.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>AAgwttara Nikaya, iv. p, 100.&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>On the probable derivation of this eschatologio doctrine from Babylonia, cp. J. E. C. in Studies in the History of Religions, p. 79.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>See the Agganna Suttanta, Dlgha Nikaya, xxvii.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>There is, of course, another side to such a statement. In spite of the danger of being carried off by a tiger, the recluses in the forest could sing of its pleasures (see the Psalms of the Brethren, tr. by Mrs Rhys Davids). Indian imagination was especially susceptible to the beauty of moonlight. ■• See the Vijaya Sutta, in Sutta Nipdta, xi., [Skt.] x. p. 32. On the meditations for the production of disgust, asubha-kammatthdna, cp. Spence Hardy, Eastern Monachism (1850), p. 247.&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Cp. Samyutta Nikaya, iii. 179. Eccles. ii, 24. ^ Sermon to the five Mendicants, Mahavagga, i. 6, 17, in Vinaya Texts, [Skt.] xiii. 94.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>The object to be attained is not specified ; it is, of course, the supreme Buddhist holiness which would bring deliverance from rebirth. Cp. Dialogues, ii. 173.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>" Samma dukkhassa antakiriyaya," Mahavagga. i. 6, 32, [Skt.] xiii. 99.&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Puggala-Pannatti (in the Abhidhamma Pitaka), [Skt.] p. 38. Cp. the Brahmajala Sutta, Dialogues, i. 53. [Skt.] i. 6, 30, in Vinaya Texts, [Skt.] xiii. 97.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>See the Mahdvagga, i. 6, 29 ff. The Pali phrase dhamma-chakkhmn udapddi describes the rise within the mind of a new way of looking on the world, and is constantly figured as the appearance of light in the midst of darkness. Many instances occur in the records of conversion, e.g. Dialogues, i. 135, 157, 263, 271, 296, 319. The term is sometimes applied even to the dwellers in the upper worlds ; in the Sakka-Paiiha Suttanta, Dialogues, ii. 320, the Dhamma-chakkhu arises in Sakka and 80,000 devas. Cp. the description of Kutadanta as dittha-dhamma, patta-dhammia, viditadhamma, ■pariyogaXha-dhamma, in Digha Nikdya, i. p. 148, Dialogues, i. 184. Another form of vision was known as the dibba-chakkhu, the " heavenly eye," which enabled the possessor to see the transit of beings from one state of existence to another, e.g. Sdmaiina-phala Sutta, [Skt.] 95, Dialogues, i. 92, or to behold the Buddha seated cross-legged in the Brahma world above Brahma himself, Satriyutta Nikdya, i. p. 144 {Book of the Kindred Sayings, L 182). There was also an ariya-chakkhu, or " noble eye," which enabled the saint to see Nirvana, Majjhima Nikaya, i. 510 ; cp. paiina-chakkhu, Samyutta Nihaya, iv. 292, v. 467. The terminology appears to be new ; it does not occur in the older Upanishads. Col. Jacob's Concordance gives but one instance, Hamsa, 2.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>To the usual five was added the manas (philologically though not psychologically equated with the Latin mens), which organised the feelings into their corresponding perceptions, intermediary between sensation and thought. '■' Cp. Mrs Rhys Davids, Buddhist Psychology, p. 50, quoting Buddhaghosa,&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Why, bhikkhus, do ye aay sankhara's ? Because they compose what is compound (sankhdtam)."&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Vinnmassa nirodhena ; see the conclusion, of the Kevaddha Suttanta, Dialogues, i 284, "when intellection ceases."&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>Sanskri akandhas. Neither this term nor the samkharas occurs in the Upanislads. Another term, upadhi, " substrate," has almost the same meaning. Cp. sabba-samkhara-samatho sabbiipadhi-paiinissago, in Mahdvagga, i. 5, 2, Vinjya Texts, [Skt.] xiii. 85 ; Samyuita Nikaya, i. p. 136. In Anguttara A., i. p. 49, Wanderers are said to adopt the homeless life to rid themselves of the upadhis.&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-3">
+<p>Milinda-Panha, ed. Trenckner (1880) ; tr. Rhys Davids, [Skt.] xxxv., xxxvi.&#160;<a class="footnote-backref" href="#fnref:p39-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-4">
+<p>[Skt.] XXIV. 40 fF.&#160;<a class="footnote-backref" href="#fnref:p39-4" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Samyutta Nihaya, i. p. 135 ; tr. Mrs Rhys Davids, Book of the Kindred Sayings, i. 170.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>Cp. the Analysis of the Human Mind, by James Mill (182£j» ; and J. S. Mill's Examination of Hamilton's Philosophy (1865).&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-3">
+<p>Cp. Samyutta Nihaya, ii. p. 96, and Warren's Buddhism in Translations (1896), p. 151.&#160;<a class="footnote-backref" href="#fnref:p40-3" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>there is no hold for anger, any more than there is for a grain of mustard-seed on the point of an awl, or for a painting in the sky." *&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Warren, Buddhism in Translations, p. 150. ^ Cp. the Sabb^ava Sutta, Majjhima Nikdya, i. p. 8 ; tr. Rhys Davids, Buddhist Suttas, [Skt.] xi. 299.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>The Pali attan is the equivalent of the Sanskrit atman.&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-4">
+<p>Cp. Mahaparinibbana-Suttanta, [Skt.] ii. 84. In later lists, Sangiti Suttanta and Dasuttara Suttanta, Digha Nikdya, iii. pp. 243, 251, 290-1, dukkha-sanna is inserted between. ^ Visuddhi Magga, Warren, Buddhism in TTomslations, p» 169.&#160;<a class="footnote-backref" href="#fnref:p41-4" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>M'Crindle, Ancient India as described by Megasthenes and Arriau (1877), p. 101.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>Cp. the group of discourses in Dialogues, ii., beginning with the Janavaaabha Suttanta, and the comments of Prof. Rhys Davids.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-3">
+<p>Cp. ante, p. 10.&#160;<a class="footnote-backref" href="#fnref:p42-3" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-4">
+<p>Tevijja Suttanta, Dialogues, i. 302.&#160;<a class="footnote-backref" href="#fnref:p42-4" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Mahdvagga, i. 5, Vinaya Texts, la SEE, xiii. 84.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>See the Kevaddha Suttanta, Dialogues, i. 280 ff.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-3">
+<p>Brahmajala Sutta, Dialogue, i. 30 ; Patika Suttanta, Digha Nikaya, iii. p. 28.&#160;<a class="footnote-backref" href="#fnref:p43-3" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-4">
+<p>Dialogues, i. 31 ; cp. Agganna Suttanta, in Digha Nikaya, iii. p. 84.&#160;<a class="footnote-backref" href="#fnref:p43-4" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-5">
+<p>Vol. vi., tr. Cowell and Rouse, p. 108 ff.&#160;<a class="footnote-backref" href="#fnref:p43-5" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>The Tathagata. ^ Mahdvagga, i. 6, 46, Vinaya Texts, in [Skt.] xiii. 101 ; Samanuapliala Sutta, [Skt.] 97, Dialogues, i. 93.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Brahmajdla Sutta, iii. [Skt.] 73, Dialogues, i. 54. ^ Cp. Dialogues, i. 187.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>Buddha, his Life, etc. (1882), p. 275.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>Majjhima Nikaya, i. p. 427.&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>Samyutta Nikaya, iv. p. 374 ; Oldenberg, Buddha, p. 279.&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-5">
+<p>The whole paragraphs are repeated in a conversation with a Wanderer named Vaccha (Majjhima Nikaya, i. p. 487). Cp. Sariputta's rebuke to Yamaka for holding the heretical view that a monk in whom ain was ended would be " cut off," the doctrine of the Annihilationists (Samyutta Nikaya, iii. p. 109 ; Oldenberg, Buddha, pp. 279, 281).&#160;<a class="footnote-backref" href="#fnref:p45-5" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Dialogues, ii. 153.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>" Questions of Milinda," in SEE, xxxv. p. 144, cp. p. 246.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-3">
+<p>Cp. Dialogues, ii. 171.&#160;<a class="footnote-backref" href="#fnref:p46-3" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-4">
+<p>The Pali amata, though identical with the Sanskrit amrta, is used in a quite different sense, and does not mean " immortal," i.e. undying.&#160;<a class="footnote-backref" href="#fnref:p46-4" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Mahdvamsa, xvii. 3, tr. Geiger. ^ The simultaneous issue of streams of water and fire from different parts of his person, as it sat in the air, with the manifestation of the Six Colours. Op. Samanta Pasadika in Oldenberg's Vinaya Piialca, iii. p. 332; and for a late version, Bigandet's Legend of Gaudama (1866), p. 207. ^ Samyutta Nikaya, iii. p. 25 ; tr. Warren, Buddhism in Translations, p. 161. Cp. Poussin in [Skt.] (1901), p. 308 ; Hardy, ibid., p. 573 ; Poussin, Bouddhisme (1909), p. 83. Five Supports. Prof. Rhys Davids prefers the rendering&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Cp. Poussin, The Way to Nirvana (1917), p. 133 f.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>Thus, Dialogues, i. 91, ii. 98, "The brother named Salha has died at Nadika, where has he been reborn, and what is his destiny ? " Note the formula at the end of a Jataka tale, passim, where the Buddha " makes the connexion" and identifies the characters, winding up with himself.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>Dhammapada, 419.&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-4">
+<p>Mahd-Niddna-Suttanta, [Skt.] 21, Dialogues, ii. 60. ^ Cp. Warren, Buddhism in Translations, p. 207.&#160;<a class="footnote-backref" href="#fnref:p48-4" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Warren, iSirf., 239. Cp. Buddhaghosa on " Consciousness,'' quoted by Rhys Davids, Dialogues, i. 87.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Op. Warren, ibid. p. 250 : " Not a single element of being passes over from a previous existence into the present existence, nor hence into the next existence." Dahlke, Buddhism and Science (1913), p. 63, identifies Conscious-</p>
+<p>ness with Earma, and argues that the passing over ensues on the instant, immediately, not in space or time (p. 65). Windisch, Buddha's Geburt (1908), p. 39, recognises that the passage involves the doctrine that the vinndna enters the mother's womb from the outside. Cp. Oldenberg, Buddha^ (1897), pp. 259-261. In Mahdvagga, vi. 31, 9, Vinaya Texts, in [Skt.] xvii. 114, Qotama applies the term apagabhha, "irresolute," in punning fashion to denote one who is not liable to be reborn in a gabbha (womb) : " He who has freed himself from the necessity of returning in future into a mother's womb." Contrast the refutation of this view held by Sati, a fisherman's son who had joined the Order {Ma^jhima Nikaya, i. 256 ff.).&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>"Sato sampajano," Sampasadanvya Suttanta, [Skt.] 5, Digha Nika/ya, iii. p. 103 ; Sangitd Suttanta, ibid., p. 231.&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Mahapadana Suttanta, Dialogues, ii. 8. Majjhima Nikdya, iii. p. 119, "Sato sampajano Bodisatto Tusita kaya cavitva matu kuccMm okkami"; cp. Dialogues, ii. 116. A slightly different formula occurs in the Nidanakatha, Jataha, i. 50, "... cavitva Maha-Mayaya deviya kucchismini patisandhim ganhi."&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>See the Preface by Prof. Rhys Davids to Dialogues, i.&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>Prof Berriedale Keith, in the Mythology of All Races, vi. 187 ff., seems needlessly sceptical ; and his attempt to dismiss the historical Bodhi tree at Gaya as a mythical "tree of life," cannot be pronounced successful. Op. Winternitz, Gesch, der Ind. Lit. ii. (1), 1913, p. 12. cal theory was totally different. Like the teachers of the&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Kevaddha Suttanta, Dialogues, i. 277. These powers are "non-noble" compared with the " noble " powers taught by the Buddha, Sampasadaniya Suttanta, [Skt.] 18, Digha Nikdya, iii. p. 112. ^ Cp. the frequently recurring formula, Dialogues, i. 67.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>Vinaya Texts, in SEE, xiii. 92.&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-3">
+<p>The name is derived from his title of Jina or "Conqueror." As belonging to the Nata clan he is sometimes called in Buddhist texts Nataputta (Nata-son), just as Gotama is designated Sakya-putta (Sakya-son); cp. Dialogues, i. 74.&#160;<a class="footnote-backref" href="#fnref:p51-3" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>Cp. Lect. IV., p. 204.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>Cp. Jacobi, Jaina Sutras, in [Skt.] xxii., introd. p. xix.&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-3">
+<p>The ceremonial of the present day is of the type common in Hindu worship, including washing and redecoration of the idols. Hymns are sung in their praise, violations of ascetic duty are confessed, prayers are offered for forgiveness, and vows of steadfastness are renewed. Cp. Mrs Stevenson, The Remi of Jainism, (1915), p. 255 ff.&#160;<a class="footnote-backref" href="#fnref:p52-3" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-4">
+<p>The whole question of the relations of Buddhism and Jainism is involved in the difficulty of determining the stages of their rivalry or interaction on a definite historical basis. The reduction of the Jain books into their present literary form is probably later than that of the Pali Pitakas.&#160;<a class="footnote-backref" href="#fnref:p52-4" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-5">
+<p>Compare the elevation of the Purusha in the Yoga school above the plurality of the Sankhyan souls, Lect. IV., p. 214.&#160;<a class="footnote-backref" href="#fnref:p52-5" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-6">
+<p>Sutra-kriti,nga, Jaina, Sutras, in [Skt.] ilv. 244.&#160;<a class="footnote-backref" href="#fnref:p52-6" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>But later developments admitted a Jina-pati, a Supreme Creator ; see Inscriptions of the Dekhan, Jnrfwim Antiqtiary, vii. 106,1. 51, "the maker of the first creation." ^ See the long string of epithets in " Lives of the Jinas," Jaina Sfitraa, in [Skt.] xxii. 224.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>Cp. below, Lect. III., p. 244 f.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>[Skt.] xxii. 195.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>Mahdvagga, i. 11, 1, in SEE, xiii. 112.&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-3">
+<p>Cp. Mahmiagga, i. 1, 7 ; 11, 2, in [Skt.] xiii. 78, 113. Later legend elaborated the early hints in the Padhana Sutta, Sutta Nipata, in SEE, X. (ii.) 69, and the monograph of Windisch, Mara and Buddha (1895). See the Nidana Katha, tr. Ehys Davids, Buddhist Birth-Stories, i. (1880), 96 ff. Prof. Berriedale Keith, Mythology of All Nations, vi. 197, dismisses the moral significance of the conception in favour of " the obvious conclusion that the conflict with Mara represents a nature-myth " !&#160;<a class="footnote-backref" href="#fnref:p54-3" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Cp. Buddhist Birth-Stories, i. 13. Dipankara is entitled Jina and lohmayaka, "lord (leader) of the world." Buddhavamsa, [Skt.] vv. 35, 41.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 115 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>Udana, viii. 3, [Skt.] p. 80.&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 116 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>The Dhamma-GhaJckhu, cp. ante, p. 21. ^ Dialogues, ii. 171.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 117 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>Aggafina Suttanta, in Dlgha Nihaya, iii. p. 84.&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 118 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-3">
+<p>Brahma is apparently used here in the sense of excellence or perfection, cp. dhamvma-chdkha and brahma-chakha. ^ Cp. the dharma-kdya of Vishnu, Vishnu-Smiiti (in [Skt.] vii.), i. 54.&#160;<a class="footnote-backref" href="#fnref:p56-3" title="Jump back to footnote 119 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Bham/mdbhiitd, as though the Dhamma were successively incarnated in them. See Mrs Ehys Davids, Psalms of the Early Buddhists, ii., The Brethren (1913), p. 236.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 120 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>Translated by She Zan Aung and Mrs Rhys Davids, under the title Points of Controversy, or Subjects of Discourse (1915). Op. below, p. 56.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 121 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-3">
+<p>Book vi., 1-6, pp. 185-192.&#160;<a class="footnote-backref" href="#fnref:p57-3" title="Jump back to footnote 122 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-4">
+<p>Cp. Muir, Sanskrit Texts, iii. (2nd ed. 1868), 79.&#160;<a class="footnote-backref" href="#fnref:p57-4" title="Jump back to footnote 123 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Milinda-Panha, p. 73, [Skt.] xxxv. 114.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 124 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>So the Sanskrit ; Pali Mahd-Purisa, literally " Great Man." ^ Dialogues, i. 110.&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 125 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-3">
+<p>Cp. Sela Sutta, in Sutta Nipata, [Skt.] x. (ii.) 100 ; Majjhima Nikm ii. 134. ^ Cp. Dialogues, i. 146, 153 ; Majjhima N., ii. 165, 167 ; Aiiguttara 1 i. 163, 166 ; Nalaka Sutta, in Sutta Nipata, ver. 690, [Skt.] x. (ii.) IS Cp. four conditions entitling Maha-Pwisa to be described as of suprei intelligence, A-Aguttara N., ii. 35. the visible scene, moon and sun, Indra and Agni, air, sky, earth. Here is the first expression of the idea that creation is the self-&#160;<a class="footnote-backref" href="#fnref:p58-3" title="Jump back to footnote 126 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Sumangala Vildsim, i. 248.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 127 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>See the famous Purusha-Siikta, Rig Veda, x. 90.&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 128 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Op. Atharva Veda, lix. 6 ; x. 2.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 129 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>Op. gatap. Brdhmana, x. 6, 3, in [Skt.] xliii. 400, and Chhmdog. Upanishad, iii. 14, [Skt.] i. 48.&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 130 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-3">
+<p>Sometimes in the shape of a thumb.&#160;<a class="footnote-backref" href="#fnref:p60-3" title="Jump back to footnote 131 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-4">
+<p>Cp. Bnhad. Up., ii. 1, 1-20, and 3, 6 ; with the parallel in KaushltaU Up., iv. 3 flf., [Skt.] XV. 100, and i. 302. gvet. Up., ibid., xv. p. 248.&#160;<a class="footnote-backref" href="#fnref:p60-4" title="Jump back to footnote 132 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-5">
+<p>Katha Up., iii. 11, iv. 13, vi. 8 : [Skt.] xv. 13, 16, 22.&#160;<a class="footnote-backref" href="#fnref:p60-5" title="Jump back to footnote 133 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-6">
+<p>gvet. Up., iii. 8 : [Skt.] xv. 245.&#160;<a class="footnote-backref" href="#fnref:p60-6" title="Jump back to footnote 134 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-7">
+<p>OhMndog. Up., i. 6, 6 : [Skt.] i, 13.&#160;<a class="footnote-backref" href="#fnref:p60-7" title="Jump back to footnote 135 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-8">
+<p>Cp. Lect. v., p. 265.&#160;<a class="footnote-backref" href="#fnref:p60-8" title="Jump back to footnote 136 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-9">
+<p>Cp. xii. 3, 4, 1, and xiii. 6, 1, 1 : [Skt.] xliv. 172, 403.&#160;<a class="footnote-backref" href="#fnref:p60-9" title="Jump back to footnote 137 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>Cp. Lect. v., p. 264 ff. ' xii., cantos 339, 340. ' xii. 339.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 138 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>xii. 340, 100. ^iva is not here mentioned. But Rudra (Qiva) is described as Purusha in a verse from B.V., i. 90, in the &lt;^vet. Up., iii. 14, [Skt.] XV. 247. Cp. Lect. V., p. 230. As Uttama Purusha or Purushottama the identification with Vishnu becomes especially frequent in later literature, e.g. Bhagavad-Gitd, viii. 22 (Vishnu-Knshna) ; cp. the passage from the Vana Par van, Mahabh., iii. 12, 11 ff., quoted by Muir, Sanskrit Texts, iv. 251 (Krishna); Vishnu-Smviti, i. 51, 58 (Narayana- Vishnu), [Skt.] vii. 9, 11 ; Ecmdyana, vL 102. ^ Mahabh., xii., canto 344.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 139 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-3">
+<p>Lakkhana Suttanta, in Digha Nikaya, iii. 142.&#160;<a class="footnote-backref" href="#fnref:p61-3" title="Jump back to footnote 140 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-4">
+<p>i. 7. 8 i. 16. » i. 28.&#160;<a class="footnote-backref" href="#fnref:p61-4" title="Jump back to footnote 141 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>ii. 19.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 142 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Nardyandtmabhma, quoted by Senart, La Legende du Buddha (1875), p. 148.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 143 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-3">
+<p>The late Maitrdyana-Brdhmana- Upanishad enumerates sixteen chaJcrava/rtin sovereigns. For the Buddhist ideal, see the Maha-Sitdassana-Suttanta in Dialogues, ii. 199.&#160;<a class="footnote-backref" href="#fnref:p62-3" title="Jump back to footnote 144 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-4">
+<p>Cp. Cunningham, The Stupa of Bharhut (18'79), p. 112. Statues and images were of later development under Greek influence ; Foucher, L'Art Grico-Bouddhique du Gandhara (1905-1914), and The Beginningt of Buddhist Art, tr. L. A. Thomas and F. W. Thomas (1917), « The Greek Origin of the Image of Buddha," p. 111. The pada continued to be employed along with complete figures, cp. Burgess, Notes on the Amardvati Stupa (1882), p. 40, Nos. 201 and 204. The Mahd-Purusha conception does not seem to have affected speculation concerning the founder of the Jains.&#160;<a class="footnote-backref" href="#fnref:p62-4" title="Jump back to footnote 145 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="table-of-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TABLE OF CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TABLE OF CONTENTS
+</div>
+</div>
+</a>
+<a href="lecture-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. LECTURE II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. LECTURE II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

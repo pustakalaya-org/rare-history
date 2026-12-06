@@ -1,0 +1,744 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-cu31924022949212-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Local government in ancient India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="local-government-in-ancient-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+LOCAL GOVERNMENT IN ANCIENT INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="author-s-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTHOR'S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>One of the characteristic features of ancient Hindu</p>
+<p>Associated civilization is the marked development of associated Ancient</p>
+<p>That development was achieved life it exhibits. varying degrees in the different spheres of life. find it in those of religion, learning, poHtics, civics, and</p>
+<p>In all these spheres organizations grew economics. up on what may be regarded as a democratic or popular basis fulfil the ends of national life.</p>
+<p>of Hindu proper presentation culture all its aspects and phases should take into account these developments the associated the diverse life, many democratic manifestations the principle</p>
+<p>In the present work which that culture represents.</p>
+<p>Local government an attempt will be made to trace one particular line one of its of that development, to dwell upon the workings of</p>
+<p>^.spects. the democratic principle in one particular sphere. The subject of Local Self-Government in ancient</p>
+<p>The subject India has both historical and practical interest. We historical and practical owe larsfelv to her elaborate system of local governinterest. ment the preservation of the integrity, independence, and individuality of Hindu culture, despite the worldmovements shaking and catastrophic political culture was frequently exposed in the which that course of her history. That provided a sort of Noah's The local bodies unark in which were safely protected the vital elements aflfected by</p>
+<p>Hindu overwhelming political the against civilization revolutions political deluges that swept over the country from have helped to presi^rve</p>
+<p>As Sir George Birdwood has time to time.</p>
+<p>truly the culture</p>
+<p>\: 'India has undergone more religious and remarked of the race. Views of revolutions than any other country in the political Birdwood world but the village communities remain full municipal vigour all over the peninsula.</p>
+<p>Scythian,</p>
+<p>Greek, Saracen, Afghan, Mongol, and Maratha have come down mountains, and from</p>
+<p>Portuguese, its</p>
+<p>French, and Dane up out of</p>
+<p>Dutch,</p>
+<p>English, its and set up successive dominations seas, their but the land the religious trades-union villages have remained as little affected by their coming and going as a rock by the rising and falling of the tide '.^</p>
+<p>This is indeed an echo of an earlier utterance of</p>
+<p>' The</p>
+<p>Charles</p>
+<p>Metcalfe communities</p>
+<p>Sir village and of republics, having nearly everything they Metcalfe.</p>
+<p>are little can want within themselves, and almost independent</p>
+<p>They seem to of any foreign last where relations.</p>
+<p>nothing else</p>
+<p>Dynasty after dynasty tumbles lasts.</p>
+<p>down;</p>
+<p>revolution succeeds to revolution;</p>
+<p>. but the village community remains the same.</p>
+<p>This<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">1</a></sup> union of the village communities, each one forming a separate little</p>
+<p>I conceive, constate in itself, has, tributed more than any other cause to the preservation of the peoples of India, through all the revolutions and changes which they have suffered, and in a happiness, and high degree conducive their the enjoyment of a great portion of freedom and independence '} The and that</p>
+<p>India presents the rare fact</p>
+<p>Relations remarkable phenomenon of the state and the society co-existing apart from, and in some degree of indesociety in distinct and pendence of each separate other, india. units or entities, as independent centres of national^ popular, and life and</p>
+<p>Both collective activity. them were independent organisms with distinct and structures and functions of their own well-defined</p>
+<p>The and laws of growth and evolution.</p>
+<p>limits of defined and state-interference were accordingly encroach upon the sphere of the fixed as not activities of the organization.</p>
+<p>policy social non-interference was recognized as the ideal policy state, the functions of which were ordinarily of the irreducible minimum ',</p>
+<p>' the the restricted viz. protection of life and property and realization of the revenue for the proper execution of that duty. There was a well-understood delimitation of the respective of Commons,<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">2</a></sup> boundaries ofthe political and the social organization, both of which were for the co-operating agencies promotion of the common weal.</p>
+<p>This peculiar and predominant and mediaeval tendency ancient in marked that of Indian contrast with politics European or Western the generally.</p>
+<p>politics West the predominant tendency has been towards Contrasted interference and progressive extension of state in the West state control so as to bring within all the its limits main departments of social life and national activity until the ideal is attained of a complete nationalization or socialization of all the means and processes of life</p>
+<p>The state, beginning as an agent of society, itself. becomes its master and representative society merged which the state surrenders its functions, dropping</p>
+<p>Thus independent its life. the West the king or the repository of the sovereign power is the head of the state as well as of society, including even the church in some cases.</p>
+<p>In ancient India the king was head of the state, but not of the</p>
+<p>He had a place in the social hierarchy, but society.</p>
+<p>As the symbol of the it was not the highest place.</p>
+<p>appeared the people remote state like abstraction with no direct touch with their daily life, which was governed by the social organization. The points of contact between the state and the ordinary interests of the daily life of the people were indeed very few.</p>
+<p>bringing out contrast between the this ten-</p>
+<p>Local dencies of Indian and Western politics and political in^tfe^Wes"</p>
+<p>i? modem thought it is not meant that Western administrations times a leave no room for lodal self-government or have no creation of place for the autonomous local and municipal bodies, go^vemment The assumption indeed goes against the very nature</p>
+<p>For of things.</p>
+<p>physically impossible minister properly the manifold interests of civilized life in the comparatively larger states of the modern</p>
+<p>Indeed, if we world from one central government. consider the most progressive countries of the West, such as the United Kingdom, Germany, France, or</p>
+<p>States, we the</p>
+<p>United that by far the shall find is now that which largest part of their government is not carried on in the capital cities by the dignified departments of state under the control of the Central National Assembly or Parliament, but that which being administered locally in village, or parish, or commune, in municipality, or county, or district, under the control and in the interests of the local people</p>
+<p>In England, for instance, the in these limited areas. aggregate of parish councils, district councils, borough councils, and county councils happens to be, in magnitude or volume of business, greater than all the Government Departments put together.</p>
+<p>In these local bodies between them advanced countries the spend more money, undertake more enterprises, employ more legislate more officials, and extensively than granting the government.^</p>
+<p>But, all central is evident that these organizations of local this, government are mostly the creation of the central</p>
+<p>; that these local bodies owe their present government form and constitution to a process of decentralization, delegation, or devolution of powers determined by that they are thus in the the national legislature;</p>
+<p>ultimate analysis but wheels of a common machine, plant, and are not by any means parts of a single devoid of any statutory</p>
+<p>' extra-legal and not associations, 'extra-legal'</p>
+<p>the eye the and, law, warrant, therefore, in its possessed of no authority whatsoever.^ character.</p>
+<p>self-government The ancient respect local Indian however, we veloped that the</p>
+<p>India, shall find institutions have had</p>
+<p>Indian institutions are practically sui generis, repremostly a senting a type which may be sharply distinguished diflferent origin, represented by from the type the corresponding</p>
+<p>The fundamental institutions rriodern polity.</p>
+<p>difference is that while, in the latter case, the state, developed and completely fully constituted body, consciously creates autonomous centres within</p>
+<p>^ See</p>
+<p>Webb's</p>
+<p>Dr. John</p>
+<p>Sidney</p>
+<p>Preface</p>
+<p>Matthai's</p>
+<p>Village</p>
+<p>Government in British India, a work to which I owe some valuable suggestions.</p>
+<p>It should be borne in mind that in the body of the text reference is made only to modern conditions as they exist in England and</p>
+<p>Of course, the writer is aware that in other countries of the West.</p>
+<p>many respects there is a remarkable approximation between early and mediaeval conditions of local government in England and those prevailing in ancient India. itself by its own and devolution delimitation functions, in the former the communal and became institutions, guilds, and local bodies have an independent origin the state and growth out of fluid and inchoate conditions of certain</p>
+<p>When the state comes life and organization.</p>
+<p>agreements. tribal or be upon supervene superimposed these, treat with them more or less on terms of has equality and recognize their pre-existing rights by conventions and agreements which operate as charters</p>
+<p>Thus the varied regulating their mutual relations. interests of the communal life, such as administrative, judicial, civic, commercial, or industrial, are assured by the voluntary co-operation of independent and integral units of a common body politic. The foregoing characterization of the system of The local government in ancient India and the relations</p>
+<p>^^cLat and society as indebetween obtained that state possible organizations and centres pendent national owing to life will also perhaps help us to explain and account for development the somewhat perplexing phenomenon of the rise of</p>
+<p>°^ local administration, the few empires in early Indian history administering reducing the vast and varied areas and, on two occasions, a terridifficulties tory more extensive than of governing</p>
+<p>British</p>
+<p>India, stretching a vast area.</p>
+<p>difficult even to Mysore. from Afghanistan to conceive how it was physically possible, in the absence of the modern means and facilities of communication, to control a continent from one centre in an isolated corner of India such as that at Pataliputra when the news of a disturbance beyond the north-western frontier in central Asia or Arachosia would probably take six months' time to reach the</p>
+<p>And yet the growth headquarters of government.</p>
+<p>is attested by sober of such an imperial authority is not sufficiently recognized that India history.</p>
+<p>not a land of jungles and in the olden times was land of abundant brisk wastes, but agriculture, arts and trade, numerous crafts, convenient roads and trade-routes with wells and rest-houses, shadegroves and giving regular fruit-bearing trees</p>
+<p>The Greek writers intervals, and prosperous cities. on Alexander's campaigns speak of 2,000 regular towns</p>
+<p>Panjab</p>
+<p>But the alone.</p>
+<p>these material though they go way, do not by great factors, themselves exhaust or constitute that assemblage of conditions which make the governance of empires</p>
+<p>The fact of such colossal dimensions at all feasible. is that for an adequate explanation of this puzzling phenomenon we have to look beyond the material and the objective, the physical and the natural, to and the subjective the aspects spiritual the</p>
+<p>Man's inventiveness is meant to triumph situation. over the difficulties of his natural environment. And so the natural difficulties in the way of the Mauryan empire were solved by human statesmanship, by the the application or evolution of a system of administration giving effect to an extensive decentralization and utmost latitude to the operations of local government, so that numerous autonomous centres were at work to cope with the administrative requirements of an extensive territory.</p>
+<p>This appropriate administrative machinery was not, however, be it understood, so much the creation of the new empire-builders and Asoka at least is very careful in distinguishing his innovations from his inheritances ^—as a legacy and a heritage handed down to them from older days. They formed administrative machinery, fairly adequate to in existence and its purposes, already operation, that had stood the test of centuries, the strain ministering revolutions, the political normal needs of national life in the deeper strata of society, unaffected bythe political currents that disturb the upper strata, or the changes in ruling dynasties, and all the while conserving the vital elements</p>
+<p>It was such a machinery the culture of the race. that made the way smooth for the emperors whose task was only to fight their way to the throne, win battles, maintain their power, and adapt the pre-existthe requirements ing administrative institutions of the new times with their new problems. The most brilliant of the Indian emperors can be credited with</p>
+<p>The fact of the but few administrative innovations.</p>
+<p>is that just as the aloofness of society from matter<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">3</a></sup></p>
+<p>means has been main the state the self-its preservation when the is engulfed in political state development and independent revolutions, the local government has provided, like the shell of the tortoise, a haven of peace where the national culture can draw in for its own safety when political storms burst over the land—so also does this system serve to lighten considerably the burden of a new administration, with the result that the addition of mere terri-</p>
+<p>The tory does not materially add to its difficulties. administration of the Mauryan empire was possible because it did not cherish the ambition of setting up a centralized government consciously legislating for and controlling the life of every part of that vast aimed but only system whole, elastic which were federalism confederation incorcentral government at the porated, along with the metropolis, as parts of the same system, the indigenous</p>
+<p>The essence of this imperial local administrations. system was of local autonomy thus recognition expense the the authority the central government, which was physically assert unfit itself except by its enforced affiliation to the pre-existing system of local government.^<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">4</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">5</a></sup></p>
+<p>In the same way, the existence of a system of social self-government in practical independence of the ruling powers and unaffected by the vicissitudes of fortune to which they are naturally exposed will account for the somewhat remarkable fact that, even during the period of so much unrest and unsettlement under the Muhammadan rulers, Hindu India was able to show a good record of material, mental, and</p>
+<p>Hindu India was able to live her moral progress.</p>
+<p>normal usual continue the course of her life, intellectual and spiritual progress, in her own sociothe Muhammadan had economic system in which</p>
+<p>The no place.</p>
+<p>alien kings took possession of the capital, but they had in the mere live political this The suburbs of the metropolis of India.</p>
+<p>real sense the so-called Muhammadan period of Indian often was, great individual or local independence, there could be nothing like a regulated popular government, beyond the bounds of a single city-community; because there did not exist the physical conditions for the formation and propagation of a public opinion, except among those who could be brought together discuss the same</p>
+<p>. There have been states of public matters agora. society in which even a monarchy of any great extent territorial could not subsist, but unavoidably broke up into petty principalities, either mutually independent, or held together by a loose like tie the machinery of authority was not because feudal;</p>
+<p>perfect the effect at a great distance from enough carry orders into the</p>
+<p>He depended mainly upon voluntary fidelity person of the ruler. for the obedience even of his army, nor did there exist the means of making the people pay an amount of taxes sufficient for keeping up compel obedience throughout the force necessary large territory.'</p>
+<p>history may be regarded as wrongly named, because of society</p>
+<p>Hindu to be continued period of the usual also served to preserve activity, the normal course of which was hardly interand promote rupted by the political changes of the times, which Hindu cul-</p>
+<p>The culture of</p>
+<p>^^^e nothing new to Indian history. Muhammadan invathe race kept up its uninterrupted flow, as is evident sions.</p>
+<p>from the many intellectual and religious movements, and the appearance of many great men in the realms of both thought and action which characterize the period.</p>
+<p>In the eighth century we have the great Brahman Evidence preacher and reformer Kumarila, who recalled the culture in to the simpler Vedic religious rites and cerepeople different parts of monies in the midst of the confusion and corruptions India in the pre-Mogul</p>
+<p>The ninth century</p>
+<p>^^ numerous sects.</p>
+<p>is famous for period of South another</p>
+<p>Sankaracharyya, the gift</p>
+<p>India, profound Sanskrit scholar and writer, an eloquent preacher and a great religious reformer and organizer, who throughout pursuit of his</p>
+<p>India travelled spiritual digvijaya, and imparted to Hinduism that broad philosophical basis and certain new elements which helped it to establish itself once again as the</p>
+<p>The dominant and popular religion of India.</p>
+<p>cendancy of the Rajputs then followed in the later centuries, which meant an accession of strength to</p>
+<p>Hinduism, as is evident from the multiplicity of sects and the sectarian controversies of the times, producing a crop of religious and philosophical literary works composed generally in Sanskrit, of which the most numerous were those written by the Saiva worship-</p>
+<p>The intellectual history of those pers of Kashmir.</p>
+<p>is represented by such famous names as centuries Bhavabhuti, a member of the court, first ofYasovarman of Kanauj and afterwards of Lalitaditya (a. d, 730) Magha</p>
+<p>Padmagupta</p>
+<p>800)</p>
+<p>Sri</p>
+<p>950) Harsha, the author of Naisadha</p>
+<p>(a. d. 1150), and courtier of Jayachandra</p>
+<p>Kanauj,</p>
+<p>Bhatta-Narayana (a. d. 850), of the Pala court of Bihar</p>
+<p>Rajase-</p>
+<p>(a. d. 900) of the Tomara court of Kanauj khara hoc) Jayadeva and</p>
+<p>Kashmirian the poets Somadeva, Kshemendra, and Bilhana of the twelfth</p>
+<p>; and the chronicler Kalhana, author of the century Rdjataranginl.</p>
+<p>I n the eleventh century Southern I ndia witnessed the great Lingayat revival under Basava, and</p>
+<p>Vaisnavite under the twelfth the revival Ramanuja, followed by the great Brahmana teacher</p>
+<p>Madhava</p>
+<p>Kanarese</p>
+<p>Purnaprajna, the country, who close of the same died towards the century. Later on, a fresh instance of Hindu vitality is found which the growth of the Vijayanagara empire, political and literary was at once a centre of both represented by the famous Sayanacharyya life,</p>
+<p>The same saw and period the also his school.</p>
+<p>(further south) of Vedantadesikacharyya, the birth</p>
+<p>There was renowned Vaisnavite. scholar and poet.</p>
+<p>in Northern India also a similar Vaisnavite revival due to the appearance of Ramananda and of his disciple Kabir (i 380-1420), whom both Hindus and Muhammadans equally honoured.</p>
+<p>Bengal under her Muhammadan rulers was also showing phenomenal literary and religious activity round Vaisnavism as</p>
+<p>She even won the heart of her alien its mainspring. ruler Nasir Shah (i 282-1 325), who ordered the first Bengali rendering of the Makadharaia, and is immortalized by the poet Vidyapati through his dedication to him of one of his poems.</p>
+<p>It was about this time that Kirttivasa was translating the Ramayana into Bengali and Maladhar Basu was employed by Husain Shah to translate the Bhagavata Puraiia. The same period saw Vidyapati Thakur singing the songs of Vaisnavism in Behar in the Maithili dialect</p>
+<p>; Chanin Mewar, in Bengal</p>
+<p>; and Mira Bai didas singing and environment the the until spiritual soil country were of the two ripe the birth great for religious leaders, each the founder of an independent sect of Vaisnavism, viz. Vallabha Acharyya, who has still numerous followers</p>
+<p>India, Bombay,</p>
+<p>Central and Gujarat; and</p>
+<p>Sri Chaitanya of Navadvipa Bengal (1485-1527), who was the cause of a proand found intellectual religious renaissance, the</p>
+<p>He deluged founder of a renovated Vaisnavism. the country with floods of spiritual enthusiasm that produced a bountiful crop of saints and singers and a vast and varied devotional literature.</p>
+<p>Thus the of the culture and vitality national civilization the Hindus was itself while Tamerstill asserting was harrying lane the under</p>
+<p>India the political Sultans of Delhi, and she was about to pass under Mogul monarchy.</p>
+<p>But was</p>
+<p>Bengal not merely in poetry and active for Kulluka</p>
+<p>Bhatta religion, was then writing his famous commentary on Manu and Jimutavahana his great legal work Dayabhdga, a task that was done for Behar and the West in the eleventh century by Vijnanesvara in his Mitaksara. It is indeed a remarkable fact that, under the adverse political conditions of the rule of the Sultans Hindu society evolved new means of self-protection against alien influence by means of rigorous domestic legisin some of the most important lation as embodied smriti compilations which were all produced during</p>
+<p>Thus</p>
+<p>Madhavacharyya,</p>
+<p>Visve^vara period, this</p>
+<p>Misra, Acharyya Bhatta, Chande^vara, Vachaspati</p>
+<p>Prataparudra, Raghunandana, and Ka- Chudamani, all flourished during this period and fixed malakara Hindu social and domestic manners and customs in different parts of the country by their writings.</p>
+<p>Under the Mogul Monarchy, as the literary his-</p>
+<p>' Brahmanism remarks,</p>
+<p>India aptly torian its undying remained with vitality intellectual</p>
+<p>The its own unmoved.</p>
+<p>continue course life reign of Akbar had seen an outbreak glorious its own lines, rivals that seen native genius that, in in England in Elizabethan times V for, besides the many minor men of letters, there appeared in the and Mogul two Indian literary firmament shining the stars, Surdas and Tulsidas, whose master pieces, according far behind the work of to Sir G. Grierson, are not Spenser and Shakespeare.</p>
+<p>The phase of thought and religious emotion which itself in the rapturous poetry of Jaya Deva uttered received a continued expression through the great mystics of the Middle Ages, such as Vallabha, Mira Bai, Bidyapati, and the like, and the greater poets days, such as Krsna Das and the blind of Akbar's bard</p>
+<p>Surdas,</p>
+<p>Tulsi'krit-Ramayana while constiitself the Vedas, Upanishads, and Puranas tutes of the unlettered millions of Hindustan, to whom presents their sole norm of conduct.</p>
+<p>In the reign taught by Tulsidas was of Jahanglr the religion spread throughout Ajmere and</p>
+<p>Rajputana by the disciples of Dadu, a cotton cleaner of Ahmadabad, and founder of the Dadu Panthi sect.</p>
+<p>Hindu India offers further evidence of her progress The rise of the Sikh and capacity to bring forth great men.</p>
+<p>In 1469 was born Nanak, the founder of the religion of the Sikhs, and by the time of the fifth Guru, Arjuna (1581- 1606), when the Adi Granth formed the scriptures faith had spread throughout of the people, the Sikh the J at population of the Panjab and roused the fears</p>
+<p>Frazer's Literary History of Indian p. 364. of the Mogul monarchs.</p>
+<p>Arjuna was arrested and died from torture, but the event only fired his sect. Guru Har Govind (1606-38) roused the Sikh disciples to arms against the murderers of his father and sent them forth to blackmail the local governors</p>
+<p>The ninth Guru, Teg of the Emperor Shah Jahan. Bahadur (1664-75) was cruelly tortured along with some Brahmans</p>
+<p>Delhi, which only the led national determination of the Sikhs to wage a religious war against</p>
+<p>Islam</p>
+<p>India, to overthrow the Moslem political power and found a new empire on</p>
+<p>The first step taken by the tenth Guru, ruins. its Govind Singh, was to summon the aid of the Brahmans of Benares, propitiate the goddess Durga, to whom disciples offered themselves as sacrifices, six and initiate himself and all his followers as members property of the Guru</p>
+<p>' special of the Khalsa or Thus and power most</p>
+<p>Sikh were</p>
+<p>Sikhism the vitality and remarkable examples of the continued fertility of the motherland even under the depressing conditions of an alien domination. Lastly, we have one more conspicuous example and in the growth of the Maratha power for which the powers short-sighted bigotry of Aurangzebe was responsible, points to it would appear that when the tyranny of Indeed, vitality of of Hindu Moslem rule was its worst the life India, far from being choked by the political powers, was asserting itself best and evolving out of its prolific vitality new means ofmeeting theoppression. Aurang-</p>
+<p>' the mountain rat zebe's cold contempt for Sivaji, made it possible for that chief to weld the Maratha peasantry into a powerful soldiery whom a religious fanaticism and hatred of Islam developed into power capable of exacting a tribute of one-fourth of all the revenue up to the limits of the English ditch dug factory at Surat, away to the Maratha round</p>
+<p>Calcutta defence against their raids.</p>
+<p>in mind that this Hindu is, however, to be borne political power had, like most things Hindu, a reli-</p>
+<p>The Guru of Sivaji was gious origin and mission. Ramadas, the Brahman, at whose feet he offered his wealth and kingdom, which he consented all of his Guru, whose back only receive gift deemed and servant always himself;</p>
+<p>accord-</p>
+<p>Maratha was ingly the national the redflag</p>
+<p>The other ochre-coloured cloth worn by Sannyasis.</p>
+<p>the movement was great leader the spiritual Sudra poet, Tukarama, whose asceticism and constant preaching and singing roused the slumbering spirit of the Maratha nation, and gave them a faith to live for and die for, the faith</p>
+<p>Srikrsna as the only way to</p>
+<p>Frazer has salvation.</p>
+<p>justly</p>
+<p>' The marked, potential force such religious impulse is too often lost sight of by those who judge Indian life from a Western standpoint.'</p>
+<p>The above broad and brief survey of the intellectual and spiritual progress and achievements of Thus in socicil self" Hindu India, even under the adverse conditions of government aggressively alien hope, serve rule, will, that these were ultimately due the the means establish fact of its self-had a system which organization indepreservation its own and and was pendent existence life expression.</p>
+<p>powers who impenetrable to the foreign political</p>
+<p>The were for good unable to touch evil.</p>
+<p>race was conserved and promoted of the culture machinery through the indigenous of appropriate handed down from time immemorial, institutions which embraced the manifold spheres of national life, economic and educational, social and religious. Thus the genius of the race was never in danger of being choked and stifled, for it was never in want</p>
+<p>Thus of the adequate means of its self-expression. also have Hindu culture and civilization been enabled to persist through the ages in spite of adverse political conditions, endowed with a singular capacity to survive the effects of alien rules and overcome the influence of political environment in general to which so many cultures and civilizations have succumbed</p>
+<p>Thus has Hindu India, jiwtified in human history.</p>
+<p>institutions she has evolved, been peculiar the successfully combat the otherwise enabled irresistible influences of the state or political sovereignty, irrespective of the nationality or personnel of such sovereignty for the time being.</p>
+<p>The subject of Local Self-Government in ancient Practical interest of</p>
+<p>India, besides its historical interest, is also possessed the subject.</p>
+<p>There are of an eminently practical interest.</p>
+<p>present in India two contending schools of political thought proposing two principles different Indian administrative</p>
+<p>One of these seeks to introduce ministrative reform. reforms</p>
+<p>' from above</p>
+<p>' from 'from above'</p>
+<p>' and the other self-government and 'from</p>
+<p>The truth perhaps lies in a duly combined below '. below '.</p>
+<p>application of both the principles, but, whatever may be the truth of the matter, it may, perhaps, be pertithat any form of provincial nent to point out</p>
+<p>' from central government which is organized merely it may above', however mechanically perfect to take a real root or gather to itself that will fail will be a mere vital force without which lifeless upon machine, a our development, clog national is grafted in some way or other upon the unless spontaneous groupings of the people themselves as represented by their local self-governing institutions Local bodies the and based upon these foundations natural all foundation government.</p>
+<p>After of all is the of the efficiency all, government.</p>
+<p>institutions which matters most to the major local if self-government part of the people, and, the road to that efficiency, it should certainly be applied to a sphere which directly touches the daily first interests of popular life and real welfare.</p>
+<p>its indeed, a mistaken judgement that seeks to associate self-government in India exclusively with that part of government which concerns</p>
+<p>India as a whole, for a people cannot be deemed to be essentially self-governing and enjoying the blessings of free instituif they are without the tions right of themselves administering affairs and interests, on their local which their daily well-being depends.</p>
+<p>Besides, local government itself the best school political in the villages who training for the masses living cannot take part the provincial or the central government except through their few representatives, and is also to be cherished as a school of social service and a most efificient factor of social progress. Viewed in this light, the study of the ancient Indian both the local institutions interesting will government and to the people—to the governmeiit. They debecause of their declared intention repeated in many ^^^^ for*^'* resolutions and minutes to utilize and develop such ^^ P^""'</p>
+<p>they played remnants of indigenous local government still in ancient exist in the country, and to shape the new upon the old;—to people, because of of the the their lines</p>
+<p>Such development will awaken a educative value.</p>
+<p>self-respect and a reverence for institutions national which, through the development of the appropriate social tissues, are fitted to successfully undertake the communal management of the school and the shrine, relief of sickness and sanitation and the suffering, poor relief, public works and public service, protection of life and property and settlement of disputes, integrity and and thus preserve the are able independence of the culture of the race through the vicissitudes of its political fortunes.</p>
+<p>The sphere of local government also exhibits a Their development noteworthy democratic development in ancient India. was due</p>
+<p>A study of the institutions reflecting that developmeint to the democratic will throw considerable clear light not only on our instincts of early economic history, now shrouded in obscurity, but ancient Indian also on some of the basal factors of ancient Hindu society,</p>
+<p>Respect for tradition and culture and civilization.</p>
+<p>authority and a blind faith, rather than discriminating judgement, are generally supposed to be the primary formative factors of early Hindu society, despite the many manifestations of the democratic principle such characteristically Hindu institutions as the joint family, the communal holding of land in the typical village community, and the like, as well as in the</p>
+<p>' kingless' states in ancient numerous self-governing, is attested by sober</p>
+<p>India, the existence of which history.</p>
+<p>forgotten great wherein is tod often that deal was held and communism</p>
+<p>(representing advanced socialism in solution a good deal the modern democratic age)</p>
+<p>is held ideals of socialism solution in the Indian social system.</p>
+<p>Appropriate exand communism, pression is found through various institutions which all imply strong coUectivistic or communistic sense and in the people, combined with a due intuitions restraint of that aggressive individualism and keen restraining proprietary instinct which, under the influence of the oHndi"^*^^ Roman Jurisprudence, emphasizing private property vidualism and the sacredness of creditors' rights over those of the debtors', have given, in the opinion of the most thoughtful sociologists and political philosophers, a which somewhat wrong the development of direction nations and states in Europe.</p>
+<p>civilization.</p>
+<p>It may perhaps objected that the so-called</p>
+<p>These democratic such comthe institutions, village</p>
+<p>^renot munities of ancient and mediaeval India, are merely survivals oftribal communism communism, continuations survivals tribal developing by mere aggregations and worked into</p>
+<p>To make compound forms.</p>
+<p>objection this distinctive mistake the fundamental tendencies reflected in the</p>
+<p>That history of the evolution of tribal communities. history shows that such communities may be either of the following types</p>
+<p>(a) As assemblies of elders, heads of families, &amp;c., meeting on more or less equal terms to regulate common life.</p>
+<p>{6) As units under a constituted into central single well-defined authority, generally an absolute head, such as the tribal head, patriarch, &amp;c.</p>
+<p>The first type the characteristic of so-called Aryan peoples and follows a line of evolution which in Europe developed into the democratic city-states, and the with functions further differentiation tendencies by the control of developparticularist ment of central organs and by means of segregation,</p>
+<p>; while in India the geographical as well as cultural type culminated in the democratic institutions for the expression of corporate life, rural and urban.</p>
+<p>The second type, characteristic of the so-called Semitic peoples, developed into great ancient monarchies of the East, such as the Egyptian, the Assyrian, and the Babylonian,by a mere re-duplication of similar</p>
+<p>It may also be noted in this connexion that parts. the Saracenic culture exhibits a crucial phenomenon history, because there democracy socio-political has developed out of the absolutist institutions of the second type under the equalizing and levelling influences of Islamic religion.</p>
+<p>be understood it should</p>
+<p>Finally, also that the Indian development of the local bodies really and fundamentally represents type which distinctive must not be confounded with the rudiments of tribal self-government, invariably characteristic of primitive</p>
+<p>The institutions have developed</p>
+<p>Indian societies. differentiated structures and functions of their own, while the characteristic tendency of all tribal insti-</p>
+<p>(in the intermediate folk-stage) is to resolve tutions mass of which they the out into original arise. Hence the councils of chieftains and elders in tribal communities, which are the repositories tribal from customs, derive authority the their direct represented per primary bodies which capita are only and not by classes as in the Indian assemblies and unions.</p>
+<p>guard should therefore ourselves against objections, and misthese preliminary prejudices, conceptions to which we are in studying the liable local institutions of India by a reference to ancient the history of tribal evolution and the fundamental in the types of tribal distinction exhibited therein culture-systems and institutions.</p>
+<p>The sources study are this twofold, viz. Difficulties of dealing</p>
+<p>Literary and with the</p>
+<p>Epigraphic.</p>
+<p>dealing with the evidence.</p>
+<p><em>Scan pages 27–51 of the <a href="https://archive.org/details/cu31924022949212">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p28-1">
+<p>Industrial Arts of India, p. 320.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Rep.</p>
+<p>Select Comm.</p>
+<p>of House</p>
+<p>1832,</p>
+<p>vol.</p>
+<p>Ill,</p>
+<p>app. 84, p. 331.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>See Rock Edict</p>
+<p>VIII, Kalinga R.E.</p>
+<p>III, VI,</p>
+<p>P.E..IV,&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>The absence of proper physical facilities, factors, or conditions is perhaps one of the reasons why empires in ancient India have been so few and short-lived. The following observations of J. S. Mill [^Representative Government, p. 4] are very interesting and appropriate&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>In the ancient world, though there might be, and on the point&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
