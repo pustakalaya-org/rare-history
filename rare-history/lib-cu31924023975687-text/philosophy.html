@@ -1,0 +1,818 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-cu31924023975687-text/philosophy.html">
+<link rel="prev" href="the-puranas.html">
+<link rel="next" href="i-medicine.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>21. Philosophy - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#211-philosophy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+21. Philosophy
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu superiority (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-superiority-an-attempt.html" class="md-nav__link">
+<span class="md-ellipsis">
+Hindu Superiority: An Attempt
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="constitution.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Constitution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-antiquity.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. I.— Antiquity
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-government.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. II.— Government
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-social-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. III.— Social System
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-character.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. IV.— Character
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-chivalry.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. V.— Chivalry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-patriotism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VI.— Patriotism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-valour.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VII.— Valour
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-the-position-of-women.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. VIII.— The Position of Women
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-foreign-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. IX— Foreign Relations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-cause-of-india-s-fall.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. X— Cause of India's Fall
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-colonization-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Hindu Colonization of the World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-the-vedic-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. I.— The Vedic Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. II.— Poetry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-epic-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. III.— Epic Poetry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. IV.— Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lyric-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Lyric Poetry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ethico-didactic-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Ethico-Didactic Poetry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-puranas.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. The Puranas
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+21. Philosophy
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="philosophy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+21. Philosophy
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211-philosophy" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 Philosophy
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="i-medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. I.— Medicine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-mathematics.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. II.— Mathematics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. III.— Astronomy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-military-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. II.— Military Science
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="music.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Music
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-sciences.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Other Sciences
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-architecture-and-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. I.— Architecture and Sculpture
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-weaving.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. II.— Weaving
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-other-arts.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. III.— Other Arts
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-commerce.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. I.— Commerce
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-wealth.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. II.— Wealth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Religion
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211-philosophy" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 Philosophy
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-21-philosophy">Chapter 21: Philosophy<a class="headerlink" href="#chapter-21-philosophy" title="Permanent link">&para;</a></h1>
+<h2 id="211-philosophy">21.1 Philosophy<a class="headerlink" href="#211-philosophy" title="Permanent link">&para;</a></h2>
+<p>PHILOSOPHY.</p>
+<p>How charming is divine philosophy,</p>
+<p>Not harsh and crabbed, as dull fools suppose</p>
+<p>But musical as Apollo's flute,</p>
+<p>And a perpetual feast of nectar'd sweets</p>
+<p>Where no crude surfeit reigns.</p>
+<p>—Milton : Comus. Philosophy is the real ruler of the globe : it lays down principles which guide the world. Philosophy shows how a transcendent genius exacts homage consciously or unconsciously from lower intellects. It is philosophy that blows the trumpet blast, and it is philosophy that blunts the edge of the sword. Philosophy reigns supreme, undisputed and absolute. It conquers the conqueror and subdues the subduer.</p>
+<p>If it is true that a great nation alone can produce great philosophers or complete systems of philosophy, the ancient Indians may, without hesitation, be pronounced to have been the greatest nation, ancient or modern. "Philosophers," says Professor Max Muller, "arise after the security of a State has been established, after wealth has been acquired and accumulated in certain families, after schools and universities have been founded and taste created for those literary pursuits which even in the most advanced state of civilization must necessarily be confined to but a small portion of an ever-toiling community."^</p>
+<p>To what high pinnacle of civilization, then, must the ancient Indians have reached, for, says Professor Max</p>
+<p>^Ancient Sanskrit Literature, pp. 564, 65. 276 HINDU SUPERIORITY. MuUer further on that " the Hindus were a nation o£ philosophers."^</p>
+<p>The philosophy of the Hindus is another proof of their superiority in civilization and intellect to the moderns as well as the ancients. Manning says : " The Hindus had the widest range of mind of which man is capable."^</p>
+<p>Schlegel speaks of the noble, clear and severely grand accents of Indian thought and says : " Even the loftiest philosophy of the Europeans, the idealism of reason, as is set forth by Greek philosophers, appears in comparison with the abundant light and vigour of Oriental idealism like a feeble promethean spark in the full flood of heavenly glory of the noonday sun — faltering and feeble and ever ready to be extinguished."^</p>
+<p>Professor Weber, speaking of Hindu philosophy, says : " It is in this field and that of grammar that the Indian mind attained the highest pitch of its marvellous fertility."* " The Hindus," says Max MuUer, " were a people remarkably gifted for philosophical abstraction."" Pchlegel says : " India is preeminently distinguished for the many traits of original grandeur of thought and of the wonderful remains of immediate knowledge."**</p>
+<p>Like all other things in India, the Hindu philosophy, too, is on a gigantic scale. Every shade of opinion, every mode of thought, every school of philosophy has found its expression in. the philosophical writings of the Hindus and received its full development. Sir W. Hunter says : " The<sup id="fnref:p318-1"><a class="footnote-ref" href="#fn:p318-1">1</a></sup></p>
+<p>PHILOSOPHY. 277 problems of thought and being of mind and matter and soul apart from both, of the origin of evil, of the sommum honum of life, of necessity and freewill, and of the relations of the creator to the creature, and the intellectual problems, such as the compatibility of evil with the goodness of God and the unequal distribution of happiness and misery in thislife,are endlessly discussed. Brahmin Philosophy exhausted the possible solutions of these difficulties and of most of the other great problems which have since perplexed Greeks, Romans, MediaBval schoolmen and modern men of science."^</p>
+<p>Speaking of the comprehensiveness of Hindu philosophy,/Dr. Alexander Duff is reported to have said, in a speech (feliv6red'in Scotland, that " Hindu philosophy/ was so comprehensive that counterparts of all systems of European philosophy weraJa-be-JeH-ttd-in-it."""</p>
+<p>Professor Goldstlicker^ finds in the Upanishads "the germs of all the philosophi^. Count Bjornstjerna says " In a metapKysical pointof view w^e find among the Hindus all the fundamental ideas of those vast systems which, regarded merely as the offspring of phantasy, nevertheless inspire admiration on account of the boldness of flight and of the faculty of human mind to elevate itself to such remote ethereal regions. We find among them all the principles of Pantheism, Spinozism and Hegehanism, of God as being one with the universe; of the eternal spirit descended on earth in the whole spiritual life of mankind ; of the return of the emanative sparks after death to their divine origin ; of the uninnothing else but a transition between different modes of existence. All this we find again among the philosophers of the Hindus exhibited as clearly as by our modern philosophers more than three thousand years since." ^</p>
+<p>Even with the limited knowledge of Hindu philosophy and science that could be obtained at the time, Sir William Jones could say: "I can venture to aflSrm without meaning to pluck a leaf from the neverfading laurels of our immortal Newton, that the whole of his theology, and part of his philosophy, may be found in the Vedas, and even in the works of the Sufis. The most subtle spirit which he suspected to pervade natural bodies, and lying concealed in them, to cause attraction and repulsion, the emission, reflection and refraction of light, electricity, califaction, sensation and muscular motion, is described by the Hindus as a fifth element, endued with those very powers."</p>
+<p>Mrs. Besant says : " Indian psychology is far more perfect a science than European psychology."^</p>
+<p>PHILOSOPHY. 279</p>
+<p>As Professor Max Muller has obser%'ed, " the Hindus talk philosophy in the streets," and to this reason is due the thoroughly practical character o£ their philosophy. " In this respect," says Bjornstjerna, "the Hindus were far in advance of the philosophers of Greece and Rome, who considered the immortality of the soul as problematical."^ " Socrates and Plato with all their longings could only feel assured that the soul had more of immortality than aught else."^ In India, however, the doctrine has not been accepted in theory only, it moulds the conduct of the whole nation. This is true of philosophy. And it is due to its practical character that Hindu philosophy has extended its sway over so wide an area of the globe. Hindu philosophy even now holds undisputed sway over the minds of nearly half the inhabitants of the world, whilst its partial influence is no doubt universal.</p>
+<p>In ancient times people came to India from distant lands to acquire learning and gain wisdom, and Hindu philosophy thus worked silently for centuries. That the Egyptians derived their religion, mythology and philosophy from the Hindus has been clearly established by Count Bjornstjerna ; and that the Greek philosophy, too, was indebted almost wholly to the Hindu philosophy for its cardinal doctrines has also been shown by eminent Orientalists. The resemblance between the Hindu and the Greek philosophy is too close to be accidentnl. The Hindus, being far more advanced, must be the teachers, and the Greeks, the disciples. Mr. Colebrooke, the eminent antiquarian, decides in favour of Hindu originality and says : " The Hindus were, in this respect, the teachers and not the learners."^ iTlieogony of the Hindus, p. 27.</p>
+<p>^Fhmdo, Taylor's translation. IV, p. 324.</p>
+<p>sTransactions of the R. A.S., Vol. I, p. 579. 280</p>
+<p>A Frenchman observes that "the traces of Hindu philosophy which appear at each step in the doctrines professed by the illustrious men of Greece abundantly prove that it was from the East came their science, and that many of them no doubt drank deeply at the principal fountain." The ^reat Greek philosopher, Pythagoras, came to India to learn philosophy, and here imbibed the doctrine of the transmigration of soul propounded by the Hindu sages. Dr. Enfield says: "We find that it (India) was visited for the purpose of acquiring knowledge by Pythagoras, Anaxarchus, Pyrrho, and others who after-guards became eminent philosophers in Greece.'"</p>
+<p>Discussing the question as to what constitutes human nature according to the Hindus, the Swedish Count says " Pythagoras and Plato hold the same doctrine, that of Pythagoras being probably derived from India, whither he travelled to complete his philosophical studies."^ Mr. Pococke says: "Certain it is that Pythagoras visited India, which I trust I shall make self-evident."^</p>
+<p>Schlegel says : " The doctrine of the transmigration of souls was indigenous to India and was brought into Greece by Pythagoras."*</p>
+<p>Mr, Princep says : " The fact, however, that he (Pythagoras) derived his doctrines from an Indian source is very generally admitted. Under the name of Mythraic, the faith of Buddha had also a wide exten-<sup id="fnref:p322-1"><a class="footnote-ref" href="#fn:p322-1">2</a></sup></p>
+<p>PHILOSOPHY. 281 tion."' Sir M. Monier Williams says that Pythagoras atid Plato both believed in this doctrine, and that they were indebted for it to Hindu writers,^</p>
+<p>Pyrrhon, according to Alexander Polyhister, went with Alexander the Great to India, and hence the scepticism of Pyrrhon is connected with the Buddhist philosophy of India.'* Even Ward says : " The author is persuaded he (the reader) will not consider the conjecture improbable that Pythagoras and others did really visit India and that Gautama and Pythagoras were contemporaries."*</p>
+<p>Professor H. H. Wilson says : " We know that there was an active communication between India and the Red Sea in the early ages of the Christian era, and that doctrines as well as articles of merchandise were brouo-ht to Alexandria from the former. Epipharius and Eusebius accuse Scythianus of having imported from India in the second century, books on magic and heretical notions leading to Manichseism ; and it was at the same period that Ammonius Saccas instituted the sect of the New Platonists at Alexandria. The basis of the heresy was that true philosophy derived its origin from the Eastern nations."^<sup id="fnref:p323-1"><a class="footnote-ref" href="#fn:p323-1">3</a></sup><sup id="fnref:p323-2"><a class="footnote-ref" href="#fn:p323-2">4</a></sup><sup id="fnref:p323-3"><a class="footnote-ref" href="#fn:p323-3">5</a></sup></p>
+<p>[rjlaxigs says : " Scythianus was a contemporary of the Apostles, and was engaged as a merchant in the Indian trade. In the course of his traffic he often visited India and made himself acquainted with Hindu philosophy. According to Epiphanius and Cyril, he wrote a book in four partSj which they affirm to be the source from which the Manichsean doctrines were derived."^</p>
+<p>It is thus clear that the Hindu philosophy is the fountain head of the Greek philosophy with regard to some of its cardinal points^,,''^^ue philosophy in fact originated with the Hindus.^ Main first distinguished the Eternal from the "perishable, afldrCext he perceived wi himself the germ of the Eternal. " This discovery," says Professor Max MuUer, " was an epoch in the history of the human mind, and the name of the discoverer has hot been forgotten. (^^It_y^s Sandilya who declared that the self within the heart was Brahma.'"'-"</p>
+<p>Excluding the extensive atheistic and agnostic systems of philosophy propounded by Charv&amp;kya and others, and those by the Jain and Buddhistic philosophers, the principal Hindu schools of philosophy are known as the Darsands. But much of the philosophical literature of the Hindus is lost. Professor Goldstiicker, too, thinks that " probably besides the Upanishads, there were philosophical works which were more original thaii those now preserved, and which served as the common source of the works which have come down to us as the six Darsanasy</p>
+<p>The Darsanas are : Nyaya and Veisheshika; Sankhya and Yoga ; and Purva and Uttara Mimansas.</p>
+<p>I Davies' Bhagwat Gita, p. 196.</p>
+<p>^Ancient Sanskrit Literature, p. 20; -</p>
+<p>PHILOSOPHY. 283</p>
+<p>Nyaya,</p>
+<p>The Nyaya system was founded by Gautama, who says that the way to salvation is the true knowledge of vmj% substance or being, which he classifies as under : —</p>
+<p>Pramana.</p>
+<p>Pramfeha.</p>
+<p>Bad.l</p>
+<p>Jalp.2</p>
+<p>Sanshaya,</p>
+<p>Bitanda.3</p>
+<p>Prayojana.</p>
+<p>Haitwabhasya (parallelogism.)</p>
+<p>Drishtant.</p>
+<p>Chhal.</p>
+<p>Siddhant (principle).</p>
+<p>Jati.</p>
+<p>Avayav (portion,)</p>
+<p>Tarak ]ogie)i</p>
+<p>Nigrahstan (when one</p>
+<p>Nirnaya.</p>
+<p>is pushed to an utterly untenable position.),</p>
+<p>The author then discusses (1) the nature of the argument and the proof, and their different kinds (smT m EfiTTO), (2) the- nature of the soul as apart from senses, body and the mind. The relation of the soul with the body is through the medium of the mind or man. The soul and the body cannot affect each other directly but only through the medium of the mind. He then proceeds to prove the transmigration of souls, the omnipresence and omniscience of God, and declares that He is separate from the souls who are countless in number. The author believes the Vedas to be the Revelation, and advises all mankind to follow their teachings. The material cause of the universe, .he declares, is Pramanu</p>
+<p>^Bad ^ a discussion with a sincere desire to get at the truth.</p>
+<p>2jalp = a discussion to refute the opponent.</p>
+<p>^Bitanda = when one obstinately clings to his own doctrine ani does not listen to the other side- 284; (atoms). The Pramanu are eternal. The author then proceeds to refute Atheism, and ends by giving reasons for a belief in God, An English critic says : " The great prominence given to the method by means of which truth might be ascertained has sometimes misled European writers into the belief that it is merely a system of logic. Far from being restricted to mere logic, the Nyaya was intended to be a complete system of philosophical investigation, and dealt with some questions — such as the nature of the intellect, articulated sound, genus, variety, and individuality — in a manner so masterly as well to deserve the notice of European philosophers."^ Mrs. Manning, after giving a brief outline of the Naiyayic syllogistic proof, says: "Even the bare outline here given shows Gautama's mental powers and practical mode of dealing with the deepest questions which affect the human mind."^</p>
+<p>European logic employs phraseology founded upon classification, while the Nyaya system makes use of terms upon which a classification would be founded. The one infers that "kings are mortal because they belong to the class of mortal beings." The other arrives at the same conclusion, because mortality is inherent in humanity, and humanity is inherent in kings. The proposition given above would, as we have seen, be stated by a European logician as, "All men are mortal ;" by a Hindu as, " Where there is humanity there is mortality."<sup id="fnref:p326-1"><a class="footnote-ref" href="#fn:p326-1">6</a></sup><sup id="fnref:p326-2"><a class="footnote-ref" href="#fn:p326-2">7</a></sup></p>
+<p>PHILOSOPHY. 285 The reasoning is the same, but the Hindu method appears to be simpler/</p>
+<p>The German critic,- Schlegel, says: "The Nyaya doctrine attributed to Gautama, from all that we can learn, was an idealism constructed with a purity and logical consistency of which there are few other instances and to which the Greeks never attained."^</p>
+<p>As regards the logical system of the Hindus, Max Dunker says : " The logical researches of the Hindus are scarcely behind the similar works of modern times."^ Mr. Elphinstone says: "An infinity of volumes have been produced by the Brahmins on the subject (Logic)."*</p>
+<p>Veisheshik.</p>
+<p>The Veisheshik is said to have been written not to oppose but to complete the Nyaya system : with slight modifications it is only a fuller development of the Nyaya. In Sanskrit, these two schools of philosophy are comprised under one head, " Manan Shastra." Kanada, the founder of Veisheshik, reduces the contents of the universe under six categories only. They are : —</p>
+<p>1. Drabya (substance).</p>
+<p>2. Guna (quality).</p>
+<p>3. Karma (action or motion),</p>
+<p>4. Silmanya (generality or class).</p>
+<p>5. Vishesha (atomic individuality or difEerence).</p>
+<p>6. Samvaya (intimate relation).</p>
+<p>7. Abhav (non-existence) was added afterwards.</p>
+<p>Kandda's work is divided into ten books, of which the first book, after reducing the sixteen ^^.'^[ of the Nyaya to six only, as given above, discusses the nature of Abhai) or non-existence. The second book discusses the nature of Drahya. In the third are discussed Atma and Antahkaran and their relation to each other. The Atma and Antahkaran correspond with the Jeeva and Man (JTT ) of the Nyaya. The fourth book discusses the nature of the human body and the external nature as affecting it, while the Vedic dharma is upheld in the sixth book. The seventh book discusses Guna and Sambaya^ their natures, kinds and effects. The eighth book shows the way to what the Hindus call Gyana,or true knowledge of the mysteries of existence, non-existence and other metaphysical topics. The intellect and the Vishesha are discussed in the ninth book. The tenth book contains a detailed discussion on Atma and its gunas^ etc.</p>
+<p>The points of difference between the Nyaya and the Veisheshik are only two. (1) The Nyaya distributes the contents of the universe into sixteen categories, while the Veisheshik does so into seven only. (2) The Nyaya accepts four kinds of Pramana or arguments. The Veisheshik accepts only two — Pratyakhsha and J.nMmdn— and rejects the remaining two, Upman and Shahda.</p>
+<p>PHILOSOPHY. 287</p>
+<p>In the interesting introduction which Dr. Roer appends to the translation o£ Bhashaparichheda he compares Kanada's doctrine of atoms to that of Democritus, the Greek philosopher, and pronounces the former to be vastly superior.</p>
+<p>" Veisheshik," says Mrs. Manning,^ " leans towards physical science rather than metaphysical." The theory of sound propounded by the Hindus seems to be in accordance with the latest European advancement in science. After distinguishing between the articulate and the inarticulate sounds, Vishvanath, the author of Bhashaparichheda, says : " Some say its (sound) production takes place like a succession of waves ; according to others, like the bud of Kadamba plant" (verses 165, 166). The Tarak Sangrah, another work of this school, says: "It is ether in which there resides the quality of sound. It is one, all- pervading and eternal."^</p>
+<p>The author of the History of Hindu Chemistry says : " His theory of the propagation of sound cannot fail to excite our wonder and admiration even at this distant date. No less remarkable is his statement that light and heat are only different forms of the same essential substance. But Kanada is anticipated in many .material points by Kapila, the reputed originator of the Sankhya philosophy,"^</p>
+<p>According to the Veisheshik, as also according to . Nyaya, there are five members of the syllogism insteadof three as in. the English syllogism.</p>
+<p>They are — (1) Proposition, (2) Reason, (3) Example, (4) Application, (5) Conclusion.<sup id="fnref:p329-1"><a class="footnote-ref" href="#fn:p329-1">8</a></sup> For instance, — (1) The mountain is fiery.</p>
+<p>(2) Because it smokes.</p>
+<p>(3) Whatever smokes is fiery, as a culinary hearth.</p>
+<p>(4) This does smoke.</p>
+<p>(5) Therefore it is fiery as aforesaid.</p>
+<p>A charge of deficiency, "inaccuracy of definition," has been brought against the five-membered syllogism. Dr. Ballantyne thus meets the accusation : "The five-membered expression, so far as the arrangement of its parts is concerned, is a summary of the NaiyayiFs views in regard to rhetoric, 'an offshoot from logic' (see Whateley's Rhetoric, p. 6.), and one to which, after ' the ascertainment of the truth by investigation, belongs the establishment of it to the satisfaction of another."^ To this Mrs. Manning adds the following " In fact, Gautama appears to have expressed bare logic in tWo-membered argument, and to have added two other members when he sought to convince rhetorically. After the declaration and the reason, he inserts an ' example ' confirmatory and also suggestive, and an ' application,' that is, he shows in the fourth member of his syllogism that his example possesses the required character ; and then he winds up with the conclusion or Q. E. D., which is common to all syllogisms."</p>
+<p>Evidently the difference betweeen the Hindu and the Greek syllogism (for the Europeans have no syllogism of their own)^ is due to the difference of aim of the<sup id="fnref:p330-1"><a class="footnote-ref" href="#fn:p330-1">9</a></sup></p>
+<p>PHIIiOSOPHT. 289 reasoning of the two nations. The Greek wanted to prove his contention, but the Hindu, being more practical and thorough, wanted to convince his adversary.</p>
+<p>Sankhya.</p>
+<p>This remarkable system of philosophy was founded by Kapila, and is the oldest in the world. It teaches that there are twenty -four elements, and that the twenty-fifth, if it can be so-called, is the Purusha or Atma (soul). The primary cause of the world is Prakrit i, one of the twenty-four. Of itself, Prakriti is non-active, is, in fact, neither produced nor productive, but it becomes active by coming in contact with the Purusha.</p>
+<p>• The author holds that there are innumerable souls in the world, which fact constitutes one of its chief differences from the Vedanta. Sankhya says nothing of God, and on this account, some regard it as a system of scier^tific atheism : but that the system is theistic is proved by the fact that such a decided theist as Patanjali vindicates its character, and indeed supplements it by his own system, Yoga. Sankhya differs from Nyaya chiefly on the following two points : (1) According to Nyaya, Purusha is the agent, and he again is the legitimate party to enjoy the result of action (Karma) : Sankhya, on the other hand, teaches that in its own nature Purusha has neither happiness nor misery. It has nothing to do with Karma and its results, but by coming into contact with Prakriti it takes upon itself the good or the bad results of Karma, This is our ignorance. Knowledge would make US shun good or bad results. We will then be happy. The second point is this : Sankhya teaches that there cannot be anything which has not existed before. We cannot make a body round unless roundness already exists in it. It may not be seen, but still there it is. Nyaj'a holds the opposite theory.</p>
+<p>" Sankhya doctrine," says Mrs. Manning, "is a very great effort at enravelling the deep mysteries of our existence. On the one side it exhibits the worthlessness of the perishable universe, including man with all his powers and qualities. On the other side it places the imperishable soul. The perishable portion of this division is fully and firmly dealt with, and has excited the admiration and interest of such men as Wilson, Ballantyne and others. But concerning the soul or the imperishable portion of his subject, one feels that the author is reserved, or that he has more thoughts than he chooses to express."^</p>
+<p>The word Sankhya (sam = together and -khya = reasoning) indicates that the system is based on synthetic reasoning.</p>
+<p>Sir W. Hunter says : " The various theories of creation, arrangement and development were each elaborated, and the views of the modern physiologists at the present day are a return with new light to the evolution theory of Kapila, whose Sankhya system is the oldest of the Darsanas."^<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">10</a></sup></p>
+<p>PHILOSOPHY, 291</p>
+<p>Yoga,</p>
+<p>Without a knowledge o£ Yoga,^ one cannot reach the real depths of human nature, and can never fathom the hidden mysteries and) the realities o£ the heart, and know the nature of the soul and of God. True metaphysics is impossible without Yoga, and so is mental philosophy. Patanjali divides his work into four chapters. The first chapter, after discussing the nature of the soul and of Yoga, enumerates eight means or stages in the process by which Yoga can be accomplished. They are as under : —</p>
+<p>' 1. Yama (forbearance).</p>
+<p>(1) Not doing injury to living beings.</p>
+<p>duty.</p>
+<p>(2) Veracity,</p>
+<p>(3) Avoidance of theft. ^ ^"'IT"^</p>
+<p>(4) Chastity.</p>
+<p>(5) Non-acceptance of gifts.</p>
+<p>2. Niyama (Religious observance).</p>
+<p>(1) External and internal purity.</p>
+<p>(2) Cheerfulness or contentment.</p>
+<p>(3) Austerity.</p>
+<p>H) Chanting Vedic hymns. YOGA,^</p>
+<p>(5) Devoted reliance on the Lord.</p>
+<p>3, Asana (Postures).</p>
+<p>There are 100 different postures of the body.</p>
+<p>i. Pranayama (Regulation of the breath).</p>
+<p>(1) Inhalation.</p>
+<p>(2) Exhalation.</p>
+<p>(3) Suspension ( Khumhhaka).</p>
+<p>5. Pratyahara (Restraint of the sensesj.</p>
+<p>6. Dharna (Steadying of the mind),</p>
+<p>7. Dhyana (Contemplation).</p>
+<p>.8. Samadhi (Transportation of mind or unconsciousness^.</p>
+<p>After giving the above-mentioned sub-divisions</p>
+<p>^ " Al-Bavuni translated Sankhya and Yoga into Arabic in the reign of fihalifa Al-Mammum." — Max MuUer's Science of Language, p. 165. the author describes the nature of Samadhi and its two divisions. The second chapter describes in details the ways and means to perform Samadhi. The third chapter describes the powers developed in a Yogi, when he has reached the last stage of Yoga. Samadhi on different objects imparts different powers to the Yogi. Samadhi on the Moon gives one particular power, on the Jupiter another, and so on. The fourth chapter treats of Mokhsha. Patanjali declares that when a man becomes an adept at Samadhi, he gains a knowledge of the past and the future, a knowledge of the sounds of animals, of the thoughts of others, of the time of his own death, etc.</p>
+<p>It would be difficult to conceive all this but for the unimpeachable testimony of European scholars and officers. In an instance recorded by Pro. Wilson^ a Brahmin appeared to sit in the air wholly unsupported and to remain so sitting on one occasion for twelve minutes and on another for forty minutes.</p>
+<p>Colonel Olcott records an account of a yogi described to him by Dr. Rajendralal Mittra : " It is not known when this yogi went into Samadhi, but his body was found about 45 years ago quite lifeless. All manner of tortures were used to bring him back to consciousness, but all to no purpose. He was then touched by the hand of a female and he instantly came back to his senses,"^</p>
+<p>Dr. McGregor says in his History of the Sikhs: " A novel scene occurred at one of these garden houses<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">11</a></sup></p>
+<p>PHILOSOPHY. 293 in 1837. A faheer who arrived at Lahore engaged to bury himself for any length of time shut up in a box, without either food or drink ! Runjeet disbelieved his assertions, and determined to put them to proof ; for this purpose the man was shut up in a wooden box, which was placed in a small apartment below the level of the ground. There was a folding door to the box which was secured by a lock and key. Surrounding this apartment there was the garden house, the door of which was likewise locked : and outside of this a high wall having the door built up with bricks and mud. Outside the whole there was placed a line of sentries, so that no one could approach the building. The strictest watch was kept for the space of forty days and forty nights, at the expiration of which period the Maharaja, attended by his grandson and several of his Sirdars, as well as General Ventum, Captain Wade, and myself, proceeded to disinter the fakeer." After describing the condition of the fakeer after disinterment, in a few words, the author says: " When the fakeer was able to converse, the completion of the feat was announced by the discharge of guns and other demonstrations of joy ; while a rich chain of gold was placed round his neck by Runjeet himself.</p>
+<p>" Another gentleman of unimpeachable veracity describes the wonderful feat of a Lama who became his guest in September 1887 at Darjeeling. After describing his postures, etc., the eye-witness proceeds : 'Suddenly he, still retaining his sitting posture, rose perpendicularly into air to the height of, I should say, two cubits (one yard), and then floated without a tremor or motion of a single muscle, like a cork in still water.' The above are '29 A HINDU SUI'EIUOIUTY. two out of numberless similar cases. In India not only these things but feats of a far more extraordinary nature are so common that they fail to evoke surprise at all."^</p>
+<p>Fryer was quite astonished to see yogis "vho fixed .their eyes towards the sun without losing their sight.</p>
+<p>The Yoga philosophy is peculiar to the Hindus, and no trace of it is found in any other nation, ancient or modern. It was the fruit of the highest intellectual and spiritual development. The existence of this system is another proof of the intellectual superiority of the ancient Hindus over all other peoples.</p>
+<p>MlMANSA.</p>
+<p>Mimansa is the collective name of two of the six divisions of Hindu Philosophy. ^They are the Purva and the Uttara Mimansa. The terras Uttara and Purva, meaning latter and former, do not apply to the relative ages of the Mimansas but to the sacred books which are indicated by them. Purva Mimansa treats of the Hindu ritual and Karmahand as promulgated in the Brahmanas, whilst, the Uttara Mimansa treats of the nature of God and of the soul as taught in the Upanishads. And the two Mimansas are so-called because the Upanishads were composed later than the Brahmanas.</p>
+<p>The Purva Mimansa gives in full detail the Karma we have to perform. The Yagyas, Agnihotras, gifts, etc. are all treated elaborately and minutely. The author, the venerable Jaimini, after discussing the nature of the dharma and adharma, says that dharma consists in</p>
+<p>'See also " The Court and Camp of Kanjit Singh."</p>
+<p>PHILOSOPHY. 295 following the teachings of the Vedas. Dharma is essentially necessary to gain happiness.</p>
+<p>The Uttara Mimansa is the work of the celebrated Vyasa, and is one of the most important of the six Darsanas. The school of philosophy of which the Uttara Mimansa is the best exposition is called Vedinta. The word Ved&amp;nta means "the end or the ultimate aim of the Vedas," and the Vedanta system discusses the nature of the Brahma and the soul. The Uttara Mimansa is one of the grandest feats of the grand Hindu genius. The Brahmsutra of Vyasa begins with a refutation of atheism and a vindication of theism. It then lays down that the only way to salvation or mukti is atmagydna, or a true knowledge of the soul.</p>
+<p>Professor Max MuUer says : " Much that was most dear, that bad seemed for a time their very self, had to be surrendered before they could find the self of selves, the old man, the looker-on, a subject independent of all personality, and existence independent of all life. When that point had been reached then the highest knowledge began to draw, the self within (the Pratyag3,tman) was drawn towards the highest self (the Paramatman), it found its true self in the highest self, and the oneness of the subjective with the objective self was recognised as underlying all reality, as the dim dream of religion — as the pure light of philosophy."</p>
+<p>" This fundamental idea is worked out with systematic completeness in the Vedanta philosophy, and no one who can appreciate the lessons contained in Berkeley's Philosophy will read the Upanishads and the Brahma Sutras without feeling a richer and a wiser man."'</p>
+<p>^ India ; What can it teach us 1 p. 203, 296 HINDU SUPEHIORITY.</p>
+<p>There is difference o£ opinion as regards the VedS,ntic view of the nature o£ the soul and of God. R3,m^nuja Swatni held that the relation between God and soul was that of a master and servant — that they were separate entities, and that there were innumerable souls. The great Shankeracharya believed that the Yedanta taught that there was only one Brahma and all else was mayt or illusion.</p>
+<p>Swami Dayanand Saraswati, however, has again reverted to the view originally held of Ved&amp;nta, and said that the Brahma Sutras or the real Vedinta Sutra never taught the unity of God and soul. Popular belief, however, is swayed by the views of Shanker Sw^mi, and the system is held to be an all-absorbing Pantheism. Anyway, it is the most sublime system of philosophy ever propounded by man.</p>
+<p>Of Sankara's commentary upon the Ved&amp;nta, Sir W. Jones says that "it is not possible to speak with too much applause of so excellent a work ; and I am confident in asserting that, until an accurate translation of it shall appear in some European language, the general history of philosophy must remain incomplete.</p>
+<p>Sir W. Jones says of Ved^nta : " The fundamental tenet of the Ved^ntic school consisted not in denying the existence of matter, that is, of solidity, impenetrability, and extended figure (to deny which would be lunacy), but in correcting the popular notion of it, and in contending that it has no essence independent of mental perception, that existence and perceptibility are convertible terms, that external appearances and sensations are illusory and would vanish into nothing if the divine</p>
+<p>PHILOSOPHY. 29? energy, which alone sustains them, were suspended but for a moment : an opinion which Epicharmus and Plato seem to have adopted, and which has been maintained in the present century with great elegance, but with little applause, partly because it has been misunderstood, and partly because it has been misapplied by the false reasoning of some popular writers, who are said to have disbelieved in the moral attributes of God, whose omnipresence, wisdom and goodness are the basis of the Indian philosophy." He adds : " The system is built on the purest devotion." ^ Sir James Mackintosh, an English philosopher, "calls the theory, (propounded by Ved^nta) refined, abstruse, ingenious and beautiful."</p>
+<p>The Mimansa method of Purva Paksha (reason contra), Uttara Paksha (reason pro), and Siddhant (conclusion) of the Shastras excite Professor Max MuUer's admiration, who says : " It is indeed one of the most curious kinds of literary composition that the human mind ever conceived. It is wonderful that the Indians<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">12</a></sup> 298 should have invented and mastered this difficult form so as to have made it the vehicle of expression for every kind of learning."'</p>
+<p>The six Darsanas are rarely read and understood by Europeans, ovv^ing partly to the extreme difficulty of the language and a peculiar and difficult philosophic technique difficult to acquire, and partly to the want on their part of that mental equipment which is the result of the highest intellectual training and great spiritual development.</p>
+<p>As is well known, the Upanishads are the fountain head of all Hindu philosophy. They are said to be 52 in number. The Upanishads are disquisitions on philosophical subjects, and breathe an air of sublimity and spirituality which is nowhere else to be found. The profound philosophy they teach, the deep wisdom they contain, the infallible truths they establish, and the true principles they set forth are the standing marvels of Indian intellect and monuments of human genius.</p>
+<p>In his Philosophy of the Upanishads, recently translated by Rev. A. S. Geden, M.A., Prof, Deussen claims for its fundamental thought "an inestimable value for the whole race of mankind." It is in "marvellous agreement with the philosophy founded by Kant, and adopted and perfected by his great successor, Schopenhauer," differing from it, where it does differ, only to excel. For, whereas the philosophy of Schopenhauer only "represents Christianity in its present form," we must have recourse to the Upanishads "if we<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">13</a></sup></p>
+<p>PHILOSOPHY. 299 are willing to put the finishing touch to the Christian consciousness, and to make it on all sides consistent and complete." " Professor Deussen, it is true, is kind enough to Christianity to bracket the New Testament and the Upanishads as "the two noblest products of the religious consciousness of mankind," but leaves his readers in no doubt as to which he considers the nobler of the two."</p>
+<p>The great German philosopher, Schopenhauer, says •' Oh I how thoroughly is the mind here washed clean of all early engrafted Jewish superstitions and of all philosophy that cringes before those superstitions. In the whole world there is no study, except that of the originals, so beneficial and so elevating as that of the Upanishads. It has been the solace of my life, it will be the solace of my deaths</p>
+<p>Mr. Elphinstone, in comparing the ancient Greeks with the ancient Hindus, says : " Their (Hindus) general learning was more considerable ; and in the knowledge of the being and nature of God, they were already in possession of a light which was but faintly perceived even by the loftiest intellects in the best days of Athens."!</p>
+<p>Bhagwat Gita.</p>
+<p>Bhagwat Gita has for centuries moulded the thoughts and the conduct of a large section of the Hindu nation. Bhagwat Gita is essentially a work on the Ved&amp;ata philosophy, and appears to have been composed to correct a misconception of that noble system. Owing to a misunderstanding of the teachings of this sublime philoso-<sup id="fnref:p341-1"><a class="footnote-ref" href="#fn:p341-1">14</a></sup> phy, men began to neglect their duties and responsibilities, since there was only one Brahma and all else was illusion. This alarmed all good and thoughtful men, and as an antidote this excellent book, Bhagwat Gita, was written. It is skilfully introduced as an episode in the Mahabharata, but it is clearly out of place there. The battle-field is hardly the fittest place to hold protracted discussions on such sublime metaphysical questions as the book contains. Whatever may be the raison d'etre of the book, it has not only fascinated the minds of Hindus but has charmed Europeans, who speak in rapturous terms of this celebrated poem.</p>
+<p>Mrs. Manning says : "Bhagwat Gita is one of the most remarkable compositions in the Sanskrit language."</p>
+<p>Professor Heeren says : " The poem certainly abounds in sublime passages, which remind one of the Orphic hymn to Jupiter quoted by Stoboeus."^</p>
+<p>Mr. Elphinstone^ says : "Bhagwat Gita deserves high praise for the kill with which it is adapted to the general Epic, and the tenderness and elegance of the narative by means of which it is introduced."</p>
+<p><em>Scan pages 317–342 of the <a href="https://archive.org/details/cu31924023975687">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p318-1">
+<p>Ancient Sanskrit Literatui-e, p. 31. ^j^ncient and Medieval India, Vol.1, p. 114. ^Historyof Litevature. ^Weber's Indian Litevatuve, p. 27. 5 Ancient Sanskrit Literature, p. 566. "^ History of Literature, p. 126, terrupted alternation between life and death, which is 'Indian Gazetteer, pp. 213, 214. I ^Ancient and Medieval India, Vol, I, p. 149, iTheogony of the Hindus, pp. 29, 30. As an instance of Mr. James Mill's stupidity, if stupidity is compatible with learning, one may cite his opinion that the Hindus were extremely barbarous, for they cultivated metaphysics so largely. Prof. Wilson takes exception to it, and says : " With regard to the writer's theory that the cultivation of metaphysics is a proof rather of barbarism than of civilization, it may be asked, if Locke, Descartes, Leibnitz, Kant, Sclielling were barbarous." — Mill's History of India, Vol. I, p. 74, footnote, Mr. James Mill is a conspicuous instance of a man whose mind becomes completely warped by prejudice. Mill's mind could conceive most absurd impossibilities. "Mr. Mill," says Wilson, " seems inclined to think that it was not impossible that the Pyramids had dropped from the clouds or sprung out of the soil." How this perverted intellect could educate one of the greatest English thinkers is a problem of some psychological interest. ^Lecture on National Universities in India (Calcutta), January, 1906.&#160;<a class="footnote-backref" href="#fnref:p318-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p322-1">
+<p>History of Philosophy, by Dr. Enfield, Vol. I, p. 65. "Some of the doctrines of the Greeks concerning nature are said to have been derived from the Indians." — p. 70.</p>
+<p>^Theogony of the Hindus, p. 77.</p>
+<p>^Pococke's India in Greece, p. 353.</p>
+<p>^History of Literature, p. 109.&#160;<a class="footnote-backref" href="#fnref:p322-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-1">
+<p>1ndia in Greece, p. 361. Pythagoras, according to Mr. Pococke, was a Buddhist Missionary, He was</p>
+<p>Sanskrit, Bnd'ha-Gurus, )</p>
+<p>Greek, Putha-Goras, &gt;■ Bud'has Spiritual Teacher.</p>
+<p>English, Pytha-Goras,. J</p>
+<p>3ii„jian Wisdom, p. 68.</p>
+<p>^MaxMuUer's Science of Language, p. 86.</p>
+<p>^Ward's Mythology of the Hjndus, p. xxiii (Introduction).&#160;<a class="footnote-backref" href="#fnref:p323-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-2">
+<p>According to Greek tradition, Thales.Empedodes, Anaxagoras, Demo- _critus and others undertook journeys to Oriental countries in order to study philosophy ."-^//i'sioj-y of Hindu' Chemistry, Vol. I, p. 2.&#160;<a class="footnote-backref" href="#fnref:p323-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-3">
+<p>Wilson's Vishnu Parana, Preface, p. xiv.&#160;<a class="footnote-backref" href="#fnref:p323-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-1">
+<p>Chamber's Encyclopsedia, '• Nyaya."</p>
+<p>^Ancient and Mediseval India, Vol. I, p. 173. Mrs, Manning says:&#160;<a class="footnote-backref" href="#fnref:p326-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-2">
+<p>His clearness of aim and his distinct perception of right means towards its attainment continue to be the invaluable guide of successive generations." 'The European is assisted by the abstract idea of Class; the Hindu makes use of what in Sanskrit is termed Vyapti. " It is difificult," remarks Dr. Koer, "to find an adequate word in English for this term." For further information see Translation of Bhashaparichheda, pp. 31 and 32, note. 2Schlegel's History of Literature, p. 1 26, ^History of Antiquity, p. 310. ■*Elphinst&lt;;ne's India, p. 122. Mrs. Manning says : " To the ability of the author may be attributed the yet continued popularity of the work Nyaya)."&#160;<a class="footnote-backref" href="#fnref:p326-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-1">
+<p>Ancient and -MediEBval India, Vol. I, p. 181. ■* ^-Ancient and Mediseval India, Vol. I, p,189.</p>
+<p>^History of Hindu Chemistryi Vol. I, p. 1.&#160;<a class="footnote-backref" href="#fnref:p329-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-1">
+<p>Ballantyne on the Nyaya system. — The Pandit, Vol.1, p. 39. '■i " There are only two nations in the whole history of the world who have bonceived independently^ and without any suggestion from others, the two sciences of Logic and Grammar, the Hindus and the Greeks." — Max MuUer's Ancient Sanskrit Literature, p. 158. Considering that the Greek philosophers derived their philosophy from India, there may be a doubt regarding tlje Greek originality.&#160;<a class="footnote-backref" href="#fnref:p330-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>Manning's Ancient and Mediieval India, Vol. I, p, 153. ^Indian Gazetteer, "India," p. 214-&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>Essays on the Religion of the Hindus, Vol. I, p. 209. Seethe description of the yogis given by Onisicrifcus, a follower of Alexander. Also the account of Calanus,</p>
+<p>2C0I. Olcott's lecture on " Theosophy, the scientific basis of reli-</p>
+<p>gion," p. 18.&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>1 Sir W. Jones' Works, Vol. I, p. 165. " We might be able," says Count Bjoi'nstjerna, "to resign ourselves with patient submission to the comfortless doctrine of Pantheism, if it only concerned ourselves, but together with the hope of our own continued existence, to lose at the same time that of seeing again those whom we have most loved upon, (Sartli, to break them for ever is a reflection that bruises the heart. What ! shall we first be bereaved of these beloved ones, retain nothing of them but memory's faint shadow, and then when we are called to follow them, shall even this shadow fly away from us"? No ; such can never be the intention of the all-bountiful Creator : He has not deposit- -ed in our hearts the tender feelings of love and of friendship in order at life's goal to rend asunder for ever the band that has been tied by them ! They ai-e of a spiritual nature, they follo^v the spirit beyond the boundary of life, where we shall find again tliosc whom we have loved." — Theugony of the Hindus, ]i, 79. What a misunderstanding of Pantheism !&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>"111 this method," says Prof. Max MiiUer, " the concatenation of pros and cons is often so complicated and the reason on both sides de-</p>
+<p>fended by the same author with such seriousness that we sometimes remain doubtful to which side the author leans, till we arrive at the end of the whole chapter,"&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-1">
+<p>Elphinstone's Historj' of Indira, p. 49^ iHistorical Reseavches, Vol. II, p. 198. i^History of India, p. 155.&#160;<a class="footnote-backref" href="#fnref:p341-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-puranas.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 20. The Puranas">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+20. The Puranas
+</div>
+</div>
+</a>
+<a href="i-medicine.html" class="md-footer__link md-footer__link--next" aria-label="Next: 22. I.— Medicine">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+22. I.— Medicine
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
