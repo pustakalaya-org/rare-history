@@ -1,0 +1,951 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-historyofindiaas01elli-text/ibn-haukal.html">
+<link rel="prev" href="al-istakhri.html">
+<link rel="next" href="suru-l-bulda-n.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. IBN HAUKAL. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-ibn-haukal" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. IBN HAUKAL.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The history of India, as told by its own historians (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-history-of-india-by-its-own-historians-the-muhammadan.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HISTORY OF INDIA, BY ITS OWN HISTORIANS. THE MUHAMMADAN PERIOD.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY NOTE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editors-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITOR’S PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sir-henry-elliots-original-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+SIR HENRY ELLIOT’S ORIGINAL PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notice-of-sir-henry-m-elliot.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTICE OF SIR HENRY M. ELLIOT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA ET CORRIGENDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-arab-geographers.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. EARLY ARAB GEOGRAPHERS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abu-zaid.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ABU ZAID.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ibn-khurdadba.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IBN KHURDADBA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="al-masudi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. AL MAS’UDI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="al-istakhri.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. AL ISTAKHRI.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. IBN HAUKAL.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ibn-haukal.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. IBN HAUKAL.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-ibn-haukal" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 IBN HAUKAL.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="suru-l-bulda-n.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SU’RU-L BULDA'N.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rashidu-d-din.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. RASHIDU-D DIN.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="al-idrisi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. AL IDRISI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="al-kazwini.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. AL KAZWINI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="historians-of-sind.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. HISTORIANS OF SIND.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chach-nama.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHACH-NAMA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tarikh-i-masumi.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. TARIKH-I M’ASUMI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tarikh-i-tahiri.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. TARIKH-I TAHIRI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beg-lar-nama.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BEG-LAR-NAMA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tarkhan-nama.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. TARKHAN-NAMA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tuhfatu-l-kiram.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. TUHFATU-L KIRAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-ibn-haukal" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 IBN HAUKAL.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-ibn-haukal">Chapter 6: IBN HAUKAL.<a class="headerlink" href="#chapter-6-ibn-haukal" title="Permanent link">&para;</a></h1>
+<h2 id="61-ibn-haukal">6.1 IBN HAUKAL.<a class="headerlink" href="#61-ibn-haukal" title="Permanent link">&para;</a></h2>
+<p>In one of the Royal Libraries of Lucknow there is a very old</p>
+<p>The title, “ Ash- Arabic manuscript, written a.h. 589 (1 1 93 a.d.). kalu-1 Bilad,” Diagrams of the countries (of Islam), is given</p>
+<p>It contains maps and a geographical description the Postscript.</p>
+<p>The first leaf is wanting.</p>
+<p>It contained in of several countries.</p>
+<p>all probability the beginning of the preface, and in folio recto folio verso the map of the world apparently the greater portion of</p>
+<p>The plan of the work is thus stated the preface is preserved. “ Then</p>
+<p>(after having given a map of the world) I have devoted a separate diagram to every country of Islam, in which I show its frontiers, the shape of the country, the principal towns, and in fact everything necessary to know. The diagrams are accompanied by a</p>
+<p>I have divided the dominions of Islam into twenty countext.</p>
+<p>I begin with Arabia, for this peninsula contains the Ivabah tries. and Mecca, which is unquestionably the most important city and</p>
+<p>After Mecca I describe the country the centre of the peninsula.</p>
+<p>of— 2. the of the Bedouins then</p>
+<p>I proceed description Persian Gulf, which surrounds the greater part of Arabia</p>
+<p>4. Egypt</p>
+<p>6. The Mediterranean</p>
+<p>7. Me- Maghrib</p>
+<p>Syria</p>
+<p>11. Kirman</p>
+<p>9. Khuzistan</p>
+<p>Fars; sopotamia;</p>
+<p>’Irak; 12. Mansura, and the adjacent countries, 1 which are Sind, India, of the Muhammadan and part</p>
+<p>13. Azarbaijan;</p>
+<p>territory;</p>
+<p>15. Dailam</p>
+<p>16. the sea of the Khazar the district of the Jibal (t'.e. the Caspian);</p>
+<p>the steppes between Fars and Khurasan</p>
+<p>20. Ma</p>
+<p>Sijistan and the adjacent countries</p>
+<p>19. Khurasan</p>
+<p>Of every one of the above countries there seems warau-n nalir.” to have been originally a map, but two have been lost</p>
+<p>(viz., Nos. 6 and 10), and some have been transposed (as well as several leaves of the text) by the bookbinder.</p>
+<p>It was copied in a.h. 589, as it is stated in the postscript, from a very correct copy, and with great</p>
+<p>The copyist has added in a few instances marginal notes, care.</p>
+<p>in what he wrote, and that which prove that he took an interest</p>
+<p>On comparing he was acquainted with this work subject. with the “ Book of Hoads and Kingdoms ” of Ibn Haukal, so much almost verbatim the same, leave no find is a copy of Ibn Haukal’s work under an unusual doubt that name.</p>
+<p>only two</p>
+<p>Europe, there one are copies this MS.</p>
+<p>The which is very bad, of considerable value.3 from</p>
+<p>Ashkalu-1 extract translated</p>
+<p>Bilad, following passage from</p>
+<p>Ibn</p>
+<p>Haukal, part where followed the Lucknow manuscript w or which probably the</p>
+<p>Tas deficient,</p>
+<p>[The map is from the Ashkalu-1 transcriber neglected to copy. Bilad, and as published by is very similar to that of Istakhri, Moeller.] [The real name of Ibn Haukal was Muhammad Abu-1 Kasim,</p>
+<p>When he was a and he was a native of Baghdad.</p>
+<p>child the declined, and Baghdad power of the Khalifs had greatly itself</p>
+<p>On attaining manhood had fallen into the hands of the Turks. he found himself despoiled of his inheritance, so he resolved to gratify a natural taste, and to seek to mend his fortunes by tra-</p>
+<p>He left Baghdad in 331 velling and trading in foreign countries.<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">1</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">2</a></sup></p>
+<p>Kirrrui.</p>
+<p>Frontier</p>
+<p>V/West loth</p>
+<p>I BN HAUKAL. a.h. (943 a.d.), and after passing- through the various lands under Musulman rule, he returned to that city in 358 a.h. (968 a.d.). The following year and he have he was seems</p>
+<p>Africa, finished his work in 366 a.h. (976 a.d.).</p>
+<p>His book received the same title as that of Ibn Khurdadba, or “ Book of Roads and Kingdoms,” and he says that his predecessor’s work was his constant</p>
+<p>His obligations to Istakhri have been already mencompanion. 1</p>
+<p>M. Uylenbroek translated part of the work in his “Iracte tioned. persicm descriptio,” and Gildemeister has given the “ Descriptio Sindiae ”</p>
+<p>“ Scriptorum Arabian de Rebus his</p>
+<p>Indicis,”</p>
+<p>etc. Part of the Ashkalu-l Bilad relating to Khurasan has been translated by Col. Anderson, and was published in the Journal of the Asiatic Society of Bengal, vol.</p>
+<p>x-xii.]</p>
+<p>Extracts. Erom the sea to Tibet is four months’ journey, and from the sea of Ears to the country of Kanauj is three months’ journey. I have placed the country of Sind and its dependencies in one map, which exhibits the entire country of Sind, part of Hind, and Turan and Budha.8 On the entire east of this tract there lies the sea</p>
+<p>Ears, and west, Kirman and desert</p>
+<p>Sijistan, and the north are countries subject the countries of Hind, and desert lying between Makran the south and beyond which</p>
+<p>Kufs, 3</p>
+<p>This sea</p>
+<p>Fars.</p>
+<p>sea and above-mentioned east south territories, from Saimur extends said desert, for east</p>
+<p>1 of Makran;</p>
+<p>then bends round and Tiz, desert, encircles Kirman and Ears. The chief cities</p>
+<p>In Makran, tract are the following of this</p>
+<p>[Reinaud’s Aboulfeda, Introd., p. lxxxii.]</p>
+<p>See note A in the</p>
+<p>Gildemeister, in his edition of Ibn Haukal, reads this Bodha. Appx.<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">3</a></sup></p>
+<p>1 Kabar [Kiz], Kabryun [Kannazbun], Darak, Rasak the city of Tiz,</p>
+<p>Nand</p>
+<p>[Band], Kasrkand,</p>
+<p>Bib,</p>
+<p>Asfaka,</p>
+<p>Fahalfahara, schismatics,</p>
+<p>Turan,—Ma-</p>
+<p>[Kambali],</p>
+<p>Armail Musli,</p>
+<p>Yusli</p>
+<p>[Armabil].</p>
+<p>Budka,-—Kandabil.</p>
+<p>Kanikanan,</p>
+<p>Sura and</p>
+<p>Kasdar. hali Sind,—Mansura, which, in the Sind language, is called Bamiwan,</p>
+<p>3 Falid [Kallari], Abri [Annari], Balzi [BaUari], Mas- Debal, Nirun,</p>
+<p>Hind, wahi,</p>
+<p>Haruj,</p>
+<p>Bania,</p>
+<p>Manjabari,</p>
+<p>Sadusan,</p>
+<p>Aldur. Famlial, Kambaya,</p>
+<p>Sindan, Saimur, Multan, Hadrawur</p>
+<p>Surbarah, [Jadrawar, or Jandrud], and Basina t.</p>
+<p>These are the cities of these countries which are known to me .4 From Kambaya to Saimur is the land of the Balhara, and in it there are several Indian kings . 5</p>
+<p>It is a land of infidels, but there are Musulnuins in its cities, and none but Musulmans rule over them on the part of the Balhara.</p>
+<p>There are many mosques places, where Muhammadans assemble in these</p>
+<p>The city in which the Balhara resides is Mankfr, which has pray. an extensive territory. Mansura is about a mile long and a mile broad, and is surrounded</p>
+<p>It is like an island, and the inhabitants by a branch of the Mihran.</p>
+<p>The king of the country are Musulmans.</p>
+<p>is one of the tribe of</p>
+<p>\:— “ In Mekran</p>
+<p>Gildemeister’s version of Ibn Haukal gives the names as follows</p>
+<p>Kannazbur,</p>
+<p>Darek, Rasek,</p>
+<p>Neh,</p>
+<p>Kasrfand, Adhafa, Pahalfahara,</p>
+<p>Taiz, there are</p>
+<p>In Thdran,—Majak, Kizkanan, Mashka, Kambala, Armail.</p>
+<p>Shura,</p>
+<p>Kazdar.</p>
+<p>In Sind,—Mansura, Daibal, Birun, Yalara, Ayara, Balra, Mas- Bodha,—Kandabil.</p>
+<p>In Hind,—Kamuhul,</p>
+<p>Fahraj, Bania, Manhatara,</p>
+<p>Sadhstan, Ruz, Jandaruz. vahi, Kambaya, Subara, Asavil, Hanavil, Sindan, Saimur, Bani Battan, Jandaruz, Sandarebus Indieis, p. 164.)—Ouseley gives them thus:</p>
+<p>Alis, Kusr, Fermouu, ruz.</p>
+<p>Meliali, Kibrkaman,</p>
+<p>Kesrbend,</p>
+<p>Kelaahereh,</p>
+<p>Meski,</p>
+<p>Meil,</p>
+<p>Armaiel, Derek, Rasek,</p>
+<p>Kandabil, Mansourah</p>
+<p>Danbul,</p>
+<p>Meroui,</p>
+<p>Manoui,</p>
+<p>Sindiah,</p>
+<p>Baloui, Sureh,</p>
+<p>Airi,</p>
+<p>( Oriental Geography, p. 147.) Mesouahi, Beherje, Maseh, Meshari, Sedousan.</p>
+<p>Mamiwan ” in Sir II. Elliot’s text, which is very badly printed ]<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">4</a></sup><sup id="fnref:p72-2"><a class="footnote-ref" href="#fn:p72-2">5</a></sup><sup id="fnref:p72-3"><a class="footnote-ref" href="#fn:p72-3">6</a></sup></p>
+<p>IBX HAUKAL. Kuraish, and is said to be a descendant of Hubad, the son of Aswad. He and his ancestors ruled over this country, but the Khutba is read in the name of the Khalifa.</p>
+<p>The climate is hot, and the date tree grows here nor apple, nor ripe</p>
+<p>; but there is neither grape, date</p>
+<p>The sugar cane grows here.</p>
+<p>The land (tamr), nor walnut in also produces a fruit of the size of the apple, which is called Lairnun,</p>
+<p>The place also yields a fruit called Ambaj and is exceedingly acid. (mangoe), resembling the peach in appearance and flavour. plentiful and cheap.</p>
+<p>Prices are low and there is an abundance of food. The current coin of the country is stamped at Kandahar ; one of</p>
+<p>The Tatar! coin the pieces is equivalent to five dirhams.</p>
+<p>also current, each being in weight equal to a dirham and a third . 2</p>
+<p>The likewise use dinars.</p>
+<p>dress of the people of the place is the same as that worn by the inhabitants of ’Irak, except that the dress</p>
+<p>3 and tunic of the sovereigns of the country resembles in the trousers that worn by the kings of Hind. Multan of Mansura, and is about half the called size</p>
+<p>1 of the house boundary</p>
+<p>There is an of gold.”</p>
+<p>idol there held in great veneration by the Hindus, and every year people from the most undertake pilgrimages it, and distant parts bring vast which expend sums money, they upon temple and those who</p>
+<p>Multan lead there devotion.</p>
+<p>derives life its name from</p>
+<p>The temple of the idol a strong this idol.</p>
+<p>edifice, the most populous market part situated city, of Multan, between the bazar of the dealers and the shops ivory</p>
+<p>The idol is placed under of the coppersmiths.</p>
+<p>cupola building, and the idol and ministers those centre<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">7</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">8</a></sup> devoted to its service dwell around the cupola.</p>
+<p>In Multan there are no men, either of Hind or of Sind, who worship idols, except those who worship this idol and in</p>
+<p>The idol has a human this temple. shape, and is seated with its legs bent in a quadrangular posture, made throne and whole body brick mortar.</p>
+<p>Its covered with like morocco and a red skin nothing but leather,</p>
+<p>Some the body eyes are visible.</p>
+<p>believe that the idol its made of wood some deny the body but not allowed this</p>
+<p>The to be uncovered decide eyes of the this point.</p>
+<p>idol are precious gems, and its head</p>
+<p>The is covered with a crown of gold.</p>
+<p>2 so that only hands rest upon the knees, with the fingers all closed,</p>
+<p>The sums collected from the offerings of the four can be counted. pilgrims at the shrine are taken by the Amir of Multan, and distri-</p>
+<p>As often as the Indians buted amongst the servants of the temple. make war upon them and endeavour to seize the idol, they 4 bring it out, pretending that they will break it and bum it. Upon which the they would</p>
+<p>There otherwise destroy</p>
+<p>Multan. assailants retire,</p>
+<p>Mansura strong</p>
+<p>Multan.</p>
+<p>Prices low, but are fort reason why Multan</p>
+<p>The more fertile and populous.</p>
+<p>is designated “the boundary of the house of gold”</p>
+<p>is, that the Muhammadans, though poor place, enriched themat the time they conquered the selves by the gold which they found in it. About half a parasang from</p>
+<p>5 the cantonment of Multan are several edifices called Chandrawar, the chief, who never enters Multan, except on Fridays, and then on the back of an elephant, in order to join in the prayers of that day. The Governor is of the tribe of Kuraish, of the sons of Samah, the son of Lawi, who first occupied the place. He owes no allegiance to</p>
+<p>He, however, always reads the Khutba in the the chief of Mansura. name of the Khalifa.<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">9</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">10</a></sup></p>
+<p>IBN HAUKAL. Basmad is a small city, situated like Multan and Cliandrawar, on the east of the river Mihran.</p>
+<p>This river is at the distance of a para-</p>
+<p>The inhabitants use well sang from each of the places mentioned.</p>
+<p>Basmad has a fort. water for drink. The country</p>
+<p>[city] of Alrur</p>
+<p>1 is as extensive as Multan.</p>
+<p>It has two near the Mihran, and is on the borders of walls, situated Mansura.</p>
+<p>2 of the Mihran, towards the sea. The city of Debal is to the west is a large mart, and the port not only of this but neighbouring</p>
+<p>Debal regions.</p>
+<p>is remarkable for the richness of its grain cultivation, but it is not over-abundant in large trees or the date tree. is famous for the manufacture of swords.3</p>
+<p>The inhabitants generally maintain themselves by their commerce. The country of Nirun is between Debal and Mansura, but rather</p>
+<p>Manjabarf to the west of the Mihran, and nearer to the latter. there any one who proceeds from Debal to Mansura will have to pass the river, the latter place being opposite to Manjabari. Maswahi, Harj, and Sadusan, to the west of the are also situated Mihran. 6 On the road between Mansura and Multan, and on the east of the Mihran, but distant from are two places</p>
+<p>Ibrf and Labi called [Annari and Kallari]. 6 also near the Mihran, and on Maildi western</p>
+<p>[Ballari] bank, near the branch which issues from the river and encircles Mansura. Bilha [Bania]</p>
+<p>is a small city, the residence of ’Umar, the son ’Abdu-1 ’Aziz Habbari, of the tribe of Ivuraish, and the ancestor of those who reduced Mansura.</p>
+<p>See Note A. in Appx.]</p>
+<p>[Alor.<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">11</a></sup><sup id="fnref:p75-2"><a class="footnote-ref" href="#fn:p75-2">12</a></sup><sup id="fnref:p75-3"><a class="footnote-ref" href="#fn:p75-3">13</a></sup><sup id="fnref:p75-4"><a class="footnote-ref" href="#fn:p75-4">14</a></sup> The city of Famhal</p>
+<p>1 is on the borders of Hind, towards Saimur, and the country between those two places belongs</p>
+<p>The to Hind. countries between Famhal and Makran, and Budha, and beyond it</p>
+<p>The as far as the borders of Multan, are all dependencies of Sind. infidels who inhabit Sind are called Budha 2 and Hand.</p>
+<p>They reside in the tract between Turan, Multan, and Mansura, to the west of the</p>
+<p>They breed camels, which after in Khurasan are sought Miliran. and purpose having crosses from elsewhere, for those Bactria. Tht city where the Budhites cany on their trade is Kandabil, and resemble men in houses made of they desert.</p>
+<p>live</p>
+<p>The Mands dwell on the banks of the Miliran, reeds and grass. from the boundary of Multan to the sea, and in the desert between</p>
+<p>They have many cattle sheds and pasturages, Makran and Famhal. and form a large population.</p>
+<p>Jarn’a Masjids at Famhal, Sindan, Saimur, and Kam- There are cities, and the Muhammadan baya, all which are strong and great</p>
+<p>They produce mangoes, cocoa-nuts, precepts are openly observed. lemons, and rice in great abundance, also great quantities of honey, but there are no date trees to be found in them. The villages of Dahuk 3 and Kalwan are contiguous to each other,</p>
+<p>4 and Armabil.</p>
+<p>Kalwan situated between Labi is a dependency of and Dahuk Makran, of Mansura.</p>
+<p>last mentioned these that scarce, but crops grow without irrigation, and places fruit cattle are abundant. Turan 5 is a town.</p>
+<p>The and Kasdar with dependent towns villages.</p>
+<p>city governor is Muin bin Ahmad, but the Khutba is read in the name<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">15</a></sup><sup id="fnref:p76-2"><a class="footnote-ref" href="#fn:p76-2">16</a></sup><sup id="fnref:p76-3"><a class="footnote-ref" href="#fn:p76-3">17</a></sup><sup id="fnref:p76-4"><a class="footnote-ref" href="#fn:p76-4">18</a></sup></p>
+<p>IBN HATJKAL. of the Khalifa only, and the place of his residence is at the city of Kaba-Kanan.</p>
+<p>is a cheap place, where pomegranates, grapes*</p>
+<p>This and other pleasant fruits are met with in abundance</p>
+<p>; but there are no date trees in this district. '[ Here ends the extract from that which follows is the AshTcalu-l Bildd;</p>
+<p>from Ihn Haukal, as translated into Latin by M. Gildemeister.</p>
+<p>From There is a desert between Bania, Kamuliul, and Kambaya. Kambaya to Saimur the villages lie close to one another, and there is much land under cultivation.</p>
+<p>The Moslims and infidels in this tract wear the same dresses, and let their beards grow hi the same</p>
+<p>They use fine muslin garments on account of the extreme fashion.</p>
+<p>The men of Multan dress in the same way.</p>
+<p>The language of heat. Mansura, Multan, and those parts is Arabic and Sindian.</p>
+<p>In Makran</p>
+<p>All wear they use Persian and Makranic.</p>
+<p>short tunics except the merchants, who wear the men of shirts and cloaks of cotton, like ’Irak and Persia. From Mansura to Debal</p>
+<p>; from Mansura to six days’ journey</p>
+<p>Mansura Multan, twelve from</p>
+<p>Turan, about from fifteen Kasdar, the chief city of Turan, to Multan, twenty</p>
+<p>; from Mansura</p>
+<p>The whole length of the nearest boundary of Budha, fifteen.</p>
+<p>of Makran, from Taiz to Kasdar, the jimisdiction is about fifteen. From Multan to the nearest border of Turan</p>
+<p>He who is about ten. travels from Mansura to Budlia must go the banks of along</p>
+<p>From Kandabil to Mansura Mihran, as far as the city of Sadustan. about days’ journey from Kandabil to Multan, by eight</p>
+<p>; from Mansura to Kamuliul, from Kamuliul ten eight desert,</p>
+<p>Kambaya is one parasang distant from the sea, and Kambaya, four. about four from Subara, which is about half a parasang from the sea. From Subara to Simian, which is the same distance from the sea, is about ten 2 days’ journey</p>
+<p>; from Sindan to Saimur about five; from Saimur to Sarandip, about from Multan to Basmad, two fifteen from Basmad to Alruz [Alor], three</p>
+<p>; from Alruz to Ayara [Annari],</p>
+<p>[“ Kizk&amp;nan,” Gildemeister.</p>
+<p>See Note A. in Appx.]<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">19</a></sup></p>
+<p>from Ayara [Annan]</p>
+<p>to Valara</p>
+<p>[Ballari], two; from</p>
+<p>Valara foiu to Mansura, one from Debal to Kannazbur,</p>
+<p>\: from Debal fourteen and that is on the road from Debal</p>
+<p>Manliatara [Manjabari]</p>
+<p>two. to Kannazbur; from Yallara [Ballari] to Ayara [Annan], four para-</p>
+<p>1 and Bania</p>
+<p>Kamuhul from Mansura is two days’ journey, sangs</p>
+<p>The Mihran at one is the chief river of intervenes stage distance.</p>
+<p>in a mountain, from which also some of those parts.</p>
+<p>Its source is</p>
+<p>Many feeders</p>
+<p>Jihiiu great rivers increase flow.</p>
+<p>its volume, and it appears like the sea in the neighbourhood of Multan. It then flows by Basmad, Alruz, and Mansura, and falls into the sea,</p>
+<p>Its water is veiy sweet, and there are said to to the east of Debal. be crocodiles</p>
+<p>Egypt.</p>
+<p>It equals the Nile like those volume and strength of current.</p>
+<p>It inundates the land during the summer rains, and on its subsidence the seed is sown, as in Egypt. The river Sandaruz [Sind-rud]</p>
+<p>is about three days’ distant from</p>
+<p>Its waters are abundant and</p>
+<p>I was Multan.</p>
+<p>sweet.</p>
+<p>told that its confluence with the Mihran is above Basmad, but below Multan.</p>
+<p>also a great and sweet river, on whose Jandaruz</p>
+<p>[Jand-rud] bank</p>
+<p>It falls into the Mihran below the is the city of Jandaruz. Sandaruz [Sind-rud] towards the country of Mansura. Makran contains chiefly pasturages and fields, which cannot be irrigated on account of the deficiency of water.</p>
+<p>Between Mansura and Makran the waters from the Mihran form lakes, and the inhabi-</p>
+<p>Those who are tants of the country are the Indian races called Zat. near the river dwell in houses formed of reeds, like the Berbers, and fish and aquatic</p>
+<p>Another clan of eat birds. them, who live remote from the banks, are like the Kurds, and feed on milk, cheese, and bread made of millet. We have now reached the extreme eastern border of the dominions</p>
+<p>The revenue of the kings and governors is small, and not of Islam. more than</p>
+<p>Some, no doubt, have less to satisfy their actual needs. than they wish.<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">20</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="569" height="955">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0070.jpg" alt="Page 70 of the scan: a picture, a plate or a page with little text." loading="lazy" width="549" height="905">
+<figcaption><strong>Scan page 70.</strong> Page 70 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 67–78 of the <a href="https://archive.org/details/historyofindiaas01elli">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p68-1">
+<p>Here a space</p>
+<p>left blank, and in the margin are</p>
+<p>of about six inches square the words “ This space is for the map of the world, hut it is not large enough, there-</p>
+<p>original from which he fore the copyist has deviated from the</p>
+<p>transcribed, and stands in the preceding page.”&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>[Uri Bodl. Codd. [Skt.] Cat., p. 209.]&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>[Mountains in Kirman, near the coast.] [This name</p>
+<p>Sir H.</p>
+<p>is not to be found in</p>
+<p>text, but it was given in the</p>
+<p>Elliot’s translation, and it is also in Ibn Haukal, so that it is right without doubt.] VOL.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>In the Ashkalu-1 Bilad</p>
+<p>this is plainly either Birun, or Niriin, as suggested by M.</p>
+<p>The original text which he has given of Ibn Haukal has no resem- Gildemeister. blance to either name.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-2">
+<p>[Ibn Haukal adds that there are other more</p>
+<p>as Farzan and</p>
+<p>distant places such Kauauj in the deserts, to which only merchants go.]</p>
+<p>[Gildemeister’s translation of Ibn Haukal here adds, “ Cui fabularum liber scrip-</p>
+<p>Nomen habet a regno, eodem mode quo Ghana et Kaugha et alia regionia tus</p>
+<p>est. simul et regis nomina sunt.”</p>
+<p>There is no mention of this in the Ashkalu-1 Bilad.]&#160;<a class="footnote-backref" href="#fnref:p72-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-3">
+<p>There is nothing like this in Gildemeister’s version, but the assertion corresponds</p>
+<p>says, “In</p>
+<p>[Instead</p>
+<p>of this passage</p>
+<p>Gildemeister</p>
+<p>of Mas’udi. with</p>
+<p>the statement</p>
+<p>Regnum iis omnibus preces hunt, non omissa publica per solitas formulas indictione. hoc late patet.”]&#160;<a class="footnote-backref" href="#fnref:p72-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>[Here there must have been a line omitted from the text as printed by Sir n. Elliot.]</p>
+<p>[“ Drachmam cum octava parte valentes.”</p>
+<p>Gildemeisier.]</p>
+<p>Gildemeister has “ in crinibus et tunicis.”</p>
+<p>See Keinaud,</p>
+<p>Ji t Mem. sur VInde, 237.]&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>The Ashkalu-1 Bilad says “burj,” or bastion, which</p>
+<p>first sight would seem a more probable reading; but the reasons assigned for reading the word “farj ” are so strong, as set forth by M. Hamaker, in his note to the Descriptio Iracee Persicce (p. 67), that we</p>
+<p>to consider “burj”</p>
+<p>are not</p>
+<p>[Quatremere</p>
+<p>entitled</p>
+<p>as the</p>
+<p>correct reading.</p>
+<p>Ibn</p>
+<p>Khurdadba and concurs</p>
+<p>in reading</p>
+<p>“farj.”</p>
+<p>Jour,</p>
+<p>Sav.</p>
+<p>See</p>
+<p>des</p>
+<p>also</p>
+<p>the account given in the Chach-n&amp;ma.]&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Ibn Haukal</p>
+<p>says, “with expanded fingers.”</p>
+<p>Zakariya Kazwini, following Istakhri, says “ closed hands.” The Ashkalu-1 Bilad concurs with Ishtakhri, as quoted by</p>
+<p>Kosegarten Be Mohammede Ibn Batuta</p>
+<p>speaks</p>
+<p>of four hands,</p>
+<p>Idrisi</p>
+<p>in the original would authorize that instead of four fingers, and a very slight change reading.</p>
+<p>See post.</p>
+<p>TSir II. Elliot’s printed text terminates here, and so the remainder of</p>
+<p>the translation has not been revised.]</p>
+<p>it is the Musulmans who do this.]</p>
+<p>[According to Kazwini&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>This most resembles the word in the Ashkalu-1 Bilad.</p>
+<p>See Note A. in Appx.&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>Ibn Haukal says to the east.</p>
+<p>The text of the Ashkalu-1 Bilad</p>
+<p>is plain on</p>
+<p>this point, and the Map also represents Debal to the west.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-2">
+<p>M. Gildemeister translates this “locus</p>
+<p>est,” which</p>
+<p>is scarcely consistent</p>
+<p>sterilis</p>
+<p>in which with the previous assertion about the</p>
+<p>his copy does not</p>
+<p>cultivation,</p>
+<p>also concur—“ Agros non habet irriguos.”&#160;<a class="footnote-backref" href="#fnref:p75-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-3">
+<p>[See Note A. in Appx.]&#160;<a class="footnote-backref" href="#fnref:p75-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-4">
+<p>[Ibn Haukal adds, “ These cities are about equal to each other.’’]</p>
+<p>speaking of Annari and</p>
+<p>[Abu-1 Fida</p>
+<p>passage</p>
+<p>(p. 347</p>
+<p>Text), in</p>
+<p>refers</p>
+<p>this Kallari.&#160;<a class="footnote-backref" href="#fnref:p75-4" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>[See Note A. in Appx.]&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-2">
+<p>The passage is difficult.</p>
+<p>Gildmeister says, “ Gentiles, qui in Sindia degunt, sunt</p>
+<p>et gens quoe Mund vocatur.</p>
+<p>Bodha nomen</p>
+<p>est variarum tribuum,” Bodhitte,</p>
+<p>etc.</p>
+<p>also the note in which he adduces a passage from Ibn Haukal, (p. 172), -where</p>
+<p>see showing that there was a class of Jats known by the name of Nodha, in the neigh-</p>
+<p>therefore the passage may be translated “ Nodhites and bourhood of Multan, and Mands.”</p>
+<p>[See Note A. in Appx.]&#160;<a class="footnote-backref" href="#fnref:p76-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-3">
+<p>[Ibn Haukal has “ Rahuk,” and Idrisi “ Rahdn and Kalwan.”] [“ Kiz” in Ibn Haukal and Idrisi.]&#160;<a class="footnote-backref" href="#fnref:p76-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-4">
+<p>The printed text says. “Turan is a valley, with a city of the same name, in the centre of which is a citadel.”&#160;<a class="footnote-backref" href="#fnref:p76-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>[So according</p>
+<p>to Gildemeister;</p>
+<p>but “five” seems to be the</p>
+<p>right number.</p>
+<p>See Istakhri and Idrisi.]&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>He has just</p>
+<p>said, only a few lines before, that the distance between these two towns is eight days’ journey; and that</p>
+<p>is, doubtless, the correct distance</p>
+<p>otherwise, we should have only</p>
+<p>six days' journey between Mansura and Kambaya, which</p>
+<p>Abu-1 Fid a, moreover, gives the distance as eight days’ journey. obviously incorrect.</p>
+<p>[See Note in Appx.]&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="al-istakhri.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. AL ISTAKHRI.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. AL ISTAKHRI.
+</div>
+</div>
+</a>
+<a href="suru-l-bulda-n.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. SU’RU-L BULDA&#39;N.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. SU’RU-L BULDA'N.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
