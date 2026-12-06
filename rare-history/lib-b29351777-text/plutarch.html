@@ -1,0 +1,941 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-b29351777-text/plutarch.html">
+<link rel="prev" href="diodoros-siculus.html">
+<link rel="next" href="justin.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. PLUTARCH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-plutarch" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. PLUTARCH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The invasion of India by Alexander the Great (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-india-its-invasion-by-alexander-the-great.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANCIENT INDIA ITS INVASION BY ALEXANDER THE GREAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arrians-anabasis.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ARRIAN’S ANABASIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="q-curtius-rufus.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Q. CURTIUS RUFUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diodoros-siculus.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DIODOROS SICULUS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. PLUTARCH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="plutarch.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. PLUTARCH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-plutarch" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 PLUTARCH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="justin.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. JUSTIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="biographical-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIOGRAPHICAL APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indices.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDICES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-plutarch" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 PLUTARCH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-plutarch">Chapter 4: PLUTARCH<a class="headerlink" href="#chapter-4-plutarch" title="Permanent link">&para;</a></h1>
+<h2 id="41-plutarch">4.1 PLUTARCH<a class="headerlink" href="#41-plutarch" title="Permanent link">&para;</a></h2>
+<p>PLUTARCH</p>
+<p>PLUTARCH’S LIFE OF ALEXANDER</p>
+<p>Chapter L VIII.—Alexander at Nysa</p>
+<p>. When the Macedonians were hesitating to attack it was the city called Nysa, because the river which ran past</p>
+<p>“ Unlucky man am,” Alexander exclaimed, deep, that “ why did</p>
+<p>I not learn to swim ? ”</p>
+<p>and saying pre-</p>
+<p>After he had withdrawn from pared to ford the stream. the assault, envoys arrived from the besieged with an offer</p>
+<p>They were at first surprised to find him clad to surrender. in his armour, and still stained with the dust and blood of cushion was then brought him, which battle.</p>
+<p>of the envoys to take and be seated. requested the eldest This man was called Akouphis, and he was so much struck splendour and he was courtesy with which with asked what countrymen must do ceived that</p>
+<p>“ They must make him their friend.</p>
+<p>Alexander replied make you their governor, and send me a hundred of their this Akouphis laughed, and best men.”</p>
+<p>said thinks, O King should if, instead of the rule better best, you took the worst.” Chapter LIX.—Interchange of civilities between</p>
+<p>Ai lexander and Taxilcs—Alexander breaks his faith zvith Indian mercenaries, and hangs some Indian philosophers is said, ruled over a part of India which was</p>
+<p>Taxiles, it good pasturage, and had</p>
+<p>Egypt, afforded large 306 was shrewd man, and very after fertile soil.</p>
+<p>“ Why should we;</p>
+<p>to him had embraced Alexander, said if you have come two, Alexander, fight with one another to take away from us neither our water nor our necessary food—the only things about which sensible men ever care it money to quarrel and for anything else, fight.</p>
+<p>call</p>
+<p>I am you, what</p>
+<p>I have than it property, or call richer</p>
+<p>I would is at your service have than but you, less to your</p>
+<p>Alexander not object to stand debtor bounty.” was delighted with what he said, and, giving him his right</p>
+<p>“ Perhaps you hand in token of his friendship, exclaimed think from the friendly greetings we have exchanged our</p>
+<p>There continued without intercourse contest.</p>
+<p>will knife with you in you are mistaken, for</p>
+<p>I will war that you do not overcome good offices, and will see</p>
+<p>Alexander after having generosity.”</p>
+<p>therefore, received many presents from Taxiles, and given him more last drank health, and accompanied return, at the toast with the present of a thousand talents of coined greatly vexed money.</p>
+<p>This act of but friends, favour with many of the made him stand higher bar-</p>
+<p>Indian mercenary barians.</p>
+<p>troops, consisting, as found they did, of the best soldiers in the country, which and defended attacked, flocked cities them with vigour, he thus incurred greatest serious losses, and accordingly concluded treaty of peace with them but afterwards, as they were going away, set upon killed them them while road, and they were blot on This rests martial fame, for on foul other occasions he observed civilised warfare rules</p>
+<p>The philosophers gave him as became a king . 1 less because than mercenaries, they trouble reviled princes who for him and encouraged declared free</p>
+<p>On this account he from authority.</p>
+<p>revolt states hanged many of them . 2<sup id="fnref:p360-1"><a class="footnote-ref" href="#fn:p360-1">1</a></sup><sup id="fnref:p360-2"><a class="footnote-ref" href="#fn:p360-2">2</a></sup></p>
+<p>307 Chapter LX. — The account of the battle with Poros, given by Alexander himself—Alexander*s noble treatment of Poros</p>
+<p>How war was conducted</p>
+<p>Poros against has</p>
+<p>He tells us that the his own described letters. Hydaspes between two camps, and</p>
+<p>Poros ran that with his elephants which he had posted with heads their towards guarded constantly stream, passage. Alexander day day, caused great himself, noise after be made and disturbance to camp, in order that the barbarians might be gradually led to moveview ments without alarm.</p>
+<p>last, upon dark and stormy night, he took a part of the infantry and a choice body of cavalry, marched to a considerable distance from the enemy, and crossed over to an island of no great</p>
+<p>Here size.</p>
+<p>army was exposed with rage violent fell down thunderstorm, amid which in torrents, and rain his men saw some though he dead with struck lightning, he nevertheless advanced from and island</p>
+<p>The Hydaspes reached the furthermost bank of the river. was now by the and raging flooded current rains, a new width, down had which chosen channel of great this new a great body of water was fording carried.</p>
+<p>keep with bed, could footing, difficulty</p>
+<p>It was bottom was very slippery and uneven.</p>
+<p>here that is said to have exclaimed, “ O Athenians Alexander can you what your dangers undergo earn believe applause ? ”</p>
+<p>This authority particular rests for Alexander himself merely that he says Onesikritos, men waded arms and and under their left rafts, through the water second with torrent their crossing, he himself rode forward about</p>
+<p>After breasts. twenty stadia in advance of the infantry, concluding that the enemy attacked him with their cavalry only, he could if they moved easily rout them forward but their entire could bring infantry into before force, field</p>
+<p>He was both began. fighting right conclusions, for in with 1000 and horse war-chariots of the fell enemy, and capturing every these routed, chariot, and slaying 400 of the horsemen.</p>
+<p>Poros thus perceived</p>
+<p>Alexander and himself had crossed that therefore advanced against him with army, except some troops which he left to guard his camp, in case bank Macedonians from should opposite cross and</p>
+<p>Alexander, dreading elephants attack great numbers of the enemy, did not engage with them in front, but attacked them himself on wing, orderleft fall upon them on ing Koinos to</p>
+<p>Both wings right.</p>
+<p>enemy, driven from were broken, and their position, centre where thronged always towards the elephants</p>
+<p>The which began were posted.</p>
+<p>contest, early morning, was so obstinately maintained that it was fully the eighth hour of the day before</p>
+<p>Indians renounced all attempts at further resistance.</p>
+<p>This description of the given himself chief actor battle</p>
+<p>Most historians are agreed that Poros stood four letters. cubits and a span high, and was form that gigantic elephant which not less proportioned to the him, carried and which was was than biggest, rider showed ordinary</p>
+<p>This elephant horse.</p>
+<p>size wonderful sagacity and care for its royal master, for while it defended him against it was still vigorous his assailants but when he was and them, repulsed perceived that ready to sink from the number of his wounds and bruises, fearing that he might gently lowered back, off fall itself to the ground, and as it knelt quietly extracted</p>
+<p>When his body with was from</p>
+<p>Poros darts trunk. taken prisoner, Alexander asked him how he wished</p>
+<p>“ Like</p>
+<p>When answered king,”</p>
+<p>Poros.</p>
+<p>treated. Alexander asked if he had anything further else request, “ Every thing,”</p>
+<p>comprised</p>
+<p>Poros, “ is rejoined</p>
+<p>Alexander words, not only king.”</p>
+<p>like</p>
+<p>Poros in his kingdom with reinstated satrap, title but added a large province to it, subduing the inhabitants</p>
+<p>309 of government whose was form</p>
+<p>This republican.</p>
+<p>5000 contained country, considersaid, tribes, cities, and number. 1 subdued without able villages large, over which besides another district times three he appointed Philippos, one of his friends, to be satrap. Chapter LXI.—Death of Boukephalas, and Alexander'</p>
+<p>regret at his loss</p>
+<p>Poros, Boukephalas</p>
+<p>After with not battle died, immediately, but some time afterwards, from wounds which engagement.</p>
+<p>This account received which most historians give, but</p>
+<p>Onesikritos says that and had age died overwork, reached old for</p>
+<p>Alexander deeply year. 2 regretted thirtieth loss, as much to heart had been taking that</p>
+<p>He founded a city in faithful friend and companion.</p>
+<p>named honour and banks</p>
+<p>Hydaspes, is also recorded that when he lost a pet Boukephalia. dog called</p>
+<p>Peritas, which he had brought up, and of which he was very fond, he founded a city and it by the called name of this dog.</p>
+<p>tells us that he had heard</p>
+<p>Sotion from Potamon of Lesbos.<sup id="fnref:p363-1"><a class="footnote-ref" href="#fn:p363-1">3</a></sup><sup id="fnref:p363-2"><a class="footnote-ref" href="#fn:p363-2">4</a></sup> Chapter LXII.-— The army refuses to advance to the Ganges</p>
+<p>—Alexander, preparing to retreat, erects altars which</p>
+<p>Praisian were afterwards held veneration by the kings— The opinion of Androkottos</p>
+<p>The with</p>
+<p>Poros depressed battle spirits Macedonians, and made them advance very unwilling</p>
+<p>For it was with utmost</p>
+<p>India. farther into difficulty they had beaten him when the army he led amounted they now</p>
+<p>2000 and</p>
+<p>20,000 only infantry cavalry, most resolutely opposed Alexander when he insisted that</p>
+<p>Ganges. 1</p>
+<p>This they should they heard, cross had stadia, and depth breadth of two-and-thirty banks 100 were covered while fathoms, farther with armed</p>
+<p>For and men, over horses, elephants.</p>
+<p>2 were and kings of the Gandaritai reported</p>
+<p>Praisiai army him of 80,000 waiting with horse, for</p>
+<p>8000</p>
+<p>6000 war and 200,000 fighting chariots, foot,</p>
+<p>Nor was any exaggeration, not elephants.</p>
+<p>for</p>
+<p>Androkottos,3 who had long time afterwards that mounted</p>
+<p>500 presented</p>
+<p>Seleukos with throne, elephants, and overran and subdued the whole</p>
+<p>India an army of 600,000</p>
+<p>Alexander men. with and withdrew and vexation rage shutting tent, himself up lay feeling no gratitude towards there those who had the Ganges purpose thwarted of crossing regarding a retreat as tantamount to but confession swayed</p>
+<p>But being persuasions defeat. friends, and the entreaties of his soldiers who stood weepand lamenting door tent, he ing last relented, and prepared to retreat.</p>
+<p>first, however, con-</p>
+<p>Fie<sup id="fnref:p364-1"><a class="footnote-ref" href="#fn:p364-1">5</a></sup><sup id="fnref:p364-2"><a class="footnote-ref" href="#fn:p364-2">6</a></sup><sup id="fnref:p364-3"><a class="footnote-ref" href="#fn:p364-3">7</a></sup></p>
+<p>3i i trived many unfair devices to his fame among exalt for men and for instance, causing arms natives, stalls and bridles for horses to be made much beyond the usual</p>
+<p>He also size, and these he about.</p>
+<p>left scattered erected altars for the gods which the kings of the Praisiai even to the present day hold in veneration, crossing the offer sacrifices upon them in the Hellenic fashion . 1</p>
+<p>Androkottos himself, who was then but a youth, saw Alexander himself, and afterwards used to declare that Alexander could easily have taken whole country since possession of the the king was hated and despised by his subjects for and meanness wickedness disposition origin . 2 Chapter LXIII.—Alexa?ider starts on a voyage down stream way— He reducing dangerously the capital of the Malloi— Extraction of tribes wounded the arrozv from his wound-—His recovery</p>
+<p>Alexander, who wished to see</p>
+<p>After marching thence the outer ocean, ordered many rafts and vessels managed fell down the rivers in be built, and he then with oars a leisurely manner.</p>
+<p>But the voyage was neither an idle one nor unattended warlike operations, for at times with disembarked, and cities which adjoined attacking the banks succeeded in subduing them</p>
+<p>But he very life when he was amongst the people called nearly lost his</p>
+<p>Malloi, who were be the most warlike of said after he had</p>
+<p>For besieging</p>
+<p>Indians.</p>
+<p>their city, driven the defenders from the walls by volleys of missiles, first man to ascend a scaling ladder and reach he was the the summit of the</p>
+<p>Just then the ladder broke, so wall . 3 alone, and as the barbarians who that he was almost left inside shot at him were standing of the wall at the foot<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">8</a></sup><sup id="fnref:p365-2"><a class="footnote-ref" href="#fn:p365-2">9</a></sup><sup id="fnref:p365-3"><a class="footnote-ref" href="#fn:p365-3">10</a></sup> 312 from below, he was repeatedly hit with their missiles.</p>
+<p>leaped down into the midst himself and therefore poised</p>
+<p>The of his enemies, alighting by good chance on his feet.</p>
+<p>them made arms brandished flashing some barbarians think lightning supernatural that person, and round splendour played they therefore</p>
+<p>But when they saw that he drew back and dispersed.</p>
+<p>some was two them attended followers only, attacked him swords and with close-quarters spears, man, who one while stood off, shot farther little arrow from his bow bent, and with such force that full corselet and lodged through pierced itself staggered under the blow bones breast .1 ran up with his and sank upon barbarian knees, the drawn scimitar to despatch him.</p>
+<p>Peukestas and Limnaios placed themselves before Alexander to protect him both them them were wounded, one but mortally Peukestas, who to make some resistsurvived, continued</p>
+<p>Indian with his own hand.</p>
+<p>king ance, while slew the many places wounded Alexander was and last club, which forced a blow neck from a received him support with lean against wall his face for</p>
+<p>Macedonians, who by</p>
+<p>The the enemy. turned towards this time had come up, crowded round him, and snatching him up, now insensible to him, carried him off all around rumour immediately through ran tent. camp he was dead, and his attendants having with that difficulty sawed arrow, which had through great after much trouble to take wooden shaft, were thus able</p>
+<p>They had next the barbed extract off corselet.</p>
+<p>of the arrow which was head one of his firmly fixed arrow-head have measured</p>
+<p>This three said ribs.</p>
+<p>and</p>
+<p>Accordfingers’ breadths in width four length. ingly, when pulled out, he swooned away and was it was brought very near gates death, but length<sup id="fnref:p366-1"><a class="footnote-ref" href="#fn:p366-1">11</a></sup><sup id="fnref:p366-2"><a class="footnote-ref" href="#fn:p366-2">12</a></sup></p>
+<p>313</p>
+<p>When he was out danger, but revived.</p>
+<p>very still follow the mode of weak, having long time for life most conducive to the restoration health, he heard and disturbance outside learning that tent, Macedonians were longing to see him he put on his cloak and went out to them.</p>
+<p>After sacrificing to the gods, he moved and again forward subdued extent great and many country considerable that lay cities route.</p>
+<p>Chapter LXIV.—Alexander s interview with the</p>
+<p>Indian gymnosophists</p>
+<p>He captured ten of the gymnosophists who had been concerned</p>
+<p>Sabbas 1 persuading principally revolt, and had done much harm otherwise to</p>
+<p>Macedonians. These men are thought great adepts in the art of returning brief and pithy answers, and Alexander proposed solution some hard questions, declaring that he for their the one who would answer put death not did correctly and then the others in order . 2</p>
+<p>“ Which he took to be the</p>
+<p>He demanded of the</p>
+<p>He answered, more numerous, the or the dead ? ”</p>
+<p>living “ The living, for the dead are not.”</p>
+<p>“ Which</p>
+<p>The was second asked, breeds largest</p>
+<p>He answered, “ The land, animals, the sea or the land ? ”</p>
+<p>is only a part of it.” for the sea<sup id="fnref:p367-1"><a class="footnote-ref" href="#fn:p367-1">13</a></sup><sup id="fnref:p367-2"><a class="footnote-ref" href="#fn:p367-2">14</a></sup> 314</p>
+<p>“ Which</p>
+<p>The was third asked, cleverest</p>
+<p>“ That which man beasts ? ”</p>
+<p>with is not answered, yet acquainted.”</p>
+<p>“ For what reason he induced</p>
+<p>The fourth was asked,</p>
+<p>“ Because Sabbas wished revolt ? ”</p>
+<p>answered, him to live with honour or die with honour.”</p>
+<p>“ Which he thought existed</p>
+<p>The fifth was asked,</p>
+<p>“ The day was the day or night ? ”</p>
+<p>answered, first by one day.”</p>
+<p>king appeared surprised</p>
+<p>“ Impossible added, questions require solution, impossible answers.”</p>
+<p>“ How</p>
+<p>Alexander then turning to the sixth asked him</p>
+<p>He answered, a man could best make himself beloved ? ” “ If a man being possessed of great power did not make himself to be feared.”</p>
+<p>Of the remaining three, one being asked “ How a man</p>
+<p>“ By doing that which could become a god ? ”</p>
+<p>replied, impossible for a man to do.”</p>
+<p>The next being asked, “ Which of the two was stronger, death ? ”</p>
+<p>“ Life, because bears replied, life many evils.”</p>
+<p>“ How</p>
+<p>The it was honourable being long asked, last</p>
+<p>“ As long as he does not a man answered, live ? ” for think it better to die than to live.”</p>
+<p>Upon</p>
+<p>Alexander, turning to the judge, requested him they had answered give decision.</p>
+<p>said</p>
+<p>“ Since each one worse your than such other.</p>
+<p>“ you</p>
+<p>Alexander judgment,”</p>
+<p>yoursaid, shall</p>
+<p>“ Not put self the death.”</p>
+<p>so,” said king, unless you are false to your word, for you said he who gave worst answer should be the that to die.”</p>
+<p>3i5 Chapter LX V.— Onesikritos with the Indian gymconfers</p>
+<p>Kalanos and Dandamis—Kalanos nosophists visits</p>
+<p>Alexander and shozus him a symbol of his empire</p>
+<p>The king then gave them presents and dismissed them homes.</p>
+<p>to the most sent</p>
+<p>Onesikritos their also sages, who renowned themselves these lived they would come request tranquil seclusion, that</p>
+<p>Onesikritos was a philosopher who belonged him .1</p>
+<p>This of Diogenes school</p>
+<p>Cynic.</p>
+<p>tells us that men ordered him one of</p>
+<p>Kalanos with the these called most overbearing insolence and rudeness take discourse—otherwise he off clothes, and naked listen with him would not conversation even enter into came</p>
+<p>Dandamis, however, was from</p>
+<p>Zeus of a himself. milder temper, and when he had been told about Sokrates, Pythagoras and to him said they appeared</p>
+<p>Diogenes, he to have been men of genius, but from an excessive deferlives too much to had ence laws subjected their</p>
+<p>But other writers tell us that he said their requirements.</p>
+<p>“ For what purpose has Alexander nothing more than the way hither?” come</p>
+<p>Taxiles, however, persuaded</p>
+<p>His real name was Sphines, Kalanos to visit Alexander. but as he saluted those whom he met with “ Kale,” which</p>
+<p>“ Chairein ”</p>
+<p>“ All</p>
+<p>Indian equivalent</p>
+<p>(that was</p>
+<p>Greeks</p>
+<p>This</p>
+<p>Kalanos. hail ”), called philosopher, we told, showed</p>
+<p>Alexander a symbol of are threw down the ground a dry and empire.</p>
+<p>and foot on the edge planted hide shrivelled But when trodden down in one place, it was it started up</p>
+<p>He then walked it and showed everywhere else.</p>
+<p>all round that the same thing took place wherever trod, until at length he stepped into the middle, and by doing so made show was symbol</p>
+<p>This intended lie flat. Alexander empire from should that control centre, and not wander away to its distant extremities.<sup id="fnref:p369-1"><a class="footnote-ref" href="#fn:p369-1">15</a></sup> Chapter LX VI.— Alexander island</p>
+<p>Skilloustis and sailing thence explores the sea—Sufferings of his visits army on the march homeward</p>
+<p>, and extent of its</p>
+<p>—Relief sent by the satraps losses</p>
+<p>Alexander’s voyage down the sea occu-</p>
+<p>On reaching the ocean he pied seven months.</p>
+<p>sailed which himself has but island called</p>
+<p>Skilloustis, known which generally landing</p>
+<p>Psiltoukis. 1 there he sacrificed gods, exploring afterwards and nature sea coast could far</p>
+<p>This done, he praying turned back, after penetrate.</p>
+<p>no man gods might that ever overpass limits which his expedition had reached.</p>
+<p>ordered fleet to. sail along the coast, keeping India on the right hand</p>
+<p>; and he appointed</p>
+<p>Nearchos to the chief command, with</p>
+<p>Onesikritos as the master pilot.</p>
+<p>returning by land with himself, army, marched through country of the Oreitai, where he was reduced to the sorest straits from the scarcity</p>
+<p>13.—Greek</p>
+<p>Fig.</p>
+<p>numand such provisions, lost</p>
+<p>Warship.</p>
+<p>bers of men that he hardly brought back from India the fourth part of his military force, though</p>
+<p>Many</p>
+<p>1 20,000 foot and it with he entered</p>
+<p>1 5,000 horse.</p>
+<p>malignant distempers, wretched from food, and perished most from heat, but hunger, scorching sheer for their march lay through an uncultivated region, inhabited only by some owners small and miserable savages, of sheep, accustomed breed feed inferior sea-fish, their flesh a rank and disagreeable flavour. which gave to</p>
+<p>The<sup id="fnref:p370-1"><a class="footnote-ref" href="#fn:p370-1">16</a></sup><sup id="fnref:p370-2"><a class="footnote-ref" href="#fn:p370-2">17</a></sup></p>
+<p>317 With great traversed therefore, difficulty, desert in sixty days, and reached Gedrosia, where region all the men abundance were once supplied with provisions, furnished by the satraps and kings of the nearest provinces. Chapter LX VII.—Alexander and the army indulge in wild revelry on emerging from the desert</p>
+<p>After he had given his forces some time to recruit, he led them for seven days through Kara joyous revel companions mania.</p>
+<p>himself with sat table mounted drawn oblong platform eight lofty horses, and conspicuous position feasted continuthat ally both by day and by night.</p>
+<p>This carriage was followed others, some and numberless hangings with purple embroidered and screened with canopies, others overboughs arching green always conveying gathered, fresh friends and officers crowned with the rest of Alexander’s garlands and drinking wine.</p>
+<p>There was not a helmet, a to be seen, but along road shield, or a pike and were dipping earthen horns, soldiers cups, vessels and and one drinking into great flagons wine, jars healths, some they went marching forward, another’s and</p>
+<p>Wherever they they way.</p>
+<p>others sat might pipe and heard music passed of the flute and the voices of women singing and and dancing making</p>
+<p>During and merry.</p>
+<p>disorderly dissolute march cups indulged soldiers their ribald after present among if the god Dionysos himself were jests, as them and accompanying their joyous procession . 1</p>
+<p>Alexander, on reaching of Gedrosia, again halted capital feasting and to refresh his army, and it with entertained revelry.</p>
+<p>the flesh of sea-birds, because for want received from the natives a present of</p>
+<p>The admiral recorded of grass the sheep were fed on fish, sheep and fish.<sup id="fnref:p371-1"><a class="footnote-ref" href="#fn:p371-1">18</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0357.jpg" alt="Page 357 of the scan: a picture, a plate or a page with little text." loading="lazy" width="865" height="1576">
+<figcaption><strong>Scan page 357.</strong> Page 357 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0358.jpg" alt="Page 358 of the scan: a picture, a plate or a page with little text." loading="lazy" width="865" height="1576">
+<figcaption><strong>Scan page 358.</strong> Page 358 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0372.jpg" alt="Page 372 of the scan: a picture, a plate or a page with little text." loading="lazy" width="865" height="1576">
+<figcaption><strong>Scan page 372.</strong> Page 372 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 357–372 of the <a href="https://archive.org/details/b29351777">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p360-1">
+<p>The Brahmans of Sindh are here&#160;<a class="footnote-backref" href="#fnref:p360-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-2">
+<p>This</p>
+<p>occurred</p>
+<p>incident zaga, the capital of Assakenos.</p>
+<p>referred to.&#160;<a class="footnote-backref" href="#fnref:p360-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-1">
+<p>“When the Greek writers tell us</p>
+<p>the Greeks were misled</p>
+<p>evident</p>
+<p>that</p>
+<p>district between the Hydas-</p>
+<p>so com-</p>
+<p>exaggerated that the</p>
+<p>the</p>
+<p>reports</p>
+<p>mon pes and the Hyphasis alone contained</p>
+<p>and</p>
+<p>which</p>
+<p>with</p>
+<p>Orientals,</p>
+<p>all</p>
+<p>(!), none of which was less</p>
+<p>were greedily swallowed by the 5000 cities</p>
+<p>histhan that of Cos (Strabo, xv. p. 686),</p>
+<p>of Alexander with a view of</p>
+<p>torians and</p>
+<p>dominions</p>
+<p>magnifying the</p>
+<p>exploits of the great</p>
+<p>that</p>
+<p>the</p>
+<p>Poros,</p>
+<p>conqueror.”—Bunbury, Hist, of Anc. which</p>
+<p>were</p>
+<p>between</p>
+<p>confined</p>
+<p>the Hydaspes and the Acesines—a tract</p>
+<p>Geog.</p>
+<p>p. 453.&#160;<a class="footnote-backref" href="#fnref:p363-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-2">
+<p>See Note</p>
+<p>in widthnot more</p>
+<p>112, and</p>
+<p>than 40 miles</p>
+<p>to Arrian, contained 300 cities [id.</p>
+<p>to Curtius,</p>
+<p>p. 212.</p>
+<p>p. 698),</p>
+<p>it is&#160;<a class="footnote-backref" href="#fnref:p363-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-1">
+<p>This seems an almost inexcusable</p>
+<p>he wrote so carelessly that he did not</p>
+<p>part—his con-</p>
+<p>mean what his words seem to imply. mistake on Plutarch’s&#160;<a class="footnote-backref" href="#fnref:p364-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-2">
+<p>See Notes</p>
+<p>Cc and Dd for</p>
+<p>Alexander ducting</p>
+<p>the</p>
+<p>far</p>
+<p>these</p>
+<p>The author of the Periplus Ganges</p>
+<p>people.&#160;<a class="footnote-backref" href="#fnref:p364-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-3">
+<p>More made</p>
+<p>same</p>
+<p>the</p>
+<p>egregious</p>
+<p>blunder.</p>
+<p>correctly Sandrakyptos, or It is possible, however, to put</p>
+<p>Chandragupta.</p>
+<p>See Biog. Appendix,</p>
+<p>different construction on the expressions</p>
+<p>s.v. Sandrokottos. used by Plutarch, and to suppose that&#160;<a class="footnote-backref" href="#fnref:p364-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>See&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-2">
+<p>This was the wall</p>
+<p>Note</p>
+<p>of the citadel,</p>
+<p>Altars</p>
+<p>the Hyphasis.</p>
+<p>not</p>
+<p>of the</p>
+<p>Plutarch</p>
+<p>repre-</p>
+<p>city,&#160;<a class="footnote-backref" href="#fnref:p365-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-3">
+<p>See Biog. Appendix, s.v. Sandro-</p>
+<p>sents. k ottos.&#160;<a class="footnote-backref" href="#fnref:p365-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-1">
+<p>This fact, attested by all the his-</p>
+<p>of the</p>
+<p>reports</p>
+<p>the</p>
+<p>great</p>
+<p>skill</p>
+<p>confirms</p>
+<p>Indians in archery.</p>
+<p>the</p>
+<p>truth</p>
+<p>the torians,&#160;<a class="footnote-backref" href="#fnref:p366-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-2">
+<p>Called Timaeus by Curtius, p. 240.&#160;<a class="footnote-backref" href="#fnref:p366-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-1">
+<p>He</p>
+<p>is called Sambos by Arrian,</p>
+<p>worst would be hanged the</p>
+<p>first, after and was the ruler of the mountainous</p>
+<p>which the others would follow in their</p>
+<p>having</p>
+<p>This is like Nabuchodonosor, region</p>
+<p>west</p>
+<p>Indus,</p>
+<p>the</p>
+<p>order.</p>
+<p>who Sindimana</p>
+<p>wished</p>
+<p>the</p>
+<p>the</p>
+<p>absolutely</p>
+<p>slay</p>
+<p>for</p>
+<p>his</p>
+<p>capital,</p>
+<p>city now</p>
+<p>Sehwan.</p>
+<p>Magians if they did not divine one of</p>
+<p>See</p>
+<p>called</p>
+<p>Biog.</p>
+<p>his dreams which he had Appendix, s.v. Sambos.</p>
+<p>forgotten,&#160;<a class="footnote-backref" href="#fnref:p367-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-2">
+<p>“He</p>
+<p>or the Calif of The Thousand and One</p>
+<p>(Alexander)</p>
+<p>caused</p>
+<p>ten</p>
+<p>whom</p>
+<p>Nights who was Indian</p>
+<p>philosophers,</p>
+<p>the</p>
+<p>strangle</p>
+<p>his wife</p>
+<p>when</p>
+<p>came</p>
+<p>to the end Greeks</p>
+<p>and</p>
+<p>gymnosophists,</p>
+<p>she</p>
+<p>of her</p>
+<p>called who were naked as apes, to be seized.</p>
+<p>Plutarch who tells</p>
+<p>But</p>
+<p>stories.</p>
+<p>; we must</p>
+<p>them</p>
+<p>proposes</p>
+<p>questions</p>
+<p>silly story</p>
+<p>respect</p>
+<p>this</p>
+<p>Greek ” worthy</p>
+<p>Mercury</p>
+<p>was</p>
+<p>the</p>
+<p>(Voltaire,</p>
+<p>Diet.</p>
+<p>gallant Vise, promising them with all serious-</p>
+<p>Phil. s.v. Alexandre ).</p>
+<p>See also Note</p>
+<p>Hh, Indian Gymnosophists.</p>
+<p>who</p>
+<p>one</p>
+<p>answered ness</p>
+<p>that</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p367-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-1">
+<p>The</p>
+<p>than place</p>
+<p>here interviews Onesikritos</p>
+<p>stated</p>
+<p>earlier when Alexander was at Taxila. with Indian philosophers took the&#160;<a class="footnote-backref" href="#fnref:p369-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-1">
+<p>Called Killouta by Arrian.</p>
+<p>The name means “city</p>
+<p>his voyage. native name</p>
+<p>of wood.”</p>
+<p>has not otherwise been&#160;<a class="footnote-backref" href="#fnref:p370-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-2">
+<p>Arrian</p>
+<p>The</p>
+<p>which</p>
+<p>his Indika</p>
+<p>Pliny preserved.</p>
+<p>city</p>
+<p>relates</p>
+<p>Xylenopolis was</p>
+<p>that Nearchos</p>
+<p>probably</p>
+<p>the</p>
+<p>course</p>
+<p>situcalls</p>
+<p>Killouta, and was the naval</p>
+<p>his voyage, having landed ated</p>
+<p>at a place station whence Nearchos</p>
+<p>started on</p>
+<p>on the Gedrosian coast called Kalama,&#160;<a class="footnote-backref" href="#fnref:p370-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-1">
+<p>See Note on Curtius, p. 266. that the mutton had a fishy taste</p>
+<p>like&#160;<a class="footnote-backref" href="#fnref:p371-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="diodoros-siculus.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. DIODOROS SICULUS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. DIODOROS SICULUS
+</div>
+</div>
+</a>
+<a href="justin.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. JUSTIN">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. JUSTIN
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
