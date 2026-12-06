@@ -1,0 +1,969 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-annualreportsoft031168mbp-text/excavations-at-nalanda.html">
+<link rel="prev" href="exploration-at-other-sites-in-the-eastern-circle.html">
+<link rel="next" href="other-exploration-work-in-the-central-circle.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>18. EXCAVATIONS AT NALANDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#181-excavations-at-nalanda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+18. EXCAVATIONS AT NALANDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Reports Of The Archaeological Survey Of India Part I (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-reports-of-the-archaeological-survey-of-india-1932-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNUAL REPORTS OF THE ARCHAEOLOGICAL SURVEY OF INDIA 1932-33
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents-part-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS. PART ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addendum.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conservation-united-provinces.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CONSERVATION: UNITED PROVINCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="northern-circle-delhi-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. NORTHERN CIRCLE: DELHI PROVINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-north-west-frontier-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE NORTH-WEST FRONTIER PROVINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bombay-presidency-conservation.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOMBAY PRESIDENCY. CONSERVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="p-b-conservation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. P. & B. CONSERVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conservation-bengal-and-assam.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CONSERVATION: BENGAL AND ASSAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="madras-and-coorg-conservation.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MADRAS AND COORG. CONSERVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conservation-burma-circle.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CONSERVATION: BURMA CIRCLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajputana-conservation.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. RAJPUTANA & CONSERVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-mohenjo-daro.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. EXPLORATION: MOHENJO-DARO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-harappa.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. EXPLORATION: HARAPPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-sind.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. EXPLORATION: SIND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-chalcolithic-site-at-chak-purbane-siyal.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE CHALCOLITHIC SITE AT CHAK PURBANE SIYAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagarjunikonda.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. NAGARJUNIKONDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="southern-circle-exploration.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SOUTHERN CIRCLE. EXPLORATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paharpur-exploration.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. PAHARPUR. EXPLORATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-at-other-sites-in-the-eastern-circle.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. EXPLORATION AT OTHER SITES IN THE EASTERN CIRCLE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+18. EXCAVATIONS AT NALANDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="excavations-at-nalanda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+18. EXCAVATIONS AT NALANDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-excavations-at-nalanda" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 EXCAVATIONS AT NALANDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="other-exploration-work-in-the-central-circle.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. OTHER EXPLORATION WORK IN THE CENTRAL CIRCLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theh-polar-exploration.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THEH POLAR. EXPLORATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-lahore-fort.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. EXPLORATION: LAHORE FORT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="excavations-at-the-bijai-mandal-delhi.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. EXCAVATIONS AT THE BIJAI MANDAL, DELHI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-at-taxila.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. EXPLORATION AT TAXILA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exploration-burma.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. EXPLORATION: BURMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iii-epigraphy-summary-of-work-in-1930-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SECTION III.-EPIGRAPHY. SUMMARY OF WORK IN 1930-31
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-excavations-at-nalanda" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 EXCAVATIONS AT NALANDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-18-excavations-at-nalanda">Chapter 18: EXCAVATIONS AT NALANDA<a class="headerlink" href="#chapter-18-excavations-at-nalanda" title="Permanent link">&para;</a></h1>
+<h2 id="181-excavations-at-nalanda">18.1 EXCAVATIONS AT NALANDA<a class="headerlink" href="#181-excavations-at-nalanda" title="Permanent link">&para;</a></h2>
+<p>interest and enthusiasm</p>
+<p>8. DUTT, owe the addition to the history of Bengali architecture of a remarkable monument visited by Mr K. N. DIKSHIT during</p>
+<p>This is a massive brick temple at</p>
+<p>1933-34.</p>
+<p>in Lower Bengal, locally known as a in Faridpur Mathurapur,</p>
+<p>District, deal, rising to a height with diameter</p>
+<p>12&#36;' at the base, access</p>
+<p>LXIII, d)</p>
+<p>(Plate to the temple being provided by doors on the south and west.</p>
+<p>is dodecagonal is characterized by a number of horizontal, plan, and the tikhara raised mould-</p>
+<p>(Plate LXIV, decorated with whilst the deeper betfloral ings tracery, layers ween show and number these rural kirtimukhas, ridges scenes, leogryphs scenes from floral and the</p>
+<p>Mahdbhdrata, Ramdyana, well mythological etc.,</p>
+<p>The carvings reflect great credit on the artists, many of the geometrical patterns.</p>
+<p>and more and than scenes the reliefs depicted figures being vigorous lively usually found the 16th and 17th century temples in Bengal.</p>
+<p>in the decoration on In general the monument bears affinity to the Ichhaighosh and Buddipur temples in the Burdwan district, but most of all to the math at Kodla in the Khulna district, which has been assigned to the 16th century A.D.</p>
+<p>The</p>
+<p>Mathurapur temple probability was or commemorative monument)</p>
+<p>a mafh in the also (which all doors, the number of square holes in the general appearance, the ornamental false last-named monument and exterior surface bears has the likeness strong to be attributed on grounds now being to the same period.</p>
+<p>are</p>
+<p>Steps style interesting monument under the Ancient Monuments Preservataken this bring tion Act.</p>
+<p>' Curved Cornice</p>
+<p>The</p>
+<p>Temple at Handial.</p>
+<p>curved have been several the</p>
+<p>Although cornice temples</p>
+<p>Bangla type in South in Pabna the at Handial which has preserved</p>
+<p>Bengal, temple district, been taken under interest from the the of considerable protection during year,</p>
+<p>The brick and view.</p>
+<p>(Plate LXIV, artistic this terracotta point facade its wooden panel doors ornamented so temple with to match the rich carvings on the door frames, pilasters and friezes on the basement, it with an iminvests date</p>
+<p>17th recent portance its</p>
+<p>(end spite comparatively beginning</p>
+<p>The carved 18th fighting and other mythoscenes century).</p>
+<p>panels represent scenes and terracotta work for which the delicate logical single figures typical the Bengal artist has always been famous.</p>
+<p>EXCAVATIONS AT NALANDA.</p>
+<p>Mr M. H. Kuratehi and Mr G. C. Chandra.</p>
+<p>Excavations were the now years under review continued during the four once more famous Buddhist the Monastery and centre the</p>
+<p>Monastic learning,</p>
+<p>Nalanda School</p>
+<p>Bihar.</p>
+<p>1930-31 the during charge operations 1931-32, and Mr</p>
+<p>C. CHANDRA</p>
+<p>The</p>
+<p>1932-33 and sub-</p>
+<p>1933-34.</p>
+<p>reports during mitted by them have abbreviated by been altered and the present considerably</p>
+<p>A number</p>
+<p>'Museums'</p>
+<p>minor finds will be found described</p>
+<p>Section</p>
+<p>1930-31 amounted to under the heading "Nala-nda Museum".</p>
+<p>The original grant</p>
+<p>In view</p>
+<p>20,000, next year only Rs.</p>
+<p>4,000 were the allotted.</p>
+<p>magnificent and have the</p>
+<p>Government bronzes raised find stone images during</p>
+<p>1932-33,</p>
+<p>It may be mentioned in grant of Rs. 3,000 to Rs. 5,000 for the year 1933-34.</p>
+<p>this, it would be logical to surmise that even more valuable finds could connexion that be made with grants than with a generous depleted purse.</p>
+<p>Work during 1930-31: Chaitya Site No. 12.</p>
+<p>large mound</p>
+<p>About</p>
+<p>3 was north the Stupa</p>
+<p>Site No.</p>
+<p>100 the yards structure which had (Plate LXV, concealing the remains suffered heavily last century when a Sub-Divisional</p>
+<p>Officer of Bihar carried in the seventies of the at Nalanda and of the out haphazard the excavations the ruins left ravages and the</p>
+<p>1930-31 treasure-seekers. neighbouring year villagers this mound KURAISHI the besides other structures, cleared and, part greater two of a shows unearthed the remains</p>
+<p>This levels shrine different shrine.</p>
+<p>large of an constructed over the ruins earlier construction:</p>
+<p>later building directly one.</p>
+<p>LXIX.)</p>
+<p>(Plate earlier and</p>
+<p>Both in plan with rectangular the the later structures are square corners and a broad the middle the east the projections steps flight</p>
+<p>In the centre of the upper level structure and the side.</p>
+<p>steps facing flight massive shrine feet measuring square construction, present internally;</p>
+<p>in length by means of two narrow it has been slightly reduced walls inside built against the north and south walls few stone at a slabs close later period. and column bases in front of the shrine entrance on the east mark the position of shrine were made</p>
+<p>The massive brick walls still more massive at a porch.</p>
+<p>this of which of a solid upper later period by the addition layer the exterior face was with heavy pilasters and decorated the latter niches, containing mouldings, of the Buddha, Kuvera and all more less damaged. stucco images others, and west coneven the south walls later however, construction, north, against and width reduced the the these decorative further cealed pradakfeatures,</p>
+<p>The surrounded each shina side.</p>
+<p>path only pradakshiiia passage by a parapet wall on sides built exactly above the exterior walls of the earlier all structure, and is provided with the its concreted stone intervals for floor lips water</p>
+<p>(Plate LXV, towards the outside.</p>
+<p>rain discharge of which shrines was cult image each the four corner stucco</p>
+<p>Inside</p>
+<p>Two pedestals, and in some extant.</p>
+<p>the cases also the are ivell-carved only legs, and were found stone bracket</p>
+<p>(2' 6"x9"x7") stone each)</p>
+<p>(height pillars<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">1</a></sup></p>
+<p>These seem to have fallen lying in front of the shrine at the south-east corner. from a platform shrine which evidently formed the of a front of the plinth</p>
+<p>(Plate LXV, porch.</p>
+<p>Of the earlier structure of the main shrine the entire length of the south front and a considerable of the west front have been uncovered</p>
+<p>(Plate LXVI, portion a and</p>
+<p>These unlike the upper level shrine fa9ades, which are quite plain, are niches and with decorated various throughout projecting patterns.</p>
+<p>pilasters</p>
+<p>Excavation in the area south-east of the Chaitya Site No. 12 brought to light a number with mouldings votive stupas circular decorated, of square usual, and niches, etc. 9 with stucco images in a few of their niches, and a few also bearing</p>
+<p>The</p>
+<p>(Plate LXV, small stucco the the niches images inscriptions.</p>
+<p>of them brick stupas are in a very poor state of almost all preservation, having crumbled away.</p>
+<p>level, and approached by a stupas, on a higher the west of the votive is a detached shrine situated in the middle of a large flight of steps from the east, compound and containing in its cell a colossal stucco image of the Buddha (6' 1" high)</p>
+<p>The</p>
+<p>LXVI, head seated the bhumisparto-mudra pedestal</p>
+<p>(Plate lost, and almost all the exterior coat of stucco has disappeared, is, unfortunately of mud in leaving only the rough mould of a trunk</p>
+<p>Small fragments situ.</p>
+<p>still adhere to the body here and there and show traces of a red stucco, however,</p>
+<p>The pedestal and better preserved; but the attendants on legs are either paint.</p>
+<p>of the pedestal are badly damaged and and below</p>
+<p>Behind side fallen sideways.</p>
+<p>lion; and above it an elephant on the the of a are traced principal image right and a lion on the left.</p>
+<p>Stupa Site No.</p>
+<p>The high ground to north of the Stupa Site No. 3 was cleared for a distance</p>
+<p>The excavation revealed what appears to be the south of some</p>
+<p>15' farther north.</p>
+<p>of a structure with a in the middle, and square wall stair projecting projections panels and images</p>
+<p>At the at the decorated with all stucco.</p>
+<p>ends, pilasters, west end wall was found a small narrow</p>
+<p>The this concrete treads stair.</p>
+<p>stairs as well as the images on the walls are much damaged. the</p>
+<p>7, 8 and 9.</p>
+<p>Monasteries</p>
+<p>The right down passage between Monasteries</p>
+<p>7 and</p>
+<p>8 was cleared debris to the level of the original brick pavement, so that it is now possible to have direct access to the stone temple in Site No. 2 from the central avenue in the middle of</p>
+<p>The passage between Monasteries 8 and was partly cleared of dtbris the site.</p>
+<p>conservation work on the north of Monastery No.</p>
+<p>facilitate external wall Similarly a space of</p>
+<p>12' was cleared along the east front of Monastery No.</p>
+<p>8 to conservation work the</p>
+<p>The cany the wall of east enclosure building. wide passage of 22' from Site No.<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">2</a></sup></p>
+<p>This work was useful inasmuch limits of Monastery No.</p>
+<p>it a of Monasteries 7 and</p>
+<p>8 was completely exposed to view, west facade giving same time the earth needed for more imposing appearance than ever;</p>
+<p>and at the conservation work was obtained with comparative bricks for size making special ease.</p>
+<p>Site No.</p>
+<p>A quantity of spoil earth was removed and a passage of 27' cleared from the south front of the Stone Temple in Site No. 2 in order to enable the visitors to have a clearer view of the structure from the parking ground provided at the west end</p>
+<p>(Plate LXVI, of the new approach road to the site.</p>
+<p>The Chaitya Site No.</p>
+<p>Operations during 1931-32:</p>
+<p>1931-32; and north the were continued</p>
+<p>The excavations this site during has now been small which was cleared.</p>
+<p>intact thoroughly left before, half, length of the later period envelope, which surrounded the shrine and hid its ornathe pilasters and been has this mentation exposed year niches, images, been damaged by the wall-covering had fall north facade; here additional this or some caused by natural other catastrophe the earthquake superstructure this superstructure did not damage very</p>
+<p>Yet the (Plate LXVII, collapse remarkable the earlier niched walls much the face style the stucco-decorated of which can be well seen in Plate LXVII, c and projection on the Main Chaitya brought to</p>
+<p>The excavation of the light step this seems to have as a served a concreted ramp at the traces highest level;</p>
+<p>access to the shrine when the width of the pradakshina was reduced to means of</p>
+<p>Underneath this ramp was discovered a broad flight of steps which no doubt these another</p>
+<p>Chaitya; and beneath was contemporary with the later level flight structure time the lower level steps which was constructed the evidently two the are these stairs was</p>
+<p>LXVII, neither steps intact.</p>
+<p>(Plate is the case in other buildings unearthed at this site. covered with concrete as pit dug down this year in the centre of the shrine in the hope of securing possible relics revealed, at a depth of some 20 feet below the concreted surface of its floor, the rough-built face of a brick wall on the east with what appears to be a blocked</p>
+<p>This in the or perhaps the back a niche centre.</p>
+<p>evidently side opening earlier level Chaitya. belongs to the the Buddha some contained an</p>
+<p>The that the shrine image surmise of several small is to a certain extent supported by the presence Buddhist deity, corners and of the solid shrine its drains running from sides right through the and almost their level</p>
+<p>Their course directions. massive several walls is, therefore, possible that they might have served dimensions uniform throughout;</p>
+<p>corbelling and are constructed on the</p>
+<p>These drains principle for ventilation.</p>
+<p>One of them is 2' 9" above are 8 to 12 inches wide and about the same in height.</p>
+<p>shrine and another about 17' above the floor, the latter to the upper storey of the of any roofing probably belonging shrine.</p>
+<p>traces timbers tiles have been it may recovered from the shrine, from which slabs, be surmised that the interior must have been cleared of debris along all original with the antiquities by the treasure-hunters of the last century and filled in with and earth brickbats afterwards.</p>
+<p>mentioned spoil the ruin already, original the seems to have been caused by natural as a</p>
+<p>Chaitya such catastrophe severe shock.</p>
+<p>feature revealed during the removal earthquake interesting of the dtbris caused by the collapse was a concreted pradakshiya path, 10' 8"</p>
+<p>wide, with traces of stone lips at the edges for draining away rain-water.</p>
+<p>This prada-</p>
+<p>15' above the kshiya of the lower pradakshiya, and this shows level that the shrine was the havoc</p>
+<p>Chaitya structure.</p>
+<p>the two-storeyed</p>
+<p>Unfortunately wrought by Mr</p>
+<p>BROADLEY'S excavations in the haphazard seventies the last Century was so great that the pradakshiya can not be traced on other sides.</p>
+<p>prevent any harm coming order the structure through absorption rain-water the the space firound the structure has foundations, little open been sloped outward and southward so as to allow rain-wster to flow away easily the into forecourt votive and thence the into containing kacchd stutfas, large drain between</p>
+<p>Sites No. 3 and No.</p>
+<p>finally to discharge into the tanks on the west the site.</p>
+<p>north</p>
+<p>Main high ground the piece immediately</p>
+<p>Site</p>
+<p>Chaitya a mound -of which was like earth outwardly appeared also spoil only,</p>
+<p>The excavated.</p>
+<p>excavation the remains brought detached light large shrine similar to that found last year on the south side of the Main Chaitya with the remains the Buddha stucco image colossal the immediate inside.</p>
+<p>and it, was found this the south-west shrine, vicinity slightly another of much and inside it was a fine standing shrine smaller dimensions, stone image</p>
+<p>Avalokitevara which seems</p>
+<p>Bodhisattva to have of the to an belonged originally</p>
+<p>The intact and earlier structure.</p>
+<p>image perfectly the high, including is made of a separate block of stone; and since pedestal, which was comparahas been removed the Museum and tively easy carry there deposited {Plate LXVIII,</p>
+<p>Monastery No.</p>
+<p>The only other excavation work carried out</p>
+<p>NslandS</p>
+<p>1931-32 was during in Monastery No. 7 where all the monks'</p>
+<p>cells in the north half of the monastery in number were exposed and excavated down the lowest level structure and filled up the the level latest concrete was again</p>
+<p>This pavement. done in the antiquities that hope buried the recovering might debris, in the lower levels, but the operation did not meet with any success in especially this respect.<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">3</a></sup></p>
+<p>The Monastery Site No.</p>
+<p>Excavation during 1932-33:</p>
+<p>excavation was the work concentrated the</p>
+<p>Monastery</p>
+<p>1032-33</p>
+<p>During</p>
+<p>9, situated at the northern end of the row of Monasteries, all facing west, Site No. and which had been brought to light previously (Plate LXX, a; see also the general</p>
+<p>The plan of the Monastery No. site-plan of Nalanda, Plate LXXI).</p>
+<p>9, measuring</p>
+<p>6* in breadth and height on in length from east to west,</p>
+<p>171' 208'</p>
+<p>monasteries revealed is on the whole identical with that the previaverage, main in the and entrance</p>
+<p>(Plate LXX, the</p>
+<p>It faces west, doorway ously as proved by the broken stone oentre was lintels stones constructed pieces</p>
+<p>9' 3"x9'; the main</p>
+<p>The 37 an average dimension are lying in cells situ.</p>
+<p>is a main entrance in length and</p>
+<p>There in breadth. ahrine measures it; verandahs two rooms without next row doors in the west store cells;</p>
+<p>cells; an open brick-paved courtyard with three in front of the four sides all width well double inside, sets chtilhas octagonal spaced apart;</p>
+<p>in an and vertical ornamental courses fashion;</p>
+<p>of brick in horizontal built laid cells have one doordrain covered with stone</p>
+<p>All the and a brick-built slabs.</p>
+<p>windows; but the souththe and without staircase were apparently opening west</p>
+<p>This</p>
+<p>7' 10"</p>
+<p>the west corner has wall.</p>
+<p>window, staircase, wide, and and wooden these had for treads its nosings width, planks hearting and resting on and the brick side into latter were their turn fixed sill of the window was bevelled inside to light the landing</p>
+<p>The walls of the steps.</p>
+<p>window above the</p>
+<p>(Plate LXX, the similar landing appears fully of Monastery No.</p>
+<p>4 excavated corner the south-west situated staircase previalso made of wooden</p>
+<p>The were the doors the cells planks.</p>
+<p>sills ously).</p>
+<p>of wood in most the are charred of such construction cells. Evidences pieces of wood light from the were bases blocks also charred brought Vertical its roof was supported pillars of the verandah, and this proves that all the almost</p>
+<p>(Plate LXX, therefore, not pillars on separate l&gt;y wooden stone bases building was improbable that the destroyed by fire.</p>
+<p>noticed was method over the roof construction the cells</p>
+<p>Another point likely served as a</p>
+<p>This roof very and over the verandah in front of them.</p>
+<p>floor for the rooms and verandah on the first floor to which access was gained by the was constructed beams,</p>
+<p>This bricks, long bargas, staircase.</p>
+<p>roof, floor,</p>
+<p>Charred pieces of wood and a layer of concrete 10" in thickness on an average.</p>
+<p>floors of some of the also recovered from the were cells.</p>
+<p>floor worth mentioning are the the ground construction</p>
+<p>Other features was with almost</p>
+<p>The former and the drain.</p>
+<p>paved throughout the court square brick tiles laid on a layer of concrete in several regular compartments made</p>
+<p>The the corner the north-east drain exposed brick-on-edge partitions.</p>
+<p>eastern verandah and the second the width the cell runs through courtyard from the extreme north in the eastern row of cells, and falls into the rear side of mouth was extended towards</p>
+<p>The the drain the subsequently monastery.</p>
+<p>the meet structure erected the later the open courtyard necessity and 10 (1932-33 and 1933-34); I am, however, *TMs site-plan was prepared before the excavation of Monasteries</p>
+<p>It represents the state of tDerations up to publishing it as the most comprehensive plan of the whole site so far prepared. the end of 1931-8% and I hare written into the empty spaoes the dates of later diggings.</p>
+<p>The north-east corner.</p>
+<p>found the position wett octagonal slightly different from those uncovered in the courtyard of other monasteries, as it is more towards the eastern corner than usually.</p>
+<p>The north end of the western verandah was blocked up at a later period to form a cell being provided with a separate small corbelled door of a height of 4' 1* below the corbelling.</p>
+<p>Some of the doors tiie cells were similarly bricked up in regular courses at a later period.</p>
+<p>Near the middle of the north verandah there is a small brick chQlha (oven) of the common type measuring 2* 6* in length and</p>
+<p>1' 5* in breadth and 9" in height.</p>
+<p>It ia rather one curious that chtihd found</p>
+<p>The main only this verandah. shrine in the middle of the eastern row of cells does neither contain any platform for an image nor a pradakshina patha as seen in other monasteries.</p>
+<p>Trial pita sunk in the floor of the shrine revealed the another existence concrete floor at a depth of 3' 3' below the top floor level.</p>
+<p>To examine the nature and construction of the were foundation, trial pits sunk on the north, east and south rides of the external walls the</p>
+<p>Monastery</p>
+<p>These diggings brought to light the fact that one alternate layers or two bricks, and courses sand</p>
+<p>2* to 6* in thickness, were used in the construction the foundation the</p>
+<p>This method was.</p>
+<p>building.</p>
+<p>particular evidently adopted by the builders to settlement prevent unequal its walls, to make them damp-proof and far possible.</p>
+<p>Judging from the details the various and bronze construction, finds recovered from stone and images this the also rite, brick-paved courtyard compared with those revealed in Monasteries it may</p>
+<p>6, 7 and well be stated that Monastery</p>
+<p>Site No. 9 the Devapala period.</p>
+<p>belongs the excavations under</p>
+<p>During number this report</p>
+<p>Monastery, large have been unearthed and bronze antiquities stone comprising images, seals and plaques and terracotta clay sealings, different iron pottery types, nails, padlocks, beads and various other objects of clay, straps, stone, iron, ivory, etc.; these were removed brick bronze, the small</p>
+<p>Museum</p>
+<p>Arohccological Nalanda cleaning and for exhibition.</p>
+<p>of some the description finds recovered during</p>
+<p>1932-33 interesting given under the</p>
+<p>Section</p>
+<p>'Museums'.*</p>
+<p>Operations during 1933-34:</p>
+<p>Monastery Site No. 10.</p>
+<p>the work</p>
+<p>1933-34 the</p>
+<p>During was year excavation concentrated exposing Monasteries 10 and 11, which stand immediately to the north of</p>
+<p>Monastery No.</p>
+<p>9, and are in the same row of monasteries along the</p>
+<p>The east ride. external walls of Monasteries 10 and</p>
+<p>11 had been traced on the east and west rides in previous years by means of sinking on each ride a narrow trial trench which was carried due northwards.</p>
+<p>During the year under report, the whole of Monastery No.</p>
+<p>10, and a of Monastery No.</p>
+<p>were brought portion light.</p>
+<p>/*, the middle of thai ToLI,pp.ttMM.DeTapllft TUurtraVi tMttaony of n%n of ftmad in Mbuitay No. 9an flhutntod fa PUt</p>
+<p>OXXXIV toOXXXVIL jgfer.</p>
+<p>south</p>
+<p>(Plate and same more about the are LXXII), their</p>
+<p>Monastery plans size;</p>
+<p>with those excavated the monasteries identical less previous years</p>
+<p>The at this spacious brick-paved courtsite.</p>
+<p>buildings consist, usual, towards the surrounded north-east the yard corner)</p>
+<p>centre,</p>
+<p>(sloped verandah behind which row of monks'</p>
+<p>cells numbering 35 on colonnaded all and main usual shrine the middle there the the east side the sides;</p>
+<p>row</p>
+<p>The and in the west entrance face the west, opposite buildings the main entrance doorway was the centre constructed stone, proved by broken pieces of stone lintels lying in situ.</p>
+<p>The construction of the the cells in doorways</p>
+<p>Monastery</p>
+<p>10' by from average dimension that doordifferent each)</p>
+<p>slightly door jambs ways uncovered other monasteries.</p>
+<p>the previously</p>
+<p>Fortunately, are extant at some of wooden the the beams.</p>
+<p>Instead height places over some over the were arches constructed lintels doors, scantlings regular of carved bricks set in mud cells made those discovered in similar the mortar;</p>
+<p>and chambers the vault the</p>
+<p>(Plate LXX1II,</p>
+<p>Monastery These the arches are interest for architecture the great history during Buddhistic times.</p>
+<p>some with the are laid while</p>
+<p>Monastery cell-floors concrete, have examination not that others brick-on-edge appeared all flooring.</p>
+<p>cell-floors of the building are at one and same level; some of the the floors, especithose on north row the have been the relaid subsequent building, ally date on a higher</p>
+<p>Another alteration of later date was the erecting of brick level.</p>
+<p>verandah the the the walls walls top plinth-parapet directly enclosing</p>
+<p>Such the the additional walls are noticeable earliest courtyard period.</p>
+<p>as on corner the</p>
+<p>(Plate LXXIII, west the north-east well the building</p>
+<p>Plate LXXIV,</p>
+<p>6 and south</p>
+<p>(Plate LXXIII, where the wall half parapet runs over the the structure later earlier plinth-parapet wall;</p>
+<p>thereby directly earlier verandahs the the corner the encloses north-east well building</p>
+<p>The of some south verandah. almost the the entire are cells door-openings by means have been blocked masonry; and found brick this rough south row is most prominent on building, where the the the feature cells</p>
+<p>The one blocked the are two, blocking up all except door-openings, abandonment by the people the doors in this fashion indicates the of the earlier some due cause order construct other; probably level building and</p>
+<p>That a fresh the the fresh earlier different top building buildings. monastery was erected on in Monastery No.</p>
+<p>earlier ruins the top of the is certain;</p>
+<p>north-west and the south-west corners the traces north-east, building for, of cubicles with concrete flooring built directly on the top earlier monastery of the are most promicells have been</p>
+<p>Evidences later construction discovered.</p>
+<p>this nent on the south-west corner, where ruins of no less than 4 cubicles and a portion of them of the concrete verandah in front are still existing.<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">4</a></sup></p>
+<p>the courtyard, there are the usual stone enclosing bases verandah was set that the roofed.</p>
+<p>intervals, pillar regular suggesting Whether the pillars were of stone or wood, there is no direct evidence left in situ. The courtyard is paved with brick and is divided into 16 regular rectangular itself compartments similar those noticed brick-on-edge last partitions, year the of Monastery a and</p>
+<p>(Plate LXXIII, east end the courtyard shrine, now stands a the brick courtyard ruins, measuring length north to south and 24'</p>
+<p>in breadth (Plate LXXIII, a).</p>
+<p>There is a stairway of four steps on its west</p>
+<p>Both the shrine and the stairway show front.</p>
+<p>traces earlier the south-west construction.</p>
+<p>corner the there another brick cpurtyard steps on structure with a its north</p>
+<p>This was front</p>
+<p>(Plate LXXIII, flight constructed staircase allow access the cubicles the evidently first floor when the original staircase at the south-west corner was blocked up.</p>
+<p>Besides period monastery which the has latest been seems referred already above, from the evidence obtained far that additions were made to the situated cells east and south the the verandahs and well north, the rows, plinthwall the courtyard; but the courtyard must have brick shrine the parapet been an altogether separate construction on the top of the earlier ruins.</p>
+<p>Definite these two evidence construction was found the situated periods cells the north row building where the masonry the the later distinct period from that of the earlier one; the cells vary considerably;</p>
+<p>of the doors to the size and the external of the walls facing the verandah almost invariably cells jut out of the the</p>
+<p>There line are earlier walls.</p>
+<p>further indications construclater tions inasmuch as one of the the south end east row cubicles at the cells, besides having the usual the shows another doordoor-opening verandah, facing east front by means opening approached from the of a few steps which are still extant</p>
+<p>(Plate LXXIII, but both these have been blocked up door-openings at a later</p>
+<p>It seems, however, probable that the present courtyard period.</p>
+<p>belongs earliest period the Devapala period; and the that the occupation, later occupants found it suitable to use this courtyard, although the of the levels cell-floors and verandahs were raised.</p>
+<p>slightly of a been found has trace well the that the courtyard, occupants evidently had to draw water from the wells the neighbouring monasteries, which had almost all of wells.</p>
+<p>Another feature this stone monastery interesting oblong platform</p>
+<p>7') bounded by a stone curbing 9" high, and provided with a small drain. (12' by (Plate LXXIII,</p>
+<p>This construction occurs probably bathing platform; at the south end of the east front of the monastery and on the immediate south</p>
+<p>No such bathing platforms had been discovered in any the referred steps other monastery exposed previous years.</p>
+<p>Monastery No. 11.</p>
+<p>Monastery No.</p>
+<p>was not the year under fully exposed but during report, the out carried far brought building that operations light practically the other monasteries</p>
+<p>The entrance exposed previous years.</p>
+<p>gate the Buddha the this faces colossal stone monastery seated the image bhumisparfa mudra, commonly known by the neighbouring the image villagers the the termed</p>
+<p>Bhairab, ground surrounding image</p>
+<p>Bliairo-sthan.</p>
+<p>being During the year</p>
+<p>1933-34 east and west the the whole portions verandahs, and south verandah the the verandahs exposed; and cubicles the were facing most the of many was feature these excavations noteworthy the discovery the majority of which were found stone situ on the pillar bases of the pillars, verandah round the</p>
+<p>(Plate LXXIV,</p>
+<p>Almost platform running courtyard. all the broken present, due no doubt however, to the are, pillars collapse building and the pressure the of the debris above.</p>
+<p>evident that the thus, the and roof the in Monastery No.</p>
+<p>11 was verandah, upper floor any)</p>
+<p>of wooden ones as supported by stone in Monastery No.</p>
+<p>pillars instead</p>
+<p>9 exposed the and of wood where remnants during year</p>
+<p>1932-33, the existence proved wooden</p>
+<p>At the south-west corner of the building a stairway was brought pillars. light with a window in the west wall</p>
+<p>(Plate LXXIV,</p>
+<p>This staircase must by wooden planks, have been covered as there is evidence of planks having been the brick hearting steps, and there fixed into the of wood are charred pieces</p>
+<p>As similar pieces of them.</p>
+<p>of charred wood were found on the all of the sills the doors to cubicles the one that monastery, this justified surmising was too of wooden</p>
+<p>Holes the beams for insertion building destroyed fire.</p>
+<p>in two places of the verandah or rafters were found walls (Mate LXXIV,</p>
+<p>Further Work at Chaitya Site No.</p>
+<p>The excavation at Thaitya</p>
+<p>Site No.</p>
+<p>is not yet complete.</p>
+<p>During 1933-34 moulded concentrated the the the structure operations exposing plinths and the west south the narrow north, fronts.</p>
+<p>trench previous years only had been dug in order to trace the external walls, but the of the floor level period had not been</p>
+<p>That narrow reached then.</p>
+<p>about earlier trench, width, was widened on the north, west and south fronts to about 30' and it exposed</p>
+<p>The full view of the external trench was then dug down walls.</p>
+<p>to about from the and the level earth this revealed almost present deposited surface, entire moulded of the structure. 2 the plinth</p>
+<p>Charing the Growids.</p>
+<p>Besides the above digging operations, a great deal of labour was spent during</p>
+<p>1933-34 the the the and grounds year site.</p>
+<p>debris clearing</p>
+<p>Superfluous earth and fragmentary bricks have been removed or stacked rubbish, spoil proper way, and temporary drains have been dug to carry</p>
+<p>This off rain-water. work involved more time and labour than may be reading such a apparent brief summary. i l.e. t Bhairava, "The Terrible," a form of Siva, rather opposed to the Buddha! &gt; Mr CKAKDBA has done a groat deal of conservation work at this site.</p>
+<p>Set *upr&lt;f, p. 29, under Conservation.</p>
+<p><em>Scan pages 178–187 of the <a href="https://archive.org/details/annualreportsoft031168mbp">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p179-1">
+<p>Unfortunately, this chaitya site is described in the plan as stupa site.</p>
+<p>This mistake occurs in several places in the drawing; the words "earlier stfipa", "later sttipa" should all be read "earlier shrine", ulater shrine"; not, however, the legend</p>
+<p>The Editor very much regrets that he was unable to replace the drawing by a fresh one; "Votive st&amp;paa" which is right.</p>
+<p>Readers will understand him when he says that he preferred but he had to choose between a footnote or a long delay. the footnote.&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>to Site No. 6 was continued to the northern</p>
+<p>kejy tbmt the ftoei of the willi ihown in Plate LXVI. a and 6 were origiwajy covered with JHtor. plaeter. The red paint, usually minium, mart have been the foundation of gilding, ae eo often at other Buddhist rite* eaathMTigq*aMtJbeimpreMiveim^ floor of the the concreted Though evidently fan of reminiscences of classical ornaments, this wall-decoration is a typical exwnpte of folk-arte delectable piece ofwork, and unique in Indian art bMory.Sditor. in its almost childish simplicity it is&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>TL1</p>
+<p>magnificent image, in a splendid state of preservation, ia no doubt one of the finest aoulptures of that heyday of Indian art, the Gupta period.</p>
+<p>What strikes [Skt.] from the technical point of view is the perfect mastery of the material and finish iinparalleledinany otherperiodoflndianartezcepttheMauzyanage.</p>
+<p>From the artistio point ofview it is the dignity simplicity, restraint and nobility of line, form and expression.</p>
+<p>Ornaments (so profuse in other periods of Indian art) are restricted to almost nothing; and where they are present they only emphasize the superior ease of the pose; this latter feature {among others) dates the image as 'classical,' i.e., 6th century A.D., and not later when the posture became more and more baroque/ i.e., more bent.</p>
+<p>Editor.&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>This curious structure, if I understand it, surrounded and almost entirely hid the cells from the view of those in the courtyard, and the question arises in one'* mind whothor auoh a ptrdah wall was not in taot meant to give i^ore</p>
+<p>privacy to nuns? ^-Editor.&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="exploration-at-other-sites-in-the-eastern-circle.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 17. EXPLORATION AT OTHER SITES IN THE EASTERN CIRCLE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+17. EXPLORATION AT OTHER SITES IN THE EASTERN CIRCLE
+</div>
+</div>
+</a>
+<a href="other-exploration-work-in-the-central-circle.html" class="md-footer__link md-footer__link--next" aria-label="Next: 19. OTHER EXPLORATION WORK IN THE CENTRAL CIRCLE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+19. OTHER EXPLORATION WORK IN THE CENTRAL CIRCLE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
