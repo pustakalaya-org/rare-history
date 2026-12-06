@@ -1,0 +1,545 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history/rare-history/lib-shippingindia-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-1.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=344471d665"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Shipping India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-page.html" class="md-nav__link">
+<span class="md-ellipsis">
+TITLE PAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-page-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+TITLE PAGE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER 1
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BOOK I · Chapter II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK I · CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PART II · CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PART II · CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART II · CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PART II · CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. BOOK II · CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BOOK II · CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. BOOK II · CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. BOOK II · CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>I.-ISOLATION AND 1NTERCOURSE. EVEN a superficial view of the physical features of India cannot fail to show that there is hardly any part of the world better marked out by nature as a region by itself than India. It is a region, indeed, full of contrasts in physical features and climate, but the features that divide and isolate it as a whole from surrounding regions are too clear to be overlooked. In truth, the whole of India, in spite of assertions to the contrary made by some geographers, is easily perceived to be a single country endowed with a sharply defined individuality, and beneath her truly manifold and bewildering variety there is a fundamental geographical unity, a complete territorial synthesis.</p>
+<p>Mountain-guarded and sea-girt as she is on the north .and the south, India looks as if she had been meant by nature to remain aloof from the rest of the world and to develop her civilization in isolation, untouched by the currents that stir humanity abroad. And yet there is hardly any country in the world that presents such an eventful record of intercourse with foreign countries.</p>
+<p>The geography of India points to her natural 'isolation j but the history of India reveals other facts. And if we study that history carefully from the earliest times we shall easily recognize that contact or intercourse with other countries has been a no less potent factor in its making than isolation" It has been well said that none of the greatest movements in the world which have influenced the history of mankind have failed to touch India and contribute to the development and richness of her extraordinarily varied culture and civilization. Above all comprehension and beyond all human insight is that mysterious impulse which gave birth to the momentous movement of Aryan migration and expansion, so big with consequences, and by far the most important event in the world's history. And it is a commonplace of history that one of the main streams of this great migration of the pioneers of the world's civilization entered India through her north-western mountain passes to build up her spiritual character, even as the Indus and the Ganges have broken through the Himalayas to create her physical character. For centuries these Indo-Aryans pushed on their work of colonizing India amid struggles and conflicts with the original inhabitants of the country, and developed a civilization that is' reflected in the literature they have created.</p>
+<p>Then rose Buddhism, the first of world-religions, a product of the Indian soil which extended its influence beyond its limits over all countries lying east and north of India-from the steppes of the Mongols and the mountainous wildernesses of Tibet, through Japan, and on the south and east far into the Indian Archipelago.</p>
+<p>For centuries India stood out as the heart of the Old World, moulding and dOlJlinating its thought and life.</p>
+<p>Meanwhile there continued to beat upon Indian shores successive waves of foreign influence, such as the Iranian influence flowing from the first veritable empire of the ancient Orient, the empire of the Achaemenides, which under Darius included within itself the whole of Sindh and a considerable portion of the Punjab east. .of the Indus, forming his twentieth satrapy and yielding the enormous tribute of fully a million sterling, an influence that left some marks upon Indian art and architecture and methods of government and administration j the Hellenic influence beginning from Alexanc.!er's invasion and exercised by a succession of Greek rulers of the Punjab and neighbouring regions, but .. which touched only the fringe of Indian civilization "j and the Graeco- Roman influence during the time of the Kushan or Indo-Scythian kings. Then, also, the two great civilizing forces of the world that next arose did not fail to touch India and contribute to her making, viz. the lslamic culture and civilization, and the European. which, following in the wake of foreign invasions and commerce, has continued to influence Indian thought and life to this day.</p>
+<p>India, therefore, is a favoured country where all the diversities of human culture have met to build up an extraordinarily rich and synthetic culture. Thus intercourse is as much a characteristic of the history of India as isolation.</p>
+<p>Hardly less convip.cing than these facts of the political intercourse of India are the facts of her commercial intercourse with foreign countries with which we are more directly concerned. We shall have ample evidence to show that for full thirty centuries India stood out as the very heart of the Old World, and maintained her position as one of the foremost maritime countries. She had colonies in Pegu, in Cambodia, in Java, in Sumatra, in Borneo, and even in the countries of the Farther East as far as Japan. She had trading settlements in Southern China, in the Malayan peninsula, in Arabia, and in all the chief cities of Persia and all over the east coast of Africa.</p>
+<p>She cultivated trade relations not only with the countries of Asia, but also with the whole of the then known world, including the countries under the dominion of the Roman Empire, and both the East and the West became the theatre of Indian commercial activity and gave scope to her naval energy and throbbing international life.</p>
+<p>I t will thus be seen that instead of the rigid isolation apparently decreed to her by nature, we find a remarkably active intercourse with foreign countries established by the efforts of man, and a conquest achieved over the natural environment. The great and almost impregnable barriers on the north .are pierced by mountain-passes which have been throughout used as the pathways of commerce and communication with the external world. Towards the south the ocean 'from its very nature proved a far more effective and fatal barrier to the cultivation of foreign relations, till the rapid development of national shipping triumphed over that obstacle and converted the ocean itself into a great highway of international intercourse and commerce. The early growth of her shipping and shipbuilding, coupled with the genius and energy of her merchants, the skill and daring of her seamen, the enterprise of her colonists, and the zeal of her missionaries,secured to India the command of the sea for ages, and helped her to attain and long maintain her proud position as the mistress of the Eastern seas. There was no lack of energy on the part of Indians of old in utilizing to the full the opportunities presented by nature for the development of Indian maritime activity-the fine geographical position of India in the heart of the Orient, with Africa on the west and the Eastern Archipelago and Australia on the east, her connection with the vast mainland of Asia on the north, her possession of a sea-board that extends over more than four thousand miles, and finally the network of rivers which opens up the interior.</p>
+<p>In fact, in India there is to be found the conjunction or assemblage of most of those specific geographical conditions on which depends the commercial development of a country.</p>
+<p>[I.-EVIDENCES.</p>
+<p>The sources and materials available for the construction of a history of Indian shipping and maritime activity naturally divide themselves into two classes, Indian and foreign.</p>
+<p>The Indian evidences are those derived from Indian literature and art, including sculpture and painting, besides the evidence of archaeology in its threefold branches, epigraphic, monumental, and numismatic.</p>
+<p>The evidences of Indian literature are based chiefly on Sanskrit, Pali, an-d Persian works, and in some cases on works in the Indian vernaculars, Tamil, Marathi, and Bengali. The foreign evidences consist of those writings of foreign travellers and historians which contain observations on Indian subjects, and also of archaeological remains such as those in Java. The former are embedded mostly in classical literature, in Chinese, Arabic, and Persian, to which we have access only through translations.</p>
+<p>The way these various evidences, literary and monumental, Indian and foreign, will be arranged, and the order in which they will be presented, require to be explained at the outset.</p>
+<p>Bearing in mind the well-known dictum that II the literature as well as the art of a people tells its life," I have thought that the case for India's maritime activity cannot be held to be sufficiently made out until in the first instance it is supported by the evidence supplied by her own native literature and art, great as they are. The first proofs of Indian maritime activity, and of the existence and growth of aJ:l Indian shipping by which that activity realized itself, must accordingly be sought in the domain of Indian literature and art, and the want or paucity of these can hardly be compensated for by the abundance of evidences culled from foreign works. The evidences that will therefore be first presented will be all Indian, being those supplied by Indian literature and art, and after them will follow the evidences derived from foreign sources. Again, as the dates of most of the Indian literary works to which reference will be made are unhappily not yet a matter of certainty, I could not make the evidences drawn from them the basis of any historical treatment of the subject or regard them as any help to a chronological arrangement of the facts regarding the shipping, 'sea-borne trade, and maritime activity of India. Accordingly, the evidence from Indian literature that will be first adduced will serve only as an introduction to the whole subject, preparing the ground and making out the case for it, so to speak. The real historical narrative of the naval activity of India will be built up of materials supplied by such foreign and also Indian works as labour under no chronological difficulties.</p>
+<p>The passages from ancient Indian works will be presented, as far as possible, in the order determined by tradition.</p>
+<p>In the opinion of the late Professor Biihler, the far-famed German orientalist, "there are passages in ancient Indian works which prove the early existence of a navigation of the Indian Ocean and the somewhat later occurrence of trading voyages undertaken by Hindu' merchants to the shores of the Persian Gulf and its rivers."</p>
+<p>These proofs, however, will be found mostly to supply an indirect kind of evidence; they contain no direct information regarding the existence and development of a national shipping which is certainly implied in the existence, development, and continuance of that maritime trade to which they so conclusively refer.</p>
+<p>For it is a commonplace of history, and quite stands to reason, that no commerce can spring up, and much less thrive, especially in early times, unless it is fostered by a national shipping. Accordingly, the direct proofs that are available regarding Indian shipping and naval activity will have precedence over the indirect ones, and they will include illustrations of the typical ships and boats that are represented in old Indian art, in sculpture and painting, and on coins.</p>
+<p>III. -EpOCHS.</p>
+<p>The epochs of Indian history round which these various evidences regarding the shipping and maritime activity of India will be grouped, may be roughly indicated as follows :-</p>
+<p>I. The Pre-Mauryan Epock, extending from the earliest times to about the year B.C. 32I.-For this period we shall discuss the evidences that can be gleaned from some of the oldest literary records of humanity like the }Jig-Veda, the Bible, and some of the old Pali and Tamil works, as also from the finds of Egyptian and Assyrian archaeologists, regarding the early maritime intercourse of India with the West. Evidences for this period are also to be derived from the writings of the Greek authors Herodotus and Ctesias, in the 5th century B.C., containing references to India.</p>
+<p>2. The Mauryan Epock (B.C. 321-184).-For this period the available evidences are those preserved in the works of many Greek and Roman authors who essayed to tell the story of Alexander's Indian campaign and recorded the observations made on India by the Greek ambassadors to the courts of the Maurya emperors. These Greek and Roman notices of India have been mostly made accessible to Indian students by the translations of Mr. McCrindle.</p>
+<p>More important and interesting than these foreign evidences is the evidence furnished by a recently published Sanskrit work, the Arthasastra of Kautilya, which is a mine of information regarding the manifold aspects of a highly developed material civilization witnessed by Maurya India. Bearing on this period also is the evidence of tradition preserved in that monumental work of the Kashmirian poet Kshemendra called Bodhisattvavadana KaljJalata, which is now being publisheg,· by the Asiatic Society of Bengal in the Bibliotheca Indica series. The seventy-third jallava or chapter of this work relates a story which throws some light on the sea-borne trade and maritime activity of India during the days of the Emperor Asoka.</p>
+<p>3. The Kushan Period in the north and the Andhra Period in the south, extending roughly from the 2nd century B.C. to the 3rd century A.D.- This was the period when Roman influence on India was at its height; in fact, the whole of the southern peninsula under the Andhra dynasty was in direct communication with Rome, while the conquests in Northern India tended still further to open up trade with the Roman Empire, so that Roman .gold poured into all parts of India in payment for her silks, spices, gems, and dye-stuffs. The evidences proving this are the remarkable finds of Roman coins, more numerous in the south than in the north, together with the references in the ancient Sanskrit and Pali works to" Romaka," or the city of Rome, and in ancient Tamil works to the II Yavanas" or Greeks and Romans, and to the important South Indian ports like Muchiris and Pukar, of which full descriptions are given in old Tamil poems.</p>
+<p>Besides evidences from ancient Indian literature bearing on Indian commerce with Rome, there are also definite evidences· from important foreign works.</p>
+<p>The chief of these are Pliny's Qalu,al Histo,y, the Pe,ip/us of the E,yth,aean Sea, and Ptolemy's Geography, besides the incidental all'usions to Indian commerce and shipping thrown out by writers like Agatharcides and StrabQ.</p>
+<p>The Pe,iod of Hindu Impe,ialism in No,the,n India unde, the Guptas and Ha,sha- 'lIa,dhana, extending from the 4th century to the 7th century A.D.-This was the period of the expansion of .India and of much colonizing activity towards the farther East from Bengal, the Kalinga coast, and Coromandel.</p>
+<p>Parts of Burma and Malacca were colonized, chiefly from Kalinga and Bengal, as shown in SirA P. Phayre's History of Bu,ma, and testified to by Burmese sacred scriptures and coins. The main evidences for the remarkable maritime activity of this period are supplied by the accounts of the numerous Chinese pilgrims to India, of whom Fa-Hien was the first and Hiuen Tsang the most famous.</p>
+<p>These accounts are now all accessible through translations. Among foreign works supplying valuable materials for the history of the period may be mentioned the CAm/ian TojJograpAy of Cosmas. Some very valuable evidences regarding the early commerce between India and China are furnished by Chinese annals like the Kwai- Yuen Catalogue of the Chinese Tripitaka. Yule's Cathay and the Way Thither also has recorded many facts relating to the Indian intercourse with China.</p>
+<p>For the reign of Harsha the most important source of information is the Travels of Hiuen Tsang, that "treasure-house of accurate information, indispensable to every student of Indian antiquity, which has done more than any archaeological discovery to render possible the remarkable resuscitation of lost' Indian history which has recently been effected."</p>
+<p>The Period of Hindu Imperialism in Southern India and the rise of the Cholas, extending from the middle of the 7th century up to the Mahomedan conquests in Northern India.-During this period Indian maritime intercourse was equally active with both the West and the East.</p>
+<p>The colonization of Java was completed, and the great temple of Borobudur remained a standing monument of the hold which Buddhism had on that island. . The field of Indian maritime enterprise was extended as far as Japan, which is testified to by Japanese tradition and official annals made accessible through the efforts of Japanese scholars like Dr. Taka-kusu. The record of I-Tsing, the famous Chinese traveller, contains many interesting details regarding Indian maritime activity in the Eastern waters and intercourse with China in the latter half of the 7th century.</p>
+<p>Chinese annals also furnish evidences regarding the maritime intercourse of the Cholas with China, e.g. the Sung-shih.</p>
+<p>6. TIze Musalman (pre-Mogul) Period, extending from the lIth century to the 15th.-The sources of evidence for this, and indeed the whole of the Musalman period, are mostly imbedded in Persian works which have been made accessible to scholars by the monumental History of India' by Sir H. Elliot, in eight volumes. For information regarding maritime enterprise and activity in Sindh our authorities are A I-Biliiduri and Chach-nilma, translated in Elliot, vol. i. The early Musalman travellers throw much light upon Indian affairs of this period.</p>
+<p>AI-Biruni is our authority for the 11th century and AI-Idrisi for the 12th.</p>
+<p>In the 13th century a very valuable source of information regarding Indian shipping and comm~rce is furnished by a foreign traveller, the Venetian Marco Polo. Wassaf is our guide in the next century, as 'well as Tilrikh-i-Firozshilhi. In the 15th century we have, in the Chinese account of Mahuan, the most important foreign notice of India after Marco Polo, which relates the exchange of presents between the kings of Bengal and the emperors of China. To the same century also belong the foreign travellers Abd-er-Razzak, Nicolo Conti, and Hieronimo di Santo Stefano, who are also valuable sources of information regarding the shipping and trade of the period.</p>
+<p>In the· earlier part of the 16th century, when the Portuguese first appear as a factor in Indian politics, details regarding Indian maritime activity are derivable from Portuguese annals like De Coutio, utilized in some of the standard works on the history of. the Portuguese power in India. About the same time the foreign traveller Varthema has left a very interesting account of shipbuilding in Calicut.</p>
+<p>7. The Period of Mogul Monarchy, from the 16th century to the 18th, i.e. from the reign of Akbar to that of Aurangzeb.-The evidence for the reign of Akbar is derived, firstly, from that mine of information, Abul-Fazl's Ayeen-i-A kbari, which gives a very valuable account of Akbar's Admiralty; and, secondly, from the abstract of Ausil Toomar Ju.mma given in Grant's Analysis o/Ike Finances 0/ Bengal in the Fiflh Reporl, in which are contained many interesting details regarding the organization and progress of the Imperial Nowwara or shipping stationed at Dacca, the sources of revenue· for its maintenance, the materials for shipbuilding, and the like.</p>
+<p>The Chach-niima in Elliot, vol. i., and Abul-FazI's Ayeen-i-Akbari give some details about the shipping and ports of Sindh. Some details regarding Hindu maritime activity, commerce, and shipping in Bengal are also derived from Takmi//a-i-A klJarntima in Elliot, vol. vi., from the Sanskrit work Ghataka-ktil'ikti, from the Portuguese accounts of De Barros and Souza, from the records of other foreign travellers like Varthema and Ralph Fitch, and lastly from some old Bengali poems and songs preserving local tradition. In the reign of Aurangzeb the principal sources of our information regarding the maritime activities of the Ferenghies and of the imperial fleet are the Fathiyyah-i-ilJl'iyyah, translated by BlochmaIln, andthe contemporary Persian Account of ShihalJ-ud-din Ta/ish in MS. Bodleian 589, Sachau and Ethe's Catalogue, which is translated by Professor J adunath Sarkar, M.A. Among foreign travellers who supply us with information for this period we may mention Thomas Bowrey, in whose account of the countries round the Bay of Bengal we have many interesting details regarding shipping and commerce. Fryer is also another similar source of our information. The same period also witnessed the development of Maratha shipping and maritime activity under Sivaji and the Peshwas, details regarding which may be derived from some of the standard works on Maratha history.</p>
+<p><em>Scan pages 28–42 of the <a href="https://archive.org/details/ShippingIndia">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-1.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER 1">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER 1
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
